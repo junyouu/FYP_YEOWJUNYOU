@@ -1,0 +1,9 @@
+test,model,articles,still correct %,mean P(real)
+"A: real, dateline removed",current model,4253,96.14389842464142,0.9249062016555628
+"A: real, dateline removed",style-removed model,4253,98.75382083235364,0.9688371722392979
+"B: fake, Reuters dateline added",current model,5768,78.60610263522885,0.23359611027648058
+"B: fake, Reuters dateline added",style-removed model,5768,95.47503467406379,0.07112454743809521
+"C: real, image credit added",current model,6958,39.56596723196321,0.40051156320127823
+"C: real, image credit added",style-removed model,6958,96.01897096866917,0.9380369202029056
+"D: fake, credits removed",current model,2000,92.85,0.11120332559322785
+"D: fake, credits removed",style-removed model,2000,97.5,0.0526508755638074

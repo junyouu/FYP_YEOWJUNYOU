@@ -1,0 +1,7 @@
+comparison,split,only fallback right,only this system right,exact McNemar p
+"Version 2, fusion tuned on this dev set vs fallback",dev,11,13,0.8388197422027588
+"Version 2, fusion tuned on this dev set vs fallback",test,14,9,0.4048728942871094
+"New system, its current settings (notebook 16) vs fallback",dev,19,18,1.0
+"New system, its current settings (notebook 16) vs fallback",test,17,14,0.720100131817162
+"New system, fusion tuned on this dev set vs fallback",dev,13,17,0.5846647117286922
+"New system, fusion tuned on this dev set vs fallback",test,15,13,0.8505540192127228

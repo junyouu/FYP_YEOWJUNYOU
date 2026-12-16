@@ -1,0 +1,5 @@
+comparison,only the other right,only the variant right,exact McNemar p
+Variant A vs Candidate malay_hoax,0,1,1.0
+Variant A vs Fallback,10,26,0.011330984183587134
+Variant B vs Candidate malay_hoax,2,2,1.0
+Variant B vs Fallback,11,26,0.020073851919732988

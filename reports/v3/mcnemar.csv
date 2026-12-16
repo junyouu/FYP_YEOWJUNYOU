@@ -1,0 +1,3 @@
+comparison,only Version 2 right,only Version 3 right,exact McNemar p
+"Version 3 vs Version 2, current settings",13,9,0.5234670639038086
+"Version 3 vs Version 2, re-tuned",0,1,1.0

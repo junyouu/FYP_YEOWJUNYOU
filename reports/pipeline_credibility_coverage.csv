@@ -1,0 +1,23 @@
+domain,score,category,reason
+afp.com,0.95,trusted,International news agency (AFP)
+astroawani.com,0.85,trusted,Malaysian broadcaster (Astro Awani)
+bbc.com,0.9,trusted,Public service broadcaster (BBC)
+bernama.com,0.95,trusted,Malaysian national news agency (Bernama)
+britannica.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+cnbc.com,0.8,trusted,Business news broadcaster
+facebook.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+hmetro.com.my,0.75,trusted,Malay-language newspaper (Harian Metro)
+malaymail.com,0.85,trusted,Malaysian news outlet (Malay Mail)
+malaysiakini.com,0.85,trusted,Malaysian news outlet (Malaysiakini)
+populationmatters.org,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+radionwtn.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+rtm.gov.my,0.9,trusted,Malaysian public broadcaster (RTM)
+says.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+sebenarnya.my,1.0,fact_checker,Malaysian government fact-checking portal (MCMC)
+solosophie.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+straitstimes.com,0.85,trusted,Major regional newspaper (Singapore)
+theconversation.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+thepeninsulaqatar.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+timeout.com,0.5,unknown,Not in Iffy News or the trusted list: neutral score
+ugm.ac.id,0.8,academic,Academic institution website
+wikipedia.org,0.75,trusted,Encyclopedia: well sourced but openly editable

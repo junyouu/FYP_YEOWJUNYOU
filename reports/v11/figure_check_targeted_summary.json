@@ -1,0 +1,14 @@
+{
+  "articles": 20,
+  "flags": 3,
+  "right_flags": 3,
+  "caught": 3,
+  "false_alarms_unchanged": 0,
+  "precision_raw": 1.0,
+  "precision_laplace": 0.8,
+  "recall": 0.15,
+  "recall_when_page_read": 0.25,
+  "unchanged_true": 16,
+  "changed_false": 6,
+  "dev_conflicts": 0
+}

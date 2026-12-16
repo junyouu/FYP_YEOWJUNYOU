@@ -1,0 +1,479 @@
+{
+ "request_id": 2,
+ "system_version": "final",
+ "language": "en",
+ "language_confidence": 1.0,
+ "verdict": "False",
+ "final_score": 0.1842,
+ "confidence": 0.6315,
+ "classifier": {
+  "p_real": 0.0073,
+  "label": "fake",
+  "top_terms": {
+   "real": [
+    [
+     "president",
+     0.896
+    ],
+    [
+     "said",
+     0.746
+    ],
+    [
+     "bronze",
+     0.329
+    ],
+    [
+     "house",
+     0.286
+    ],
+    [
+     "said obama",
+     0.272
+    ]
+   ],
+   "fake": [
+    [
+     "obama",
+     -1.055
+    ],
+    [
+     "future president",
+     -0.473
+    ],
+    [
+     "sized",
+     -0.399
+    ],
+    [
+     "remember",
+     -0.375
+    ],
+    [
+     "trump",
+     -0.322
+    ]
+   ]
+  }
+ },
+ "claims": [
+  {
+   "text": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+   "position": 0,
+   "checkworthiness": 2.7,
+   "query": "Life-Sized Bronze Statute Permanently Installed 0",
+   "translated": "Obama Perintahkan Statut Perunggu Ukuran Hidup untuk Dipasang Secara Tetap di Rumah Putih",
+   "query_en": "",
+   "n_retrieved": 15,
+   "n_evidence": 5,
+   "evidence_raw": -0.3389,
+   "reasons": [
+    "headline/lead",
+    "numbers",
+    "named entities"
+   ],
+   "query_ms": "Perintahkan Statut Perunggu Ukuran Dipasang Tetap"
+  },
+  {
+   "text": "President Obama has ordered a $200,000, life-sized, bronze statue of himself, with plans to install it in the entryway of the White House.",
+   "position": 2,
+   "checkworthiness": 2.3,
+   "query": "Obama 200 000 life-sized White House",
+   "translated": "Presiden Obama telah mengarahkan patung tembaga saiz hidup $200,000, untuk dirinya, dengan rancangan untuk memasang di pintu masuk Rumah Putih.",
+   "query_en": "",
+   "n_retrieved": 17,
+   "n_evidence": 2,
+   "evidence_raw": -0.281,
+   "reasons": [
+    "early in article",
+    "numbers",
+    "named entities"
+   ],
+   "query_ms": "Obama tembaga 200 000 Rumah Putih"
+  },
+  {
+   "text": "William Howard Taft left his giant bathtub.",
+   "position": 9,
+   "checkworthiness": 0.6,
+   "query": "William Howard Taft left giant bathtub",
+   "translated": "William Howard Taft meninggalkan bak mandi raksasa.",
+   "query_en": "",
+   "n_retrieved": 10,
+   "n_evidence": 5,
+   "evidence_raw": -0.4061,
+   "reasons": [
+    "named entities"
+   ],
+   "query_ms": "William Howard Taft bak mandi raksasa"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+   "source": "wikipedia",
+   "title": "Presiden Polinesia Perancis",
+   "passage": "Undang-undang Organik no. 2004-192 bertarikh 27 Februari 2004 mewujudkan susunan statutori semasa; Perkara 197 menukar secara automatik penyandang jawatan Presiden Kerajaan kepada Presiden Polinesia Perancis apabila peruntukan baharu berkuat kuasa. Presiden dipilih oleh...",
+   "url": "https://ms.wikipedia.org/wiki/Presiden_Polinesia_Perancis",
+   "domain": "wikipedia.org",
+   "lang": "ms",
+   "published": "",
+   "rating": "",
+   "similarity": 0.4181,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0004,
+    "neutral": 0.0062,
+    "contradiction": 0.9934
+   },
+   "support": -0.4963,
+   "credibility": 0.75,
+   "credibility_category": "trusted",
+   "credibility_reason": "Encyclopedia: well sourced but openly editable",
+   "snippet": "Presiden Polinesia Perancis (Perancis: Président de la Polynésie française; Peretiteni no Porinetia farāni) ialah jawatan yang mewakili Polinesia Perancis dan mengarahkan tindakan Kerajaan Polinesia Perancis. Menurut statut autonominya, kerajaan merupakan badan eksekutif Polinesia Perancis, melaksanakan dasar wilayah itu, menguasai pentadbirannya dan bertanggungjawab kepada Perhimpunan Polinesia Perancis. Presiden pula mewakili Polinesia Perancis dan mengetuai tindakan kerajaan. Polinesia Perancis ialah sebuah kolektiviti seberang laut autonomi dalam Republik Perancis yang ditadbir menurut Perkara 74 Perlembagaan Perancis.\nAsal institusi ini berkait dengan perkembangan autonomi Polinesia Perancis pada penghujung abad ke-20. Statut 1984 membentuk sebuah eksekutif wilayah yang diketuai oleh seorang Presiden Kerajaan Polinesia Perancis, dan Gaston Flosse dipilih sebagai pemegang pertama jawatan itu pada 14 September 1984. Undang-undang Organik no. 2004-192 bertarikh 27 Februari 2004 mewujudkan susunan statutori semasa; Perkara 197 menukar secara automatik penyandang jawatan Presiden Kerajaan kepada Presiden Polinesia Perancis apabila peruntukan baharu berkuat kuasa.\nPresiden dipilih oleh...",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0"
+  },
+  {
+   "claim": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+   "source": "wikipedia",
+   "title": "Akta Parlimen di United Kingdom",
+   "passage": "Satu rangka perundangan dipanggil suatu rang undang-undang, dan apabila ini diluluskan oleh parlimen, ia menjadi satu Akta dan sebahagian daripada undang-undang statut.",
+   "url": "https://ms.wikipedia.org/wiki/Akta_Parlimen_di_United_Kingdom",
+   "domain": "wikipedia.org",
+   "lang": "ms",
+   "published": "",
+   "rating": "",
+   "similarity": 0.4169,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0023,
+    "neutral": 0.4772,
+    "contradiction": 0.5205
+   },
+   "support": -0.2579,
+   "credibility": 0.75,
+   "credibility_category": "trusted",
+   "credibility_reason": "Encyclopedia: well sourced but openly editable",
+   "snippet": "Rencana ini membincangkan jenis-jenis Akta dan proses penggubalan undang-undang di Parlimen United Kingdom. Untuk satu senarai lihat Senarai Akta Parlimen di United Kingdom\n\nSuatu Akta Parliamen di United Kingdom disebut sebagai perundangan utama. Akta-akta ini diluluskan parlimen UK di Westminster. Satu rangka perundangan dipanggil suatu rang undang-undang, dan apabila ini diluluskan oleh parlimen, ia menjadi satu Akta dan sebahagian daripada undang-undang statut.",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0"
+  },
+  {
+   "claim": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+   "source": "wikipedia",
+   "title": "One Big Beautiful Bill Act",
+   "passage": "It permanently extends the individual tax rates Trump signed into law in 2017, which were set to expire at the end of 2025. It raises the cap on the state and local tax deduction to $40,000 for taxpayers making less than $500,000, with the cap reverting to $10,000 after five years.",
+   "url": "https://en.wikipedia.org/wiki/One_Big_Beautiful_Bill_Act",
+   "domain": "wikipedia.org",
+   "lang": "en",
+   "published": "",
+   "rating": "",
+   "similarity": 0.3613,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.01,
+    "neutral": 0.2879,
+    "contradiction": 0.7021
+   },
+   "support": -0.341,
+   "credibility": 0.75,
+   "credibility_category": "trusted",
+   "credibility_reason": "Encyclopedia: well sourced but openly editable",
+   "snippet": "The One Big Beautiful Bill Act (OBBBA), or the Big Beautiful Bill (P.L. 119-21), is a U.S. federal statute passed by the 119th United States Congress containing tax and spending policies that form the core of President Donald Trump's second-term agenda. The bill was signed into law by Trump on July 4, 2025. Although the act is popularly referred to as the One Big Beautiful Bill Act, this official short title was removed from the bill during the Senate amendment process. Therefore, the law has no official short title.\nThe OBBBA contains hundreds of provisions. It permanently extends the individual tax rates Trump signed into law in 2017, which were set to expire at the end of 2025. It raises the cap on the state and local tax deduction to $40,000 for taxpayers making less than $500,000, with the cap reverting to $10,000 after five years. The OBBBA includes several tax deductions for tips, overtime pay, auto loans, and creates Trump accounts, allowing parents to create tax-deferred accounts for the benefit of their children, all set to expire in 2028. It includes a permanent $200 increase in the child tax credit, a 1% tax on remittances, and a tax hike on investment income from college...",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0"
+  },
+  {
+   "claim": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+   "source": "wikipedia",
+   "title": "Perlembagaan Australia",
+   "passage": "Perlembagaan telah diluluskan dalam satu siri referendum yang diadakan pada tahun 1898-1900 oleh orang-orang jajahan Australia dan draf yang diluluskan telah digubal sebagai seksyen Akta Perlembagaan Australia 1900 (Imp), suatu Akta Parlimen United Kingdom. Akta Perlembagaan Komanwel Australia 1900 (Imp) menjadi undang-undang pada 9 Julai 1900, dan mula berkuatkuasa pada 1 Januari 1901.",
+   "url": "https://ms.wikipedia.org/wiki/Perlembagaan_Australia",
+   "domain": "wikipedia.org",
+   "lang": "ms",
+   "published": "",
+   "rating": "",
+   "similarity": 0.3599,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0117,
+    "neutral": 0.7736,
+    "contradiction": 0.2147
+   },
+   "support": -0.0956,
+   "credibility": 0.75,
+   "credibility_category": "trusted",
+   "credibility_reason": "Encyclopedia: well sourced but openly editable",
+   "snippet": "Perlembagaan Australia ialah undang-undang tertinggi yang menentukan kerajaan Komanwel Australia beroperasi, termasuk hubungannya dengan Negeri-negeri dalam Australia. Ia terdiri daripada beberapa dokumen. Yang paling penting ialah Perlembagaan Komanwel Australia, yang disebut sebagai \"Perlembagaan\" dalam baki artikel ini. Perlembagaan telah diluluskan dalam satu siri referendum yang diadakan pada tahun 1898-1900 oleh orang-orang jajahan Australia dan draf yang diluluskan telah digubal sebagai seksyen Akta Perlembagaan Australia 1900 (Imp), suatu Akta Parlimen United Kingdom.\nAkta Perlembagaan Komanwel Australia 1900 (Imp) menjadi undang-undang pada 9 Julai 1900, dan mula berkuatkuasa pada 1 Januari 1901. Walaupun Perlembagaan pada mulanya diberi kuasa undang-undang oleh suatu Akta Parlimen United Kingdom, Akta Australia 1986 menghapuskan kuasa parlimen United Kingdom untuk mengubah Perlembagaan seperti yang berkuatkuasa di Australia, dan Perlembagaan kini hanya boleh diubah sesuai dengan prosedur referendum yang ditetapkan dalam Seksyen 128.\nSekeping undang-undang lain mempunyai kepentingan perlembagaan untuk Australia iaitu Statut Westminster, sebagaimana yang diterima pakai oleh...",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0"
+  },
+  {
+   "claim": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+   "source": "google_news",
+   "title": "New sculpture of the Sacred Heart to tour the U.S., be installed in Jerusalem",
+   "passage": "New sculpture of the Sacred Heart to tour the U.S., be installed in Jerusalem",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDYzQ3hPOXlsYXcyTG5yOGRKTmtMQ0w4ZUNud2pLUTZ6bDlZOFhKazg1MmZxUEEyLUpkZDdoNmIxLTd6YURDbnFHLVJPUFpLa0NOcXJjbFhwejNuZE8talRuVERxQkhrZmw4OVpQOEVvUjk3cFpENVBHcURlclVidUZ4YUR0enY4emV2TzhMdUtEWVNoaVI1LVRlUm9hNTFIY0lCdlNsa0tMdTcwUU1pZGVEeW9ldDI1MXRwMV9KWkI?oc=5",
+   "domain": "catholicworldreport.com",
+   "lang": "en",
+   "published": "Tue, 09 Jun 2026 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.3554,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0002,
+    "neutral": 0.0048,
+    "contradiction": 0.995
+   },
+   "support": -0.4973,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0"
+  },
+  {
+   "claim": "President Obama has ordered a $200,000, life-sized, bronze statue of himself, with plans to install it in the entryway of the White House.",
+   "source": "google_news",
+   "title": "The Obamas's Final White House Holiday Decorations Are As Beautiful As You Would Expect",
+   "passage": "The Obamas's Final White House Holiday Decorations Are As Beautiful As You Would Expect",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlpKNnVWRUU2N04tVWpqTDdqWUxVOWY4dTVUbVFXa3k4THdKcFQzeEdfYW9sOHF2RWdUZmhsYmVBNlJJS3pGU1VJMWRJNFlhNnJyQklKLW1LdHVlNGxYbURjLUN6S2VKMl9BeDA0VTBuYjhfdXktMlk1WGZybHpBSVBGdmp3YnFJal9XdExn?oc=5",
+   "domain": "architecturaldigest.com",
+   "lang": "en",
+   "published": "Tue, 29 Nov 2016 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.4389,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0005,
+    "neutral": 0.9746,
+    "contradiction": 0.0248
+   },
+   "support": -0.0119,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "President Obama has ordered a $200,000, life-sized, bronze statue of himself, with plans to install it in the entryway of the White House."
+  },
+  {
+   "claim": "President Obama has ordered a $200,000, life-sized, bronze statue of himself, with plans to install it in the entryway of the White House.",
+   "source": "google_news",
+   "title": "Trump’s dream of building a ballroom at the White House is becoming a reality",
+   "passage": "Trump’s dream of building a ballroom at the White House is becoming a reality",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53LV9kSE5ET1N3c3U0cXdHTUstaElvclV5ZlhINHR6Ti0yS1E2VXJzQnlRNUJrY0ZIel9uR3hZaDc3MzJOeVBhVXhMcE1HTmNvOUt5azNPQUpZLWNVdE9WaHJnSzFSZnJzQ1UtczdaOE1JNzh4ZDlkVnRXSQ?oc=5",
+   "domain": "npr.org",
+   "lang": "en",
+   "published": "Thu, 31 Jul 2025 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.3996,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0001,
+    "neutral": 0.0027,
+    "contradiction": 0.9972
+   },
+   "support": -0.4985,
+   "credibility": 0.9,
+   "credibility_category": "trusted",
+   "credibility_reason": "Public service broadcaster (NPR)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "President Obama has ordered a $200,000, life-sized, bronze statue of himself, with plans to install it in the entryway of the White House."
+  },
+  {
+   "claim": "William Howard Taft left his giant bathtub.",
+   "source": "google_news",
+   "title": "Popular Lore Claims That William Howard Taft Got Stuck in a Bathtub. New Research Sheds Light on the Legend's Forgotten Origins",
+   "passage": "Popular Lore Claims That William Howard Taft Got Stuck in a Bathtub. New Research Sheds Light on the Legend's Forgotten Origins",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRmxkUkx1aWpMS2hvWHlUT1dGWHFoUmpzNWxSNEFyVnU4eGtIRURibTBGT0k3V0VTMDVMekRVWExnVWlLMG1vaUlqUXR5Z2JvajJKTFduOGRnT2RTSEFOQkFpM3Nnd2poSm8zcHpCejVITzBxa0RLMTUydTVXN2hESU5qNXlua2JYSXBYeXcwaE5oVC1BWUgzbHZJQnZpclNDV25od2VneUh1MG91X0p6em9ja2d5bXVDTUFkcW1XdjJhR202Ukpqb3NsUG5KeEVNeXIzZEs3eDhDQ1ZrV3BEMUR1Tmc3UXdsbFBlZHZXcE13QXMzTjFBTnpLMmNQdWcyeVhhUXln?oc=5",
+   "domain": "smithsonianmag.com",
+   "lang": "en",
+   "published": "Mon, 23 Mar 2026 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.7463,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0011,
+    "neutral": 0.0026,
+    "contradiction": 0.9963
+   },
+   "support": -0.497,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "William Howard Taft left his giant bathtub."
+  },
+  {
+   "claim": "William Howard Taft left his giant bathtub.",
+   "source": "google_news",
+   "title": "Did William Howard Taft Really Get Stuck in a Bathtub?",
+   "passage": "Did William Howard Taft Really Get Stuck in a Bathtub?",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZV9XeDFOM2szbExWMmJtSUJ5QlN4UG9QUW1RVmswVEttSmJUTzJBelJtMEFuWDNPX0dhVXNJOU5qUmQ2dlEwVUFQVVZfN1prX000UE9hdVRLUnBBWDd3X3dELVY4SWN0VVNWYlUtNVVWdS1NamtYanFoX0lyUXI1aHBFM3pnRE94b2xPcnVHVQ?oc=5",
+   "domain": "history.com",
+   "lang": "en",
+   "published": "Tue, 09 Feb 2016 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.7428,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0019,
+    "neutral": 0.0028,
+    "contradiction": 0.9953
+   },
+   "support": -0.4957,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "William Howard Taft left his giant bathtub."
+  },
+  {
+   "claim": "William Howard Taft left his giant bathtub.",
+   "source": "google_news",
+   "title": "That Hilarious Story About Taft Getting Stuck in His Bathtub? It’s Not True",
+   "passage": "That Hilarious Story About Taft Getting Stuck in His Bathtub? It’s Not True",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVUs1S3dkRDZ3dExpdmdRLXRIckpVRl9yM0tqZlV2VDc2NEZmVmg5WG1BcVk0UGdkYUJ3T1NRcWh3d0owVU5iaWtZUFNCQlB2d3RPVGVxMk5Gd011LUl5SWlUV05qZDRlNUtjbW5wM2lmRmd6LWQ3VUxYRWt4SEN4ZnpjT2VScDVQUkc4cjZrVk51YUlLN0FMR2F0WTN5V3hXNW1NWmlYVlByNThhSGdOblVn?oc=5",
+   "domain": "mentalfloss.com",
+   "lang": "en",
+   "published": "Mon, 01 Jan 2018 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.6216,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0798,
+    "neutral": 0.6424,
+    "contradiction": 0.2778
+   },
+   "support": -0.0591,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "William Howard Taft left his giant bathtub."
+  },
+  {
+   "claim": "William Howard Taft left his giant bathtub.",
+   "source": "google_news",
+   "title": "How William Howard Taft transformed from a portly president to a svelte chief justice",
+   "passage": "How William Howard Taft transformed from a portly president to a svelte chief justice",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZjEyb0w0VVRUOWIzM05ocDljc2RzMEVHQ1cyakVKN1M0eHFfMl9ZWFBjRjhmY0EtX013MUJhZndCOElkaEZZOURQbnZBTEd4ZDZoN2pHaXlPR1dpYWtwWU1ETzBuQTFLR2tmZlc5bFhUTWY4alV2d2lydHVtd1ZDcEVqWFhJaU9hd2dvaENONnhXTzNhWUl3R0Voc3lGX0pHSkJ0cW4tTzFzTS1iakxvbk15UWRnZ1VDWi1UdU93?oc=5",
+   "domain": "scotusblog.com",
+   "lang": "en",
+   "published": "Wed, 02 Sep 2026 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.3962,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0102,
+    "neutral": 0.0254,
+    "contradiction": 0.9644
+   },
+   "support": -0.472,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "William Howard Taft left his giant bathtub."
+  },
+  {
+   "claim": "William Howard Taft left his giant bathtub.",
+   "source": "google_news",
+   "title": "10 birthday facts about President and Chief Justice William Howard Taft",
+   "passage": "10 birthday facts about President and Chief Justice William Howard Taft",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX2RqSGxYeXBpMGZGVGVWbzBpQmdiQ0VsSmV4Xy04WVc4NWljYzJsd1ppdExKcHJZQ0QtM1ZUNGNPYzVDSjFST2MtTkpob0YtWjhCTGlFTmxFQmwtV3R5NWRZX1V2eVliZ2hFcHdnM1J4eVVmSnRlemFIRkxWXzg2ajRlVC1lV1VCd0Fod3hMRGtIX2xNUWRnb1JHQktMcnBrOXVqVkpURnVmTG1Wd0pHZdIBtgFBVV95cUxPNXdkdnNTNDI1UmJsLURCcGJ6UXpzcXhQNzBLRG56Q2NuWTJhZjBKQ2Z4N0pVQjA5NDl4WnhySGt1aVhjVktJNEUzOHFwSHhGZ2dpckd1ZGJ0Vk9VN01SV1lmUVlfT1VkSjVnM0xmc0RscUdYYmZiekF3UnYxeTY4MnYtemN0UllkTFFXY2hYdTFZSzJ2bUVEaHd6c2o5aXVESVktN1RNTExCUHk0dEh0Z2wwRURYUQ?oc=5",
+   "domain": "constitutioncenter.org",
+   "lang": "en",
+   "published": "Fri, 15 Sep 2023 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.3678,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.1396,
+    "neutral": 0.3513,
+    "contradiction": 0.5091
+   },
+   "support": -0.1149,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "William Howard Taft left his giant bathtub."
+  }
+ ],
+ "fusion": {
+  "verdict": "False",
+  "final_score": 0.1842,
+  "confidence": 0.6315,
+  "p_real": 0.0073,
+  "evidence_score": 0.329,
+  "evidence_raw": -0.342,
+  "w1": 0.45,
+  "w2": 0.55,
+  "n_evidence": 12,
+  "notes": []
+ },
+ "source_status": {
+  "sebenarnya": "skipped; skipped; skipped",
+  "wikipedia": "cached (5); cached (5); cached (5)",
+  "google_news": "cached (5); cached (5); cached (5)",
+  "google_factcheck": "cached (0); cached (0); cached (0)",
+  "wikipedia (ms)": "cached (5); cached (5); cached (0)",
+  "google_news (ms)": "cached (0); cached (2); cached (0)",
+  "sebenarnya (ms)": "cached (0); cached (0); cached (0)",
+  "google_factcheck (ms)": "cached (0); cached (0); cached (0)"
+ },
+ "explanation": "The English language model rates the article's wording 0.01 likely to be real news. 3 key claim(s) were checked against 12 relevant evidence passages: 0 support, 9 contradict and 3 are neutral. Strongest evidence: smithsonianmag.com (credibility 0.50) contradicts the claim \"William Howard Taft left his giant bathtub.\": \"Popular Lore Claims That William Howard Taft Got Stuck in a Bathtub. New Research Sheds Light on the Legend's Forgotten Origins\"",
+ "timings_s": {
+  "language_detection": 0.064,
+  "classifier": 0.066,
+  "claim_extraction": 0.001,
+  "retrieval": 0.012,
+  "semantic_matching": 15.945,
+  "figure_check": 0.132,
+  "nli": 8.249,
+  "credibility": 0.001,
+  "fusion": 0.0,
+  "total": 24.47
+ },
+ "figure_check": {
+  "status": "no_source",
+  "pages_tried": 0,
+  "pages_read": 0,
+  "sources": [],
+  "conflicts": [],
+  "matches": []
+ }
+}

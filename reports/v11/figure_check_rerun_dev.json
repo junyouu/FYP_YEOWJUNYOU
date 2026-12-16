@@ -1,0 +1,2325 @@
+{
+ "split": "dev",
+ "rules": "v1",
+ "params": {
+  "min_similarity": 0.75,
+  "min_credibility": 0.7,
+  "max_pages": 4,
+  "masked_similarity": 0.9,
+  "min_overlap": 0.6,
+  "tolerance": 0.05,
+  "precision": 0.8
+ },
+ "articles": [
+  {
+   "id": "pf-real-01",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-04",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-05",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-06",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-07",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-09",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-10",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-13",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-14",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-16",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-18",
+   "lang": "en",
+   "label": 1,
+   "status": "match",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "politifact.com",
+     "title": "",
+     "similarity": 0.9429,
+     "credibility": 1.0
+    },
+    {
+     "domain": "politifact.com",
+     "title": "",
+     "similarity": 0.8999,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "More than 72 percent of children in the African-American community are born out of wedlock.",
+     "article_numbers": [
+      "72"
+     ],
+     "source_sentence": "More than 72 percent of children in the African-American community are born out of wedlock.",
+     "source_numbers": [
+      "72"
+     ],
+     "domain": "politifact.com",
+     "url": "https://politifact.com/factchecks/2013/jul/29/don-lemon/cnns-don-lemon-says-more-72-percent-african-americ/",
+     "credibility": 1.0,
+     "similarity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "pf-real-20",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-26",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-28",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-31",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-32",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-34",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-35",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-37",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-41",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-44",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "politifact.com",
+     "title": "",
+     "similarity": 0.8749,
+     "credibility": 1.0
+    },
+    {
+     "domain": "nature.com",
+     "title": "",
+     "similarity": 0.7594,
+     "credibility": 0.9
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-46",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-47",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-49",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-51",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-53",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-55",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-57",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-58",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-59",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-01",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-04",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-05",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-06",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-07",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-09",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-10",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-13",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.8163,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-14",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-16",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-18",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-20",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-26",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-28",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-31",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-32",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-34",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-35",
+   "lang": "en",
+   "label": 0,
+   "status": "match",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "politifact.com",
+     "title": "",
+     "similarity": 0.8506,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "Cannibals Arrested in Florida Claim Eating Human Flesh Cures Diabetes and Depression Police in Vernal Heights, Florida, arrested 3-practicing cannibals who claim eating human flesh cures both type-1 and type-2 diabetes and depression.",
+     "article_numbers": [
+      "3",
+      "1",
+      "2"
+     ],
+     "source_sentence": "“Police in Vernal Heights, Florida, arrested 3-practicing cannibals who claim eating human flesh cures both type-1 and type-2 diabetes and depression,” the article begins.",
+     "source_numbers": [
+      "3",
+      "1",
+      "2"
+     ],
+     "domain": "politifact.com",
+     "url": "https://politifact.com/factchecks/2017/jun/20/miami-gazette/report-cannibals-arrested-florida-fake-news/",
+     "credibility": 1.0,
+     "similarity": 0.9233
+    }
+   ]
+  },
+  {
+   "id": "pf-fake-37",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.8326,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-41",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-44",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-46",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-47",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-49",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7579,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-51",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-53",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-55",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-57",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-58",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-59",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-04",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-05",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-07",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-09",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-10",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-13",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-14",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "sinarharian.com.my",
+     "title": "PAC gesa kawalan ketat subsidi minyak masak, elak ketirisan peruntukan RM12.13 bilion | Sinar Harian",
+     "similarity": 0.7688,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-16",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-17",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-18",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-20",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-25",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "malaymail.com",
+     "title": "",
+     "similarity": 0.8649,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-26",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-27",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "bbc.com",
+     "title": "",
+     "similarity": 0.947,
+     "credibility": 0.9
+    },
+    {
+     "domain": "hmetro.com.my",
+     "title": "Neymar lepasi angka 500 gol",
+     "similarity": 0.8798,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-31",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-32",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "astroawani.com",
+     "title": "Sentimen perkauman, fitnah dalam era digital boleh runtuhkan perpaduan - Ketua Hakim Negara",
+     "similarity": 0.8097,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-33",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-35",
+   "lang": "en",
+   "label": 1,
+   "status": "match",
+   "pages_tried": 2,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "thestar.com.my",
+     "title": "",
+     "similarity": 0.9824,
+     "credibility": 0.85
+    },
+    {
+     "domain": "bernama.com",
+     "title": "",
+     "similarity": 0.7648,
+     "credibility": 0.95
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "KUALA LUMPUR, Nov 30 — His Majesty Sultan Ibrahim, King of Malaysia, has given royal assent to 12 Acts passed during the Second Meeting of the Fifth Session of the 15th Parliament, which was held from June 22 to August 4.",
+     "article_numbers": [
+      "12",
+      "15"
+     ],
+     "source_sentence": "KUALA LUMPUR: His Majesty Sultan Ibrahim, King of Malaysia, has given royal assent to 12 Acts passed during the Second Meeting of the Fifth Session of the 15th Parliament, which was held from June 22 to Aug 4.",
+     "source_numbers": [
+      "12",
+      "15"
+     ],
+     "domain": "thestar.com.my",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/king-grants-royal-assent-to-12-acts-passed-during-previous-parliamentary-meeting",
+     "credibility": 0.85,
+     "similarity": 0.9967
+    },
+    {
+     "kind": "match",
+     "article_sentence": "Dewan Negara President Datuk Awang Bemee Awang Ali Basah said the Acts included the Communications and Multimedia (Amendment) Act 2026, the Malaysian Communications and Multimedia Commission (Amendment) Act 2026, the Road Transport (Amendment) Act 2026 and the Sexual Offences Against Children (Amendment) Act 2026.",
+     "article_numbers": [
+      "2026",
+      "2026",
+      "2026",
+      "2026"
+     ],
+     "source_sentence": "Dewan Negara President Datuk Awang Bemee Awang Ali Basah said the Acts included the Communications and Multimedia (Amendment) Act 2026, the Malaysian Communications and Multimedia Commission (Amendment) Act 2026, the Road Transport (Amendment) Act 2026 and the Sexual Offences Against Children (Amendment) Act 2026.",
+     "source_numbers": [
+      "2026",
+      "2026",
+      "2026",
+      "2026"
+     ],
+     "domain": "thestar.com.my",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/king-grants-royal-assent-to-12-acts-passed-during-previous-parliamentary-meeting",
+     "credibility": 0.85,
+     "similarity": 1.0
+    },
+    {
+     "kind": "match",
+     "article_sentence": "Also receiving royal assent were the Employment Insurance System (Amendment) Act 2026, the National Trust Fund Act 2026, the Witness Protection (Amendment) Act 2026, the Competition (Amendment) Act 2026, the Malaysia Competition Commission (Amendment) Act 2026, the Statistics Act 2026, the Control of Padi and Rice (Amendment) Act 2026 and the Social Work Profession Act 2026.",
+     "article_numbers": [
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026"
+     ],
+     "source_sentence": "Also receiving royal assent were the Employment Insurance System (Amendment) Act 2026, the National Trust Fund Act 2026, the Witness Protection (Amendment) Act 2026, the Competition (Amendment) Act 2026, the Malaysia Competition Commission (Amendment) Act 2026, the Statistics Act 2026, the Control of Padi and Rice (Amendment) Act 2026 and the Social Work Profession Act 2026.",
+     "source_numbers": [
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026",
+      "2026"
+     ],
+     "domain": "thestar.com.my",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/king-grants-royal-assent-to-12-acts-passed-during-previous-parliamentary-meeting",
+     "credibility": 0.85,
+     "similarity": 1.0
+    },
+    {
+     "kind": "match",
+     "article_sentence": "Meanwhile, Dewan Negara Secretary Muhd Sujairi Abdullah read out a message from the Dewan Rakyat dated November 26, informing that it had passed three Bills for the concurrence of the Dewan Negara.",
+     "article_numbers": [
+      "26"
+     ],
+     "source_sentence": "Meanwhile, Dewan Negara Secretary Muhd Sujairi Abdullah read out a message from the Dewan Rakyat dated Nov 26, stating that it had passed three Bills for the concurrence of the Dewan Negara.",
+     "source_numbers": [
+      "26"
+     ],
+     "domain": "thestar.com.my",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/king-grants-royal-assent-to-12-acts-passed-during-previous-parliamentary-meeting",
+     "credibility": 0.85,
+     "similarity": 0.9979
+    },
+    {
+     "kind": "match",
+     "article_sentence": "The Bills are the Sports Development (Amendment) Bill 2026, the Food (Amendment) Bill 2026 and the Supply Bill 2027. — Bernama",
+     "article_numbers": [
+      "2026",
+      "2026",
+      "2027"
+     ],
+     "source_sentence": "The Bills are the Sports Development (Amendment) Bill 2026, the Food (Amendment) Bill 2026 and the Supply Bill 2027. – Bernama",
+     "source_numbers": [
+      "2026",
+      "2026",
+      "2027"
+     ],
+     "domain": "thestar.com.my",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/king-grants-royal-assent-to-12-acts-passed-during-previous-parliamentary-meeting",
+     "credibility": 0.85,
+     "similarity": 0.9992
+    }
+   ]
+  },
+  {
+   "id": "en-news-38",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "straitstimes.com",
+     "title": "",
+     "similarity": 0.8878,
+     "credibility": 0.85
+    },
+    {
+     "domain": "utusan.com.my",
+     "title": "Anwar tunda lawatan ke Bangladesh",
+     "similarity": 0.7729,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-40",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-42",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-46",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "nst.com.my",
+     "title": "",
+     "similarity": 0.7734,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-47",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-48",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-49",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-01",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-05",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-06",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7848,
+     "credibility": 0.75
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7838,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-08",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "berita.rtm.gov.my",
+     "title": "",
+     "similarity": 0.8778,
+     "credibility": 0.9
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7584,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-10",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "utusan.com.my",
+     "title": "",
+     "similarity": 0.7788,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-11",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-13",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-14",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "malaymail.com",
+     "title": "",
+     "similarity": 0.8465,
+     "credibility": 0.85
+    },
+    {
+     "domain": "nst.com.my",
+     "title": "",
+     "similarity": 0.8142,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-17",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-19",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-20",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "sinarharian.com.my",
+     "title": "",
+     "similarity": 0.9074,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-23",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_page",
+   "pages_tried": 1,
+   "pages_read": 0,
+   "sources": [
+    {
+     "domain": "reuters.com",
+     "title": "",
+     "similarity": 0.8143,
+     "credibility": 0.95
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-26",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-29",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-31",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-32",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-34",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-35",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "bharian.com.my",
+     "title": "",
+     "similarity": 0.8621,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-36",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "bharian.com.my",
+     "title": "",
+     "similarity": 0.8066,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-40",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-41",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-43",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-45",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-46",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-48",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-50",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-51",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-54",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-55",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-57",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-59",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-62",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-63",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-64",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-65",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-67",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-70",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7665,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-75",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-61",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-62",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.8106,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-63",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-66",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-69",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-70",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-72",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-73",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-74",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-77",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-83",
+   "lang": "en",
+   "label": 1,
+   "status": "match",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.9684,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "CES National Estimates produces data for the nation, and CES State and Metro Area produces estimates for all 50 States, the District of Columbia, Puerto Rico, the Virgin Islands, and about 450 metropolitan areas and divisions.",
+     "article_numbers": [
+      "50",
+      "450"
+     ],
+     "source_sentence": "CES National Estimates (CES-N) produces data for the nation, and CES State and Metro Area (CES-SA) produces estimates for all 50 States, the District of Columbia, Puerto Rico, the Virgin Islands, and about 450 metropolitan areas and divisions.",
+     "source_numbers": [
+      "50",
+      "450"
+     ],
+     "domain": "wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Current_Employment_Statistics",
+     "credibility": 0.75,
+     "similarity": 0.9646
+    }
+   ]
+  },
+  {
+   "id": "pf-real-84",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-61",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-62",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-63",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-66",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-69",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-70",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-72",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-73",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-74",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-76",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-77",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-84",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.894,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-85",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-01",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-02",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-03",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-06",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 3,
+   "pages_read": 3,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.8437,
+     "credibility": 0.75
+    },
+    {
+     "domain": "astroawani.com",
+     "title": "",
+     "similarity": 0.7851,
+     "credibility": 0.85
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7736,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-09",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-10",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-12",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-13",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-14",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-17",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-19",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-22",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-01",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-02",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-03",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-06",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "astroawani.com",
+     "title": "",
+     "similarity": 0.756,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-09",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-10",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-12",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-13",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-14",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-17",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-23",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "freemalaysiatoday.com",
+     "title": "",
+     "similarity": 0.8171,
+     "credibility": 0.8
+    },
+    {
+     "domain": "mof.gov.my",
+     "title": "",
+     "similarity": 0.784,
+     "credibility": 0.9
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-24",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  }
+ ]
+}

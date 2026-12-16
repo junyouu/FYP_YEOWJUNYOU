@@ -1,0 +1,5 @@
+system,tuned on this dev,dev accuracy,resampled dev estimate,sd,test accuracy
+"Fallback: Version 2, earlier settings",False,0.7714285714285715,0.7714285714285715,0.0,0.7941176470588235
+"Version 2, fusion tuned on this dev set",True,0.7828571428571428,0.7451428571428571,0.012828539611796376,0.7647058823529411
+"New system, its current settings (notebook 16)",False,0.7657142857142857,0.7657142857142857,0.0,0.7764705882352941
+"New system, fusion tuned on this dev set",True,0.7942857142857143,0.7708571428571429,0.012375090187261555,0.7823529411764706

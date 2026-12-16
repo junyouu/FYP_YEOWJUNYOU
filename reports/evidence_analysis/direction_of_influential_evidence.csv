@@ -1,0 +1,13 @@
+setting,article language,most influential passage,article class,articles,points the right way,strong passages,"strong, right way"
+"candidate (sim >= 0.35, power 4)",English,same language,fake,85,0.6588235294117647,35,0.11428571428571428
+"candidate (sim >= 0.35, power 4)",English,same language,real,128,0.3984375,49,0.9795918367346939
+"candidate (sim >= 0.35, power 4)",Malay,same language,fake,11,0.5454545454545454,2,0.0
+"candidate (sim >= 0.35, power 4)",Malay,same language,real,52,0.5961538461538461,40,1.0
+"candidate (sim >= 0.35, power 4)",Malay,cross-language,fake,12,0.25,3,0.0
+"candidate (sim >= 0.35, power 4)",Malay,cross-language,real,45,0.5555555555555556,21,1.0
+"fallback (sim >= 0.55, power 1)",English,same language,fake,70,0.5857142857142857,20,0.15
+"fallback (sim >= 0.55, power 1)",English,same language,real,113,0.5486725663716814,36,0.9722222222222222
+"fallback (sim >= 0.55, power 1)",Malay,same language,fake,9,0.3333333333333333,1,0.0
+"fallback (sim >= 0.55, power 1)",Malay,same language,real,40,0.775,25,1.0
+"fallback (sim >= 0.55, power 1)",Malay,cross-language,fake,8,0.25,2,0.0
+"fallback (sim >= 0.55, power 1)",Malay,cross-language,real,42,0.7142857142857143,14,1.0

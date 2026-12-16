@@ -1,0 +1,2801 @@
+group,subset,expected,langdetect only,original detector,lingua,+ script check,+ window voting,+ Malay-relatives check (system)
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"English, 50 words",en,en,en,en,en,en,en
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,other,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,other,ms,other,ms,ms,other
+Dataset articles,"Malay, 50 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 50 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"English, 80 words",en,en,en,en,en,en,en
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,other,ms,other,ms,ms,other
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 80 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"English, 150 words",en,en,en,en,en,en,en
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,other,ms,other,ms,ms,other
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,ms,ms,ms,ms
+Dataset articles,"Malay, 150 words",ms,ms,ms,other,ms,ms,ms
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,other,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,other,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,en,en,en,en,en,en,en,en
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,other,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,other,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,other,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,other,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,ms,ms,ms,ms,ms,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,ms,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,ms,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,ms,ms,ms,ms
+Wikipedia,id,other,ms,ms,ms,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,ms,ms,ms,other
+Wikipedia,id,other,ms,ms,ms,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,ms,ms,ms,other
+Wikipedia,id,other,ms,ms,other,ms,ms,ms
+Wikipedia,id,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,ms,ms,ms,other
+Wikipedia,jv,other,ms,ms,ms,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,ms,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,ms,ms,ms,ms
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,other,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,other,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,ms,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,jv,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,ms,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,ms,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,ms,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,ms,ms,ms,other
+Wikipedia,su,other,ms,ms,ms,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,en,en,en,en,en,en
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,ms,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,ms,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,su,other,ms,ms,other,ms,ms,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,tl,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,vi,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,en,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,en,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,en,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,ms,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,ms,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,en,other,other,other,other
+Wikipedia,zh,other,other,en,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,zh,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,ms,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,en,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,ta,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,es,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,fr,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,de,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,it,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,pt,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Wikipedia,nl,other,other,other,other,other,other,other
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,ms,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,ms,en,ms,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,ms,en,ms,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,ms,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,ms,en,ms,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,ms,other,ms,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,ms,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,en,ms,en,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,ms,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,ms,en,ms,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,ms,en,ms,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,ms,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,other,en,en,en
+Mixed,Malay + 30% English,ms,ms,ms,other,ms,ms,ms
+Mixed,English + 30% Malay,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,en,en,en,en,en,en,en,en
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms
+End-to-end set,ms,ms,ms,ms,ms,ms,ms,ms

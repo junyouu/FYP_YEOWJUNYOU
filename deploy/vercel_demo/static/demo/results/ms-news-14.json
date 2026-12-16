@@ -1,0 +1,584 @@
+{
+ "request_id": 3,
+ "system_version": "final",
+ "language": "ms",
+ "language_confidence": 1.0,
+ "verdict": "True",
+ "final_score": 0.7418,
+ "confidence": 0.4837,
+ "classifier": {
+  "p_real": 0.75,
+  "label": "real",
+  "top_terms": {
+   "real": [
+    [
+     "turut",
+     0.56
+    ],
+    [
+     "kata",
+     0.447
+    ],
+    [
+     "lawat",
+     0.374
+    ],
+    [
+     "babit",
+     0.248
+    ],
+    [
+     "ibrahim",
+     0.237
+    ]
+   ],
+   "fake": [
+    [
+     "perdana menteri",
+     -0.558
+    ],
+    [
+     "oktober",
+     -0.477
+    ],
+    [
+     "kuala",
+     -0.314
+    ],
+    [
+     "lapor",
+     -0.225
+    ],
+    [
+     "facebook",
+     -0.214
+    ]
+   ]
+  }
+ },
+ "claims": [
+  {
+   "text": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu.",
+   "position": 2,
+   "checkworthiness": 2.6,
+   "query": "KUALA Ibrahim Dhaka 7 8 Dis",
+   "translated": "(AFP image) KUALA LUMPUR: Prime Minister Anwar Ibrahim's visit to Dhaka, Bangladesh, scheduled for December 7 and 8, was postponed due to the country's slump and prolonged risk of political violence.",
+   "query_en": "LUMPUR Anwar Ibrahim's Dhaka 7 8",
+   "n_retrieved": 19,
+   "n_evidence": 5,
+   "evidence_raw": 0.9977,
+   "reasons": [
+    "early in article",
+    "numbers",
+    "named entities"
+   ],
+   "query_ms": ""
+  },
+  {
+   "text": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+   "position": 9,
+   "checkworthiness": 1.9,
+   "query": "Anwar menteri mengadakan Dhaka Oktober 2024",
+   "translated": "He met Anwar when the prime minister was on an official visit to Dhaka in October 2024.",
+   "query_en": "met Anwar visit Dhaka October 2024",
+   "n_retrieved": 20,
+   "n_evidence": 5,
+   "evidence_raw": 0.3956,
+   "reasons": [
+    "numbers",
+    "named entities"
+   ],
+   "query_ms": ""
+  },
+  {
+   "text": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus.",
+   "position": 3,
+   "checkworthiness": 1.7,
+   "query": "Facebook Anwar penangguhan menyasarkan Muhammad Yunus",
+   "translated": "In a Facebook post today, Anwar said the suspension also took into account the reported fire incident that targeted the home of his friend Muhammad Yunus.",
+   "query_en": "Facebook Anwar suspension targeted Muhammad Yunus",
+   "n_retrieved": 19,
+   "n_evidence": 5,
+   "evidence_raw": 0.0176,
+   "reasons": [
+    "named entities",
+    "reporting/factual verb"
+   ],
+   "query_ms": ""
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu.",
+   "source": "google_news",
+   "title": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik",
+   "passage": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2FlRnhvSHRuOTAwYmVSNEFLeGs2alNHZjdfWV9HX3d5UmdabVFtbERxanVqR3RRZ0NRaTJpRjN6NUxCR0lLek13dFdFOXdyLWgxOU52ZUF5VlhmQTNJbU5oODE5RW9LcE5TSUZSSGxwSkNxclNiOFVuZTJFSzNvVE52WnlQQUhfUll6blFpdXd3WWdxLWxGNDZBZDFoSE5tQ2hzb1RSSjNyZWtGTE5r0gG0AUFVX3lxTE1nMHNLd1dIUGF4WXV1X3o3a1JjbmZXRmtUbkZfZW9UMFN4MmtaWG1kaW01Z1doWm9KWDFJTkdqS3ZDSi1hZUNydzItWmphaHprdHRfb2lYMTdiZmdZZVkyMU5VcVp6RnN5MnQxS2Z5YVJYSWJKOTdDLVZueVpDY1BkcmZqeS1LMTk3cnljS0lrWW90MjA3dU94YXBxRXQ1bU9DcHJqbDFqVEFxclBIdlJNZDE4SQ?oc=5",
+   "domain": "hmetro.com.my",
+   "lang": "ms",
+   "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.8608,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9995,
+    "neutral": 0.0002,
+    "contradiction": 0.0003
+   },
+   "support": 0.9994,
+   "credibility": 0.75,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malay-language newspaper (Harian Metro)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu."
+  },
+  {
+   "claim": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu.",
+   "source": "google_news",
+   "title": "Anwar postpones Dec 7-8 Bangladesh visit amid political turmoil, risk of violence",
+   "passage": "Anwar postpones Dec 7-8 Bangladesh visit amid political turmoil, risk of violence",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOVRHNnF4eEU3amp1dXNMcE1uOUJMRmoyV1ltUWVNaUNpZkdBU01NcG13M2pMRTA5S2RDMDJlck1RT0wyOVdFeFVNRE1CM3BGemRUWmhIQW1BR3FqU2VDRS1kQXJ4OWo1eVR1eERsZHJkTTM2c192YkNZR0lGWlV0NmFDNnA2S3FCb291U0RSQmhZNEpUYnRSTkNIc08zRmNWc19JRmZuYl9aYVBScWplS09LS0hWV0VDQm9FalZzeGRiUFFrQVRZZ2h0TFM4LWFOQ0g1MNIB2gFBVV95cUxQeGE3ZFl4TXZQM3I3VkxuZTZKcUk3dGdDODJmMkl3akdoTk5tR0hjZ2hjZkJ3SmpCS0pZMHQxWm1wWGNmcXVDeUpDRHJTX004UUxzU1oyRnRfTnVCazdxNGU1Y0VzSDU5MGZJSnVBYTA3dW5RWlJ2ZEp3WHROUWNHWTN3Z1N3LWhva1RoZzRiQ1lrX3ZlcXFSeDFLbXlrV3ZERmRaWWF1NklqdHdiaWlZbjFpRjhZX3NsZTJqQXJrU1hyQzRhdS1SRURXY3ZoNTg2VTlLczFFTHZfUQ?oc=5",
+   "domain": "malaymail.com",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.8465,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9933,
+    "neutral": 0.0058,
+    "contradiction": 0.0009
+   },
+   "support": 0.9929,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian news outlet (Malay Mail)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu."
+  },
+  {
+   "claim": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu.",
+   "source": "google_news",
+   "title": "Anwar postpones Bangladesh visit amid political turmoil",
+   "passage": "Anwar postpones Bangladesh visit amid political turmoil",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZy1peDFVdUVEYU54by1zSE5TZnkxUHRFa1prLVZRcmVjRFFteVdhejJzenc0ZHNPUjBuekRfNVI1Rml6b2ZUUzExQUFoVVNlMFZiVnY4QUNMR3FNbWdOT0FMY19VNUdFU1JVZUJKT29QUzdDVmFKYjJNeGNKYmlxd1J0dVB3eF9HaDc3bk1CZ0tFZmM0YnBlVjdIeDY2NHJOOEdnRXZPbWhsTGhoWFVLRg?oc=5",
+   "domain": "sinardaily.my",
+   "lang": "ms",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.8197,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9994,
+    "neutral": 0.0002,
+    "contradiction": 0.0004
+   },
+   "support": 0.9992,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu."
+  },
+  {
+   "claim": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu.",
+   "source": "google_news",
+   "title": "Anwar postpones Bangladesh visit amid political unrest",
+   "passage": "Anwar postpones Bangladesh visit amid political unrest",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTVyQmM0alNvSHBzM2k1MF9OcFNnQVRDYUg5Q2xaNWpjaHlWbkJvcFFXcW5xNVN0NVljOTRLeUJFSm91MU1IS0R5NXJNRVBZc1hYSkZXTmVXc3VzTnktOUgyNkJaOFd2WVlJd2hOOGxJdktqa0xZN3NaRTNEVmpmQk8tMGZnYjJQMkN4ZzRpbzFBQkc4U0JObHg2dEVyak1XUE1EUnJDZ1LSAa4BQVVfeXFMTThYUk4yM19GcE5XQ0U2cFVnR0dnT282ejFPTVhCTGlRZWFBUUZxa2xNdzYyVG5SODJJU1VDWW1Pck0zOW9mY1Y1LVJSVGJ5MFQtZE0waXNkXzYwM1E0c0lia3cyX21iUV9wZkVQQ2g4aS1OX3NXcnYxSGhkbHgtS0NhcUJKc3B4NjRFSjc0U3RLUm81cEtDV1d2WHIwQjFZb1JIUVotS0VLaGlndXdn?oc=5",
+   "domain": "nst.com.my",
+   "lang": "en",
+   "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.8142,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9994,
+    "neutral": 0.0002,
+    "contradiction": 0.0004
+   },
+   "support": 0.9992,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Major Malaysian newspaper (New Straits Times)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu."
+  },
+  {
+   "claim": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu.",
+   "source": "google_news",
+   "title": "Lawatan PM ke Bangladesh ditunda susulan kemelut politik",
+   "passage": "Lawatan PM ke Bangladesh ditunda susulan kemelut politik",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUVWMnhQWl96T1R2cnNkX1VMQTVRVnNpZ1JDby1lZk5uMWtYME9MYmE1NEotSkdKQWtMNGpzcHpnVDY4TkFFNXdzQk9YZFRGTDhmbTlscEZPTXZrNmJOenNLUXJiTTVVU3phUTlaUEdJNTMzWHpTbUUya1c5ZjJtcFJ0azQ0V1U5ZFV5Y2dXeWVrVkw4Ym9jSUluVGJONVJaMmp6UWZuWW5taDZ6TlNwSEU2V0lLWklROFdRN2J6LS13aGc1S2FMUXFmUmg?oc=5",
+   "domain": "berita.rtm.gov.my",
+   "lang": "ms",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.8011,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9994,
+    "neutral": 0.0002,
+    "contradiction": 0.0003
+   },
+   "support": 0.9992,
+   "credibility": 0.9,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian public broadcaster (RTM)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis ini ditunda berikutan kemelut dan risiko keganasan politik berpanjangan di negara itu."
+  },
+  {
+   "claim": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+   "source": "google_news",
+   "title": "Lawatan rasmi: Anwar tiba di Bangladesh",
+   "passage": "Lawatan rasmi: Anwar tiba di Bangladesh",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN3oxX3ZlalZLOEtSdlF4blVjTlFTdTJRLXNDeHN3VDNfaUtncjF2dU1pUTdNZlEyUzhWY1BQZjZxSXNvX0VJcXJHbHVENVhTNG9BcXRJOXk5NTJ6dFFTZTlXMDZIWDNOUHA3LVNhV1VnQkMyREttQndJLWI0bUF6UWd2ZWh0SXRlNEdRWW9QNlhxUQ?oc=5",
+   "domain": "astroawani.com",
+   "lang": "ms",
+   "published": "Fri, 04 Oct 2024 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.735,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9995,
+    "neutral": 0.0002,
+    "contradiction": 0.0003
+   },
+   "support": 0.9994,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian broadcaster (Astro Awani)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024."
+  },
+  {
+   "claim": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+   "source": "google_news",
+   "title": "PM Anwar dijadual ke Dhaka, tingkat hubungan dengan Bangladesh",
+   "passage": "PM Anwar dijadual ke Dhaka, tingkat hubungan dengan Bangladesh",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONWlCODd3ZFlTZFdSS3pqR0YtbjNxcWJ3WldmMEVjR0ZPWUlPZk9nYk1qZHgzQTBlZkxEZ1Rad2FjZGNiVEUyQnFFWUNlR0ZCNnhQcVBnaWVZSmRJcUZPRnFpSjlNelAxSmxlTE9BTExVMU1fTWF3NzM0Q0t0X2RiMl90WEN5Nm11eS0wSFVxUUpNWlZ1b21JLUNPRUhhT3BiWXhrZFFtN3NPczBTZXNmMnR6QTlfQnRSZmtsVWsxNkl2TERYY29ySWRCUnRGcTQzVW1j?oc=5",
+   "domain": "berita.rtm.gov.my",
+   "lang": "ms",
+   "published": "Tue, 01 Oct 2024 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.7065,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0024,
+    "neutral": 0.9968,
+    "contradiction": 0.0008
+   },
+   "support": 0.002,
+   "credibility": 0.9,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian public broadcaster (RTM)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024."
+  },
+  {
+   "claim": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+   "source": "google_news",
+   "title": "Anwar dijadual adakan perbincangan bersama Ketua Penasihat Bangladesh",
+   "passage": "Anwar dijadual adakan perbincangan bersama Ketua Penasihat Bangladesh",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeEZ0TTRncjNudzRHVFJMWHFWNExMTW9oU1RlbkhKZS0tRVRjRG13YURjaHNRc2FHUDhYa0RVLUlubXpFczZLbEE0WlhOWlVZbW9jeG9FS08xcmE2WFlwSEc5MGw0cnlBZ3JpR2h4R0cxNVpTVGV1NzI3UWhlVVVVNWFRazhKR3VuZmJTcnlBV2lhM3BBaWVKNjF2bDZfR3B2X1Q0S1ZyLTB2RnNfWkE2NW9lRQ?oc=5",
+   "domain": "utusan.com.my",
+   "lang": "ms",
+   "published": "Fri, 04 Oct 2024 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.6816,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9974,
+    "neutral": 0.0022,
+    "contradiction": 0.0004
+   },
+   "support": 0.9972,
+   "credibility": 0.8,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malay-language newspaper (Utusan Malaysia)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024."
+  },
+  {
+   "claim": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+   "source": "google_news",
+   "title": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik",
+   "passage": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR2xKWUhJN1hMRnh0ZGluWEdkY0N2OXBndWV6bTNWYWctaFpTZVE3SnpteXlUa0FPQW1KdUNVT2sya0N6N0RmbkFHOU82YW11cGlTcXVFb0dxc3AyQWtvUl9aWFR4REZadndiMFAzN0ZDb3B4YmE0TDNjWVM0WHJKWF9zQ1JWdi1ubVZRY0VXN1NnRVExNDA0ZC1TVkxDMW40TWlDZVBIbTRTMmlRZ3ZxbmxMYTI1cWd6Ukt5Q1RNTndyNlUtQXBycA?oc=5",
+   "domain": "freemalaysiatoday.com",
+   "lang": "ms",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.6034,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0001,
+    "neutral": 0.0006,
+    "contradiction": 0.9994
+   },
+   "support": -0.4996,
+   "credibility": 0.8,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian news outlet (Free Malaysia Today)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024."
+  },
+  {
+   "claim": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+   "source": "google_news",
+   "title": "Anwar postpones trip to Bangladesh due to political unrest",
+   "passage": "Anwar postpones trip to Bangladesh due to political unrest",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UeU5oNl93UHN2WUc0R29IYlVMbDFMQXhMXzlZX3hfTTJTNHRYd2hLNW5ZWFV2Q1hqZC1PMkxuWS1DOFFGN3JwTTFwWXE5Nks2?oc=5",
+   "domain": "theedgemalaysia.com",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.5518,
+   "nli_label": "contradiction",
+   "nli_scores": {
+    "entailment": 0.0001,
+    "neutral": 0.0015,
+    "contradiction": 0.9984
+   },
+   "support": -0.4991,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian business newspaper (The Edge)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024."
+  },
+  {
+   "claim": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus.",
+   "source": "google_news",
+   "title": "Malaysian PM Anwar Ibrahim postpones Bangladesh visit, cites arson at Muhammad Yunus’ home",
+   "passage": "Malaysian PM Anwar Ibrahim postpones Bangladesh visit, cites arson at Muhammad Yunus’ home",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzZVMEJ0MC1NMkFsWnIyM24tWGhaaV9GNEdybHRBSjN1cU5qYkVCUXd3WER4aXRyamxoVFRjRHlqTEtMZTRybS14REdhYlFXN0gzdW1iREw2TVhFWFl2UmkyNFdKSlVfMkdGa2NNVWttUVIya1k3SnBJS0ZucWE2S0dsdUluYmxVdUEtZEhTalZNcVlsOWxhb2dDa05TSzNmOTlFZkNiVl9WRTRlc2dtVEpJQWg1bWgtTUpfQkQ0MkRjTkxYdnfSAcsBQVVfeXFMTkpWa0lpeGE1Vm5LNG9LZXVFN0lCQklJVGJRSElndDBEVVdSQU5HR0otX3NYSjJ1Y2E0OVROOWVzM083bWk2enRxeUdTbzNUYU1XNktoVHNMRVlYcFpCdVZ5TG5JeDFoWDdveTk0QkItOXpfbi12RWhfUGJuaDM5X1FBd1AxLWVGY200SURCM2hqZVM2Wk5VLW53OHZYeTlYSEhJaUItVmF3ZktBclNsS08zVUEyUGdjRHVzQXFfZzZtRExod1M2c2psWU0?oc=5",
+   "domain": "theprint.in",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.561,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0015,
+    "neutral": 0.9981,
+    "contradiction": 0.0003
+   },
+   "support": 0.0014,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus."
+  },
+  {
+   "claim": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus.",
+   "source": "google_news",
+   "title": "Malaysian PM cites political turmoil, fire at Yunus’s home for postponing Bangladesh visit",
+   "passage": "Malaysian PM cites political turmoil, fire at Yunus’s home for postponing Bangladesh visit",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVGtfX1pERVBUUF91Vmw1d3R6YVdfd3ZOM1J1bkkzdFV6OUk5cDJNaFB0VVFTNjFTUDV1WWVRVnc1bDJFVnU4Tmp3a284NXRvcFhZTHd2T1BsM3Q2UlU5VVBXdng2enhIbF9QczF4NlRGcjN6RU5OaGxkdkxTV1pnamFhQVJteHVobTFnODVYRW1OMXQ2MTBRNVBrMW5sS0NyWFV3T1pjNFZwejBpeExESXpsUWZXcGdQaHQ4RzRfY2RyenQxU2JBUU9oV2hjRnJfSTNSSGlGQnlpSnhPRGVLS1NRQQ?oc=5",
+   "domain": "thedailystar.net",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.5436,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0661,
+    "neutral": 0.932,
+    "contradiction": 0.0019
+   },
+   "support": 0.0651,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus."
+  },
+  {
+   "claim": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus.",
+   "source": "google_news",
+   "title": "Malaysian PM cites political violence in Bangladesh, including arson at Yunus's residence, for postponed visit",
+   "passage": "Malaysian PM cites political violence in Bangladesh, including arson at Yunus's residence, for postponed visit",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGxTZmtIVXo4dDlFWWZLTG9sNEVnMkVzRklvUDVJVGU4Vms0TW9GT3dXNGNUdGF5YTNHbTRwejBId2M5YmdXZW1MbTBlRmczcmZUOFRHenJ1eWVoSzBqbzZPVml6QU1wa1J4a0l6aS1rb0NfSGVEUmxPUlNqLThiUVVTWl9fbzZ2eVJtcXFCcGdvYXhSQTlSYkh4ODVVaHdDVVNoZFpBQmV4MzhyWU84c2dvWFJURTY1SXJMaA?oc=5",
+   "domain": "tbsnews.net",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 06:07:38 GMT",
+   "rating": "",
+   "similarity": 0.5123,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0123,
+    "neutral": 0.9832,
+    "contradiction": 0.0045
+   },
+   "support": 0.01,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus."
+  },
+  {
+   "claim": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus.",
+   "source": "google_news",
+   "title": "Anwar tangguh lawatan susulan krisis politik di Bangladesh | Sinar Harian",
+   "passage": "Anwar tangguh lawatan susulan krisis politik di Bangladesh | Sinar Harian",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzdTdFltUGszem5WcTB5Ym1uYlNvQXRSZUFXTTdoXzZwandBRmh1V0NSV2lEN2ljTHZnZDg5NUo1QVRfei1rNWs4YVg4Tk1ucVBMdnIwTGJ4b0tMX2xNMWNLazBXWmRKWjdhRGQ3UXM3RzhCeVY0QU5WT1oyN096Mm1JTTVweHFJR1JfWEl1OVFNemFfMm53YVhmcFJSaWhTeW1uVVJueHhSd3ZRc2hFM0k3ZkFfU2RTd1HSAVxBVV95cUxNaUVxd3ZNTC11TVJaLURSNHhROGw3Y0QtU0NYTUNiN1hCZVByS005UVNpUkhYOEthSHktRGREcFRtMXVwOVFvWGxwNlNwVHlsTnlEMlVQNl9yeTFmeA?oc=5",
+   "domain": "sinarharian.com.my",
+   "lang": "ms",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.4684,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0002,
+    "neutral": 0.9995,
+    "contradiction": 0.0003
+   },
+   "support": 0.0001,
+   "credibility": 0.8,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malay-language newspaper (Sinar Harian)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus."
+  },
+  {
+   "claim": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus.",
+   "source": "google_news",
+   "title": "Anwar tangguh lawatan ke Bangladesh susuli pergolakan politik",
+   "passage": "Anwar tangguh lawatan ke Bangladesh susuli pergolakan politik",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjRwMHdqQlpKUUdaemJvNlZhdUM3VElmcG5LTVhyLTFyeFQ5X0xZM3EyM1Jhd3Z3UkJkdm5iNmk0cDBWS0dRbDcwQmY2U0hLZkpsbTBvRE1iVmdJSXRLMmtRdDBZV0NTd3d2ZGpfSEppQ3NkdDBWWjZiOXczcENuVEkzOVhfN0dEdkp2d0p5bDA1Y0NlVGdKbk1uZkFUUmVkWkdWZkJB?oc=5",
+   "domain": "berita.mediacorp.sg",
+   "lang": "ms",
+   "published": "Mon, 30 Nov 2026 12:06:29 GMT",
+   "rating": "",
+   "similarity": 0.4446,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0002,
+    "neutral": 0.9995,
+    "contradiction": 0.0003
+   },
+   "support": 0.0001,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden kebakaran yang dilaporkan menyasarkan kediaman sahabatnya Muhammad Yunus."
+  }
+ ],
+ "fusion": {
+  "verdict": "True",
+  "final_score": 0.7418,
+  "confidence": 0.4837,
+  "p_real": 0.75,
+  "evidence_score": 0.7351,
+  "evidence_raw": 0.4703,
+  "w1": 0.45,
+  "w2": 0.55,
+  "n_evidence": 15,
+  "notes": []
+ },
+ "source_status": {
+  "wikipedia": "cached (1); cached (5); cached (5)",
+  "google_news": "cached (5); cached (5); cached (5)",
+  "sebenarnya": "cached (5); cached (0); cached (0)",
+  "google_factcheck": "cached (0); cached (0); cached (0)",
+  "wikipedia (en)": "cached (5); cached (5); cached (5)",
+  "google_news (en)": "cached (5); cached (5); cached (5)",
+  "google_factcheck (en)": "cached (0); cached (0); cached (0)"
+ },
+ "explanation": "The Malay language model rates the article's wording 0.75 likely to be real news. 3 key claim(s) were checked against 15 relevant evidence passages: 7 support, 2 contradict and 6 are neutral. Strongest evidence: berita.rtm.gov.my (credibility 0.90) supports the claim \"(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadualkan pada 7 dan 8 Dis\": \"Lawatan PM ke Bangladesh ditunda susulan kemelut politik\"",
+ "timings_s": {
+  "language_detection": 0.047,
+  "classifier": 0.279,
+  "claim_extraction": 0.001,
+  "retrieval": 0.01,
+  "semantic_matching": 14.574,
+  "figure_check": 1.144,
+  "nli": 7.588,
+  "credibility": 0.001,
+  "fusion": 0.0,
+  "total": 23.644
+ },
+ "figure_check": {
+  "status": "no_comparable_sentence",
+  "pages_tried": 4,
+  "pages_read": 4,
+  "sources": [
+   {
+    "domain": "hmetro.com.my",
+    "title": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik",
+    "similarity": 0.8608,
+    "credibility": 0.75
+   },
+   {
+    "domain": "malaymail.com",
+    "title": "Anwar postpones Dec 7-8 Bangladesh visit amid political turmoil, risk of violence",
+    "similarity": 0.8465,
+    "credibility": 0.85
+   },
+   {
+    "domain": "nst.com.my",
+    "title": "Anwar postpones Bangladesh visit amid political unrest",
+    "similarity": 0.8142,
+    "credibility": 0.85
+   },
+   {
+    "domain": "berita.rtm.gov.my",
+    "title": "Lawatan PM ke Bangladesh ditunda susulan kemelut politik",
+    "similarity": 0.8011,
+    "credibility": 0.9
+   }
+  ],
+  "conflicts": [],
+  "matches": []
+ }
+}

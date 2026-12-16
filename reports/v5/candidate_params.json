@@ -1,0 +1,40 @@
+{
+  "classifier": {
+    "file": "models/malay_lr_hoax_pipeline.joblib",
+    "preprocessing": "ms_clean",
+    "best_params": {
+      "clf__C": 10,
+      "clf__class_weight": null
+    },
+    "cv_accuracy": 0.9233608096130945,
+    "training_rows": {
+      "corpus": 27986,
+      "sebenarnya_fake": 935,
+      "sebenarnya_real": 607
+    },
+    "real_item_weight": 1.540362438220758
+  },
+  "fusion": {
+    "FUSION_W1": 0.65,
+    "FUSION_W2": 0.35,
+    "CLAIM_AGGREGATION": "pool",
+    "EVIDENCE_MIN_SIMILARITY": 0.35,
+    "SIMILARITY_POWER": 4.0,
+    "TRUE_THRESHOLD": 0.51,
+    "FALSE_THRESHOLD": 0.49,
+    "NO_EVIDENCE_MARGIN": 0.65
+  },
+  "dev": {
+    "correct": 139,
+    "articles": 172,
+    "accuracy": 0.8081395348837209,
+    "resampled_estimate": 0.7930232558139535
+  },
+  "recommended_for_test": true,
+  "test_set_used": true,
+  "test_accuracy": 0.7398843930635838,
+  "test_scored_on": "2026-12-02",
+  "test_correct": 128,
+  "test_ci": "0.67-0.81",
+  "test_vs_fallback_mcnemar_p": 0.7283324808813632
+}

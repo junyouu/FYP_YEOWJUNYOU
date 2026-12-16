@@ -1,0 +1,9 @@
+component,method,trained here?,settings,how the settings were chosen
+Claim extraction,"Rule-based check-worthiness score (numbers, names, reporting verbs, headline/lead position)",No,Cue scores set by hand; 3 claims per article,Not tuned
+Query building,"Keywords: drop function and attribution words, keep names/numbers, then the rarest words",No,"6-term query, 3-term fallback",Design changes (v2) chosen by inspecting dev Malay articles (notebook 12)
+Sources,"Wikipedia (en/ms), Google News RSS (MY), Sebenarnya.my, Google Fact Check API",No,5 results per source,Not tuned
+Query translation (Malay claims only),facebook/nllb-200-distilled-600M translates each Malay claim into English,No (pretrained),Greedy decoding,Adopted on dev in notebook 12
+Semantic matching,"sentence-transformers/paraphrase-multilingual-mpnet-base-v2 (multilingual sentence embeddings), cosine similarity",No (pretrained),Top 5 passages with cosine >= 0.35,"Set by hand, checked on 10 keep/drop pairs (notebook 08)"
+NLI,joeddav/xlm-roberta-large-xnli (XLM-R Large fine-tuned on XNLI by its authors),No (pretrained),"support = P(entail) - w x P(contradict); w = 0.5 for news/Wikipedia, 1 for fact-checkers","w chosen on dev in notebook 12 (16 combinations: model x w x rating reading); mDeBERTa tried, not adopted"
+Credibility,Iffy News index -> curated trusted list -> .gov/.edu -> 0.5,No,"Iffy's own scores; trusted-list scores, gov 0.9, edu 0.8, unknown 0.5",Set by hand
+Evidence scoring (in fusion),"Credibility x similarity^power weighted mean of support, pooled over claims",No,"aggregation, min similarity, similarity power","TUNED on dev (Step 1 of fusion_tuning.tune), with the fusion weight and thresholds"

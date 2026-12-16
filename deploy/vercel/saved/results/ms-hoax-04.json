@@ -1,0 +1,259 @@
+{
+ "request_id": 4,
+ "system_version": "final",
+ "language": "ms",
+ "language_confidence": 1.0,
+ "verdict": "False",
+ "final_score": 0.4493,
+ "confidence": 0.1015,
+ "classifier": {
+  "p_real": 0.1635,
+  "label": "fake",
+  "top_terms": {
+   "real": [
+    [
+     "mac",
+     0.491
+    ],
+    [
+     "pakai",
+     0.34
+    ],
+    [
+     "keledar",
+     0.226
+    ],
+    [
+     "mabuk",
+     0.189
+    ],
+    [
+     "tali pinggang",
+     0.159
+    ]
+   ],
+   "fake": [
+    [
+     "jpj",
+     -0.925
+    ],
+    [
+     "jabat angkut",
+     -0.548
+    ],
+    [
+     "naik",
+     -0.533
+    ],
+    [
+     "denda",
+     -0.374
+    ],
+    [
+     "ketika pandu",
+     -0.269
+    ]
+   ]
+  }
+ },
+ "claims": [
+  {
+   "text": "Kadar Denda JPJ Dinaikkan 1 Mac 2017",
+   "position": 0,
+   "checkworthiness": 3.2,
+   "query": "Denda JPJ Dinaikkan 1 Mac 2017",
+   "translated": "JPJ Fines Rates Increased to 1 March 2017",
+   "query_en": "JPJ Fines Rates Increased 1 2017",
+   "n_retrieved": 19,
+   "n_evidence": 5,
+   "evidence_raw": 0.3661,
+   "reasons": [
+    "headline/lead",
+    "numbers",
+    "named entities"
+   ],
+   "query_ms": ""
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "Kadar Denda JPJ Dinaikkan 1 Mac 2017",
+   "source": "sebenarnya",
+   "title": "JPJ Kutip Wang RM100 Daripada Peserta Program myLesen GDL Bagi Urusan Pendaftaran?",
+   "passage": "PALSU : Tular di media sosial dakwaan bahawa Jabatan Pengangkutan Jalan (JPJ) mengutip bayaran sebanyak RM100 daripada peserta Program myLesen GDL bagi urusan pendaftaran. SEBENARNYA : Jabatan Pengangkutan Jalan (JPJ) menafikan mengutip bayaran sebanyak RM100 kepada peserta Program myLesen GDL bagi urusan pendaftaran. JPJ berkata program itu diwujudkan bagi melesenkan pemandu kenderaan barangan dan menyediakan peluang pekerjaan",
+   "url": "https://sebenarnya.my/jpj-kutip-wang-rm100-daripada-peserta-program-mylesen-gdl-bagi-urusan-pendaftaran/",
+   "domain": "sebenarnya.my",
+   "lang": "ms",
+   "published": "2017-11-23T21:42:41",
+   "rating": "",
+   "similarity": 0.5202,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0044,
+    "neutral": 0.9944,
+    "contradiction": 0.0012
+   },
+   "support": 0.0032,
+   "credibility": 1.0,
+   "credibility_category": "fact_checker",
+   "credibility_reason": "Malaysian government fact-checking portal (MCMC)",
+   "snippet": "PALSU : Tular di media sosial dakwaan bahawa Jabatan Pengangkutan Jalan (JPJ) mengutip bayaran sebanyak RM100 daripada peserta Program myLesen GDL bagi urusan pendaftaran. SEBENARNYA : Jabatan Pengangkutan Jalan (JPJ) menafikan mengutip bayaran sebanyak RM100 kepada peserta Program myLesen GDL bagi urusan pendaftaran. JPJ berkata program itu diwujudkan bagi melesenkan pemandu kenderaan barangan dan menyediakan peluang pekerjaan",
+   "title_is_claim": true,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "Kadar Denda JPJ Dinaikkan 1 Mac 2017"
+  },
+  {
+   "claim": "Kadar Denda JPJ Dinaikkan 1 Mac 2017",
+   "source": "sebenarnya",
+   "title": "JPJ Kenakan Kompaun RM300 Kerana Lewat Perbaharui Lesen?",
+   "passage": "PENJELASAN : Tersebar luas sebuah mesej yang dikitar semula, yang mendakwa kononnya pihak Jabatan Pengangkutan Jalan (JPJ) mengenakan kompaun kepada kesalahan tidak memperbaharui lesen memandu yang tamat tempoh sepertimana yang tular di media sosial. Versi Terkini. Tular: Oktober 2017 Versi Terdahulu. Tular: Januari 2017 Versi Terdahulu. Tular: Disember 2016 JPJ memperjelaskan bahawa risalah yang tersebar luas di laman",
+   "url": "https://sebenarnya.my/jpj-kenakan-kompaun-rm300-kerana-lewat-perbaharui-lesen/",
+   "domain": "sebenarnya.my",
+   "lang": "ms",
+   "published": "2017-10-09T06:40:04",
+   "rating": "",
+   "similarity": 0.5072,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9168,
+    "neutral": 0.0509,
+    "contradiction": 0.0323
+   },
+   "support": 0.8845,
+   "credibility": 1.0,
+   "credibility_category": "fact_checker",
+   "credibility_reason": "Malaysian government fact-checking portal (MCMC)",
+   "snippet": "PENJELASAN : Tersebar luas sebuah mesej yang dikitar semula, yang mendakwa kononnya pihak Jabatan Pengangkutan Jalan (JPJ) mengenakan kompaun kepada kesalahan tidak memperbaharui lesen memandu yang tamat tempoh sepertimana yang tular di media sosial. Versi Terkini. Tular: Oktober 2017 Versi Terdahulu. Tular: Januari 2017 Versi Terdahulu. Tular: Disember 2016 JPJ memperjelaskan bahawa risalah yang tersebar luas di laman",
+   "title_is_claim": true,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "Kadar Denda JPJ Dinaikkan 1 Mac 2017"
+  },
+  {
+   "claim": "Kadar Denda JPJ Dinaikkan 1 Mac 2017",
+   "source": "google_news",
+   "title": "Jangan Terpedaya Tawaran Lesen Terbang Di FB - JPJ",
+   "passage": "Jangan Terpedaya Tawaran Lesen Terbang Di FB - JPJ",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMThhd3JQS05ONzV4RU8xdnV5STRNTnFoaWREWGVFVk12SW96RWJFLVFYNVp4TWZobjRRc011VXY3UFRnZEhFY2thZy16SzFwOXBPYnFUQ1VUeTEzemlBSXNMTXFqb2k2REM4bmZFQ1VfOUVkeHBCRWNiUmRFRGdpdG5POG1sQWQ4eXduT01laWhZWFNvN3FMX3BvZTk2dw?oc=5",
+   "domain": "mstar.com.my",
+   "lang": "ms",
+   "published": "Tue, 28 Feb 2017 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.4916,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0122,
+    "neutral": 0.8755,
+    "contradiction": 0.1122
+   },
+   "support": -0.0439,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "Kadar Denda JPJ Dinaikkan 1 Mac 2017"
+  },
+  {
+   "claim": "Kadar Denda JPJ Dinaikkan 1 Mac 2017",
+   "source": "google_news",
+   "title": "JPJ & PDRM Traffic Summons & Compound Rates by Offence - UPDATED - Insights - Carlist.my",
+   "passage": "JPJ & PDRM Traffic Summons & Compound Rates by Offence - UPDATED - Insights - Carlist.my",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEY5NUpsalVVcnlLWFNzNjRpLWI2b0VMRWFqcmN0aG5lcWluak1jSzRrenItdFZOZ0liaHpWYjRMRUlzLVpNLVdGbF9ESDFROTUya3ctV3N2eXYteWtjbTgwQnkzcHpNMWhlUThXNGtPOGRQZ2lJaktXUXNBNXhfeE9PZnpGQlpKNXA4NjBTUHZIZDBQekV0N3JPSjBIaDQwek5FUllLaXVHQdIBugFBVV95cUxORTR0c2M5TG5HYm1Ld2UybTBSLTlNRjVlSUYyVnFITjdERlk5OXQ3YjlNY1JXQ1hEc2lCQ2gtcjFGMEMzeWRzY1RXMUhxSnhLT0Z4WGJobnhyVU5vdXpwODVHdVZZWngzeGQyZ09hcGptaXdqQlBGdHRkZGtnN01CTFVnYmh1eGwtcThoRDVtLVpOb2VKMjhLVjhsLVcyQXktSWV3eEVHQzNvcDUxLXFUQlVITk5aaWh5eXc?oc=5",
+   "domain": "carlist.my",
+   "lang": "en",
+   "published": "Wed, 29 Jul 2026 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.4752,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0653,
+    "neutral": 0.8711,
+    "contradiction": 0.0635
+   },
+   "support": 0.0335,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "Kadar Denda JPJ Dinaikkan 1 Mac 2017"
+  },
+  {
+   "claim": "Kadar Denda JPJ Dinaikkan 1 Mac 2017",
+   "source": "sebenarnya",
+   "title": "JPJ Kelantan Anjur Program Pembaharuan Cukai Jalan Di Karnival Maal Hijrah Kota Bharu?",
+   "passage": "PALSU : Tular di media sosial dakwaan bahawa Jabatan Pengangkutan Jalan (JPJ) Kelantan menganjurkan program pembaharuan cukai jalan motosikal di Karnival Maal Hijrah di Masjid Muhammadi, Kota Bharu, Kelantan. SEBENARNYA: JPJ Kelantan menafikan pihaknya menganjurkan dan mengalu-alukan kedatangan orang ramai untuk memperbaharui cukai jalan serta menyelesaikan urusan berkaitan di Karnival Maal Hijrah yang tular media",
+   "url": "https://sebenarnya.my/jpj-kelantan-anjur-program-pembaharuan-cukai-jalan-di-karnival-maal-hijrah-kota-bharu/",
+   "domain": "sebenarnya.my",
+   "lang": "ms",
+   "published": "2017-10-24T08:07:18",
+   "rating": "",
+   "similarity": 0.4666,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.6663,
+    "neutral": 0.3019,
+    "contradiction": 0.0317
+   },
+   "support": 0.6346,
+   "credibility": 1.0,
+   "credibility_category": "fact_checker",
+   "credibility_reason": "Malaysian government fact-checking portal (MCMC)",
+   "snippet": "PALSU : Tular di media sosial dakwaan bahawa Jabatan Pengangkutan Jalan (JPJ) Kelantan menganjurkan program pembaharuan cukai jalan motosikal di Karnival Maal Hijrah di Masjid Muhammadi, Kota Bharu, Kelantan. SEBENARNYA: JPJ Kelantan menafikan pihaknya menganjurkan dan mengalu-alukan kedatangan orang ramai untuk memperbaharui cukai jalan serta menyelesaikan urusan berkaitan di Karnival Maal Hijrah yang tular media",
+   "title_is_claim": true,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "Kadar Denda JPJ Dinaikkan 1 Mac 2017"
+  }
+ ],
+ "fusion": {
+  "verdict": "False",
+  "final_score": 0.4493,
+  "confidence": 0.1015,
+  "p_real": 0.1635,
+  "evidence_score": 0.6831,
+  "evidence_raw": 0.3661,
+  "w1": 0.45,
+  "w2": 0.55,
+  "n_evidence": 5,
+  "notes": [
+   "classifier and evidence disagree"
+  ]
+ },
+ "source_status": {
+  "wikipedia": "cached (2)",
+  "google_news": "cached (5)",
+  "sebenarnya": "cached (6)",
+  "google_factcheck": "cached (0)",
+  "wikipedia (en)": "cached (1)",
+  "google_news (en)": "cached (5)",
+  "google_factcheck (en)": "cached (0)"
+ },
+ "explanation": "The Malay language model rates the article's wording 0.16 likely to be real news. 1 key claim(s) were checked against 5 relevant evidence passages: 2 support, 0 contradict and 3 are neutral. Strongest evidence: sebenarnya.my (credibility 1.00) supports the claim \"Kadar Denda JPJ Dinaikkan 1 Mac 2017\": \"PENJELASAN : Tersebar luas sebuah mesej yang dikitar semula, yang mendakwa kononnya pihak Jabatan Pengangkutan Jalan (JPJ) mengenakan kompaun kepada kesalahan t\" Note: classifier and evidence disagree.",
+ "timings_s": {
+  "language_detection": 0.009,
+  "classifier": 0.076,
+  "claim_extraction": 0.0,
+  "retrieval": 0.003,
+  "semantic_matching": 2.853,
+  "figure_check": 0.171,
+  "nli": 6.584,
+  "credibility": 0.001,
+  "fusion": 0.0,
+  "total": 9.697
+ },
+ "figure_check": {
+  "status": "no_source",
+  "pages_tried": 0,
+  "pages_read": 0,
+  "sources": [],
+  "conflicts": [],
+  "matches": []
+ }
+}

@@ -1,0 +1,5 @@
+check,train rows,test rows,% of corpus,real rate of flagged rows
+Not Malay (detector),173,54,0.6038518833794425,0.05726872246696035
+Too short (< 50 words),1571,350,5.110129814854225,0.4752732951587715
+Near-duplicate with conflicting labels,119,23,0.3777399446690785,0.6690140845070423
+Near-duplicate in both train and test,185,78,0.6996169397744201,0.5095057034220533

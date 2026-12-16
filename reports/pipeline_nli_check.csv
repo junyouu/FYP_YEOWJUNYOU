@@ -1,0 +1,22 @@
+set,premise (evidence),hypothesis (claim),gold,predicted,support,correct
+en,"The Eiffel Tower is a wrought-iron lattice tower in Paris, France.",The Eiffel Tower is in Paris.,entailment,entailment,0.9986,True
+en,"The Eiffel Tower is a wrought-iron lattice tower in Paris, France.",The Eiffel Tower is in London.,contradiction,contradiction,-0.9997,True
+en,The Eiffel Tower was completed in 1889.,The Eiffel Tower is the tallest building in Europe.,neutral,neutral,0.0001,True
+en,Health authorities said there is no evidence that 5G networks spread COVID-19.,5G networks spread COVID-19.,contradiction,neutral,-0.2251,False
+en,The WHO says drinking hot water does not protect people against the coronavirus.,Drinking hot water kills the coronavirus.,contradiction,contradiction,-0.9994,True
+en,The central bank raised interest rates by 0.25 percentage points on Wednesday.,Interest rates were increased.,entailment,entailment,0.999,True
+en,The minister visited flood victims in Kelantan on Monday.,The minister announced a new tax.,neutral,neutral,-0.0023,True
+en,"Bill Gates denied claims that vaccines contain microchips, calling the theory false.",COVID-19 vaccines contain microchips.,contradiction,contradiction,-0.6999,True
+ms,Kementerian Kewangan menafikan harga RON95 akan dinaikkan; harga kekal RM2.05 seliter.,Harga RON95 akan dinaikkan esok.,contradiction,contradiction,-0.9971,True
+ms,Menteri Kesihatan mengesahkan vaksin itu selamat digunakan oleh kanak-kanak.,Vaksin itu selamat untuk kanak-kanak.,entailment,entailment,0.9992,True
+ms,Kerajaan mengumumkan 1 Disember sebagai cuti umum tambahan untuk seluruh negara.,1 Disember ialah cuti umum.,entailment,entailment,0.9984,True
+ms,Banjir kilat melanda beberapa kawasan di Kuala Lumpur petang semalam.,Harga telur naik minggu ini.,neutral,neutral,-0.0391,True
+ms,Polis menafikan berlaku kejadian tembakan di pusat beli-belah itu.,Berlaku kejadian tembakan di pusat beli-belah itu.,contradiction,contradiction,-0.5314,True
+ms,Sekolah di Sabah akan dibuka semula pada hari Isnin.,Sekolah di Sabah ditutup selama sebulan lagi.,contradiction,contradiction,-0.6287,True
+ms,"Gaji minimum dinaikkan kepada RM1,700 sebulan mulai Februari.",Gaji minimum telah dinaikkan.,entailment,entailment,0.9991,True
+ms,Perdana Menteri melawat Jepun minggu lalu.,Perdana Menteri meletak jawatan.,neutral,contradiction,-0.9881,False
+cross,Kementerian Kewangan menafikan harga RON95 akan dinaikkan; harga kekal RM2.05 seliter.,RON95 petrol price will be increased tomorrow.,contradiction,contradiction,-0.9972,True
+cross,Kerajaan mengumumkan 1 Disember sebagai cuti umum tambahan untuk seluruh negara.,December 1 is a public holiday.,entailment,entailment,0.9979,True
+cross,The minister confirmed the vaccine is safe for children.,Vaksin itu selamat untuk kanak-kanak.,entailment,entailment,0.9992,True
+cross,Police denied that a shooting took place at the shopping mall.,Berlaku kejadian tembakan di pusat beli-belah itu.,contradiction,neutral,-0.3946,False
+cross,Flash floods hit parts of Kuala Lumpur yesterday.,Harga telur naik minggu ini.,neutral,neutral,-0.102,True

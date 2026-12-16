@@ -1,0 +1,8 @@
+slug,date,kind,label,n_words,eval_text_sim,post_title,nearest,text_sim,title_sim
+larangan-merokok-di-semua-restoran-dan-premis-makanan-akan-berkuatkuasa-1-januari-2019,2018-10-11,explanation,1,40,0.077,Larangan Merokok Di Semua Restoran Dan Premis Makanan Akan Berkuatkuasa 1 Januari 2019?,ms-real-16,0.091,0.5
+harga-barangan-akan-meningkat-berikutan-perlaksanaan-cukai-sst,2018-07-19,explanation,1,40,0.13,Harga Barangan Akan Meningkat Berikutan Perlaksanaan Cukai SST?,ms-real-23,0.264,0.057
+cukai-jualan-dan-perkhidmatan-sst-akan-lebih-membebankan-rakyat,2018-07-17,explanation,1,40,0.079,Cukai Jualan dan Perkhidmatan (SST) Akan Lebih Membebankan Rakyat?,ms-real-23,0.095,0.469
+tsunami-akan-melanda-pulau-pinang,2017-09-19,hoax,0,12,0.088,Tsunami Akan Melanda Pulau Pinang?,ms-fake-08,0.252,0.632
+beras-plastik-dijual-di-johor,2017-06-13,hoax,0,15,0.066,Beras Plastik Dijual Di Johor?,ms-fake-09,0.304,0.68
+sprm-sengaja-sasar-pdrm-dalam-kes-rasuah,2017-05-23,hoax,0,24,0.087,SPRM Sengaja Sasar PDRM Dalam Kes Rasuah?,ms-real-18,0.273,0.066
+bumi-bakal-bergelap-selama-15-hari-pada-november-2015,2015-10-08,hoax,0,23,0.028,Bumi Bakal Bergelap Selama 15 Hari Pada November 2015?,ms-fake-12,0.341,0.474

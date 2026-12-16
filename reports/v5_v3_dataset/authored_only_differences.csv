@@ -1,0 +1,24 @@
+id,lang,split,truth,fallback,new (held-out),P old,P new (held-out),title
+en-real-02,en,dev,True,True,False,0.036,0.036,Sultan Ibrahim becomes Malaysia's 17th King
+en-real-06,en,test,True,False,True,0.754,0.754,Malaysia takes over ASEAN chairmanship for 2025
+en-real-07,en,dev,True,True,False,0.421,0.421,Visa-free entry for Chinese and Indian visitors from December
+en-real-08,en,test,True,True,False,0.33,0.33,Malaysia Airlines flight MH370 disappears with 239 people on board
+en-real-10,en,test,True,False,True,0.697,0.697,Second Penang Bridge opens to traffic
+en-real-11,en,dev,True,False,True,0.955,0.955,MRT Putrajaya Line opens fully
+en-real-17,en,dev,True,False,True,0.563,0.563,"Indian Ocean tsunami kills more than 220,000 people"
+en-real-23,en,dev,True,True,False,0.375,0.375,Census shows Malaysia's population at 32.4 million
+en-real-25,en,dev,True,True,False,0.061,0.061,Tokyo Olympics open a year late without spectators
+ms-real-03,ms,dev,True,True,False,0.912,0.467,"Banjir besar landa Selangor, Taman Sri Muda antara paling teruk terjej"
+ms-real-05,ms,test,True,False,True,0.464,0.596,Perintah Kawalan Pergerakan berkuat kuasa di seluruh negara
+ms-real-10,ms,test,True,True,False,0.739,0.133,"MH17 ditembak jatuh di timur Ukraine, 298 maut"
+ms-real-11,ms,dev,True,True,False,0.393,0.018,Al-Sultan Abdullah angkat sumpah sebagai Yang di-Pertuan Agong ke-16
+ms-real-14,ms,dev,True,True,False,0.369,0.146,Menara Berkembar Petronas bangunan tertinggi di dunia
+ms-real-20,ms,dev,True,True,False,0.655,0.424,Gempa bumi Ranau ragut 18 nyawa di Gunung Kinabalu
+ms-real-21,ms,test,True,True,False,0.435,0.417,Bank Negara Malaysia ditubuhkan pada tahun 1959
+ms-real-22,ms,test,True,True,False,0.243,0.135,Proklamasi Darurat diisytiharkan bagi menangani COVID-19
+ms-fake-06,ms,test,False,True,False,0.799,0.098,Petronas beri petrol percuma RM500 sempena ulang tahun
+ms-fake-11,ms,dev,False,True,False,0.734,0.274,Pesawat MH370 ditemui di dalam hutan Kemboja
+ms-fake-15,ms,dev,False,True,False,0.862,0.341,WhatsApp akan kenakan caj bulanan kepada pengguna
+ms-fake-18,ms,dev,False,False,Uncertain,0.677,0.526,Tahan nafas 10 saat untuk uji jangkitan COVID-19 di rumah
+ms-fake-23,ms,test,False,True,False,0.661,0.271,Pendaratan di bulan pada 1969 dirakam di studio
+ms-fake-24,ms,test,False,True,False,0.282,0.087,Telur tiruan diperbuat daripada bahan kimia dijual di pasar raya

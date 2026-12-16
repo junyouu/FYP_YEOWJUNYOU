@@ -1,0 +1,4 @@
+check,value,pass
+1. at least 3 more dev articles right than the final system,+9 articles (139 vs 130),True
+2. English and Malay dev accuracy not lower than the final system,English 0.727 vs 0.727; Malay 0.952 vs 0.806,True
+3. resampled dev estimate above the final system's and the fallback's,"0.793 vs 0.749 (final), 0.721 (fallback)",True

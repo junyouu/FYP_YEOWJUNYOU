@@ -1,0 +1,5 @@
+fact-check sentence,fusion,dev accuracy,test accuracy
+v1 (as in the run),Version 2 parameters,0.8076923076923077,0.8333333333333334
+v1 (as in the run),re-tuned,0.8076923076923077,0.8333333333333334
+v2 (rating_sign),Version 2 parameters,0.8076923076923077,0.8333333333333334
+v2 (rating_sign),re-tuned,0.8076923076923077,0.8333333333333334

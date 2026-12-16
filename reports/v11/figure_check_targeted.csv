@@ -1,0 +1,21 @@
+id,outlet,edit,orig: pages read,orig: check,orig: verdict,changed: pages read,changed: check,changed: verdict,changed: score,flag orig,flag changed,caught,outcome
+fc-en-01,freemalaysiatoday.com,20 -> 30,2/2,match,True,2/2,conflict,False,0.25,False,True,True,caught
+fc-en-02,malaymail.com,20 -> 30,0/0,no_source,False,0/0,no_source,False,0.3635,False,False,False,no credible source close enough (similarity < 0.75)
+fc-en-03,nst.com.my,645 -> 968,1/1,no_comparable_sentence,True,1/1,no_comparable_sentence,True,0.6404,False,False,False,"page read, changed sentence not on it"
+fc-en-04,freemalaysiatoday.com,80 -> 120,0/0,no_source,False,0/0,no_source,False,0.4975,False,False,False,no credible source close enough (similarity < 0.75)
+fc-en-05,malaymail.com,80 -> 120,0/0,no_source,False,0/0,no_source,False,0.4138,False,False,False,no credible source close enough (similarity < 0.75)
+fc-en-06,nst.com.my,28 -> 42,0/0,no_source,True,0/0,no_source,True,0.7019,False,False,False,no credible source close enough (similarity < 0.75)
+fc-en-07,freemalaysiatoday.com,323 -> 485,1/1,match,False,1/1,conflict,False,0.25,False,True,True,caught
+fc-en-08,malaymail.com,3 -> 5,1/1,match,True,1/1,match,True,0.7899,False,False,False,"page read, changed sentence not on it"
+fc-en-09,nst.com.my,2.02 million -> 3.03 million,4/4,no_comparable_sentence,True,4/4,no_comparable_sentence,True,0.5024,False,False,False,"page read, changed sentence not on it"
+fc-en-10,freemalaysiatoday.com,15 -> 23,2/2,no_comparable_sentence,True,2/2,no_comparable_sentence,True,0.7853,False,False,False,"page read, changed sentence not on it"
+fc-ms-01,bharian.com.my,7.50 -> 11.25,2/2,match,True,2/2,match,True,0.7636,False,False,False,"page read, changed sentence not on it"
+fc-ms-02,freemalaysiatoday.com,70 -> 105,1/1,match,True,1/1,conflict,False,0.25,False,True,True,caught
+fc-ms-03,hmetro.com.my,500 -> 750,2/2,match,True,2/2,match,True,0.5343,False,False,False,"page read, changed sentence not on it"
+fc-ms-04,sinarharian.com.my,96 -> 144,1/1,match,True,1/1,no_comparable_sentence,True,0.9638,False,False,False,"page read, changed sentence not on it"
+fc-ms-05,bharian.com.my,1 -> 2,1/1,no_comparable_sentence,True,1/1,no_comparable_sentence,True,0.8416,False,False,False,"page read, changed sentence not on it"
+fc-ms-06,freemalaysiatoday.com,61 -> 92,0/0,no_source,True,0/0,no_source,True,0.7331,False,False,False,no credible source close enough (similarity < 0.75)
+fc-ms-07,hmetro.com.my,24 -> 36,0/0,no_source,True,0/0,no_source,True,0.7019,False,False,False,no credible source close enough (similarity < 0.75)
+fc-ms-08,sinarharian.com.my,"19,000 -> 28,500",0/1,no_page,True,0/1,no_page,True,0.9635,False,False,False,source page not readable
+fc-ms-09,bharian.com.my,3 bilion -> 5 bilion,1/1,no_comparable_sentence,True,1/1,no_comparable_sentence,True,0.6284,False,False,False,"page read, changed sentence not on it"
+fc-ms-10,freemalaysiatoday.com,"55,000 -> 82,500",0/0,no_source,True,0/0,no_source,True,0.6236,False,False,False,no credible source close enough (similarity < 0.75)

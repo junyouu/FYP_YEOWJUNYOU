@@ -1,0 +1,23 @@
+{
+  "version2_tuned_on_this_dev": {
+    "FUSION_W1": 0.55,
+    "FUSION_W2": 0.45,
+    "CLAIM_AGGREGATION": "pool",
+    "EVIDENCE_MIN_SIMILARITY": 0.55,
+    "SIMILARITY_POWER": 1.0,
+    "TRUE_THRESHOLD": 0.500001,
+    "FALSE_THRESHOLD": 0.499999,
+    "NO_EVIDENCE_MARGIN": 0.51
+  },
+  "new_system_tuned_on_this_dev": {
+    "FUSION_W1": 0.55,
+    "FUSION_W2": 0.45,
+    "CLAIM_AGGREGATION": "pool",
+    "EVIDENCE_MIN_SIMILARITY": 0.55,
+    "SIMILARITY_POWER": 1.0,
+    "TRUE_THRESHOLD": 0.500001,
+    "FALSE_THRESHOLD": 0.499999,
+    "NO_EVIDENCE_MARGIN": 0.51
+  },
+  "training_items_held_out": 7
+}

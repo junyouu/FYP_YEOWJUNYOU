@@ -1,0 +1,44 @@
+domain,score,category,reason
+reuters.com,0.95,trusted,International news agency
+apnews.com,0.95,trusted,International news agency (Associated Press)
+afp.com,0.95,trusted,International news agency (AFP)
+bbc.com,0.9,trusted,Public service broadcaster (BBC)
+bbc.co.uk,0.9,trusted,Public service broadcaster (BBC)
+npr.org,0.9,trusted,Public service broadcaster (NPR)
+theguardian.com,0.85,trusted,Major national newspaper
+nytimes.com,0.85,trusted,Major national newspaper
+washingtonpost.com,0.85,trusted,Major national newspaper
+wsj.com,0.85,trusted,Major national newspaper
+ft.com,0.85,trusted,Major national newspaper
+economist.com,0.85,trusted,Major news magazine
+aljazeera.com,0.8,trusted,International broadcaster
+cnn.com,0.8,trusted,International broadcaster
+cnbc.com,0.8,trusted,Business news broadcaster
+bloomberg.com,0.85,trusted,Business news agency
+nature.com,0.9,trusted,Peer-reviewed scientific publisher
+who.int,0.9,trusted,World Health Organization
+straitstimes.com,0.85,trusted,Major regional newspaper (Singapore)
+channelnewsasia.com,0.85,trusted,Regional broadcaster (CNA)
+bernama.com,0.95,trusted,Malaysian national news agency (Bernama)
+thestar.com.my,0.85,trusted,Major Malaysian newspaper (The Star)
+nst.com.my,0.85,trusted,Major Malaysian newspaper (New Straits Times)
+malaymail.com,0.85,trusted,Malaysian news outlet (Malay Mail)
+malaysiakini.com,0.85,trusted,Malaysian news outlet (Malaysiakini)
+freemalaysiatoday.com,0.8,trusted,Malaysian news outlet (Free Malaysia Today)
+theedgemalaysia.com,0.85,trusted,Malaysian business newspaper (The Edge)
+astroawani.com,0.85,trusted,Malaysian broadcaster (Astro Awani)
+bharian.com.my,0.85,trusted,Major Malay-language newspaper (Berita Harian)
+hmetro.com.my,0.75,trusted,Malay-language newspaper (Harian Metro)
+utusan.com.my,0.8,trusted,Malay-language newspaper (Utusan Malaysia)
+sinarharian.com.my,0.8,trusted,Malay-language newspaper (Sinar Harian)
+kosmo.com.my,0.75,trusted,Malay-language newspaper (Kosmo)
+rtm.gov.my,0.9,trusted,Malaysian public broadcaster (RTM)
+sebenarnya.my,1.0,fact_checker,Malaysian government fact-checking portal (MCMC)
+snopes.com,1.0,fact_checker,Fact-checking organisation
+politifact.com,1.0,fact_checker,Fact-checking organisation (IFCN signatory)
+factcheck.org,1.0,fact_checker,Fact-checking organisation (IFCN signatory)
+fullfact.org,1.0,fact_checker,Fact-checking organisation (IFCN signatory)
+factcheck.afp.com,1.0,fact_checker,AFP Fact Check (IFCN signatory)
+leadstories.com,0.95,fact_checker,Fact-checking organisation (IFCN signatory)
+mycheck.my,0.95,fact_checker,Malaysian fact-checking service (MyCheck)
+wikipedia.org,0.75,trusted,"Encyclopedia: well sourced but openly editable"

@@ -1,0 +1,75 @@
+{
+  "band": 0.2,
+  "variants": {
+    "A. Current": {
+      "neutral_share": 0.8360544217687075,
+      "dev_correct_frozen": 139,
+      "dev_correct_retuned": 139,
+      "resampled_estimate": 0.7930232558139535,
+      "retuned_params": {
+        "FUSION_W1": 0.65,
+        "FUSION_W2": 0.35,
+        "CLAIM_AGGREGATION": "pool",
+        "EVIDENCE_MIN_SIMILARITY": 0.35,
+        "SIMILARITY_POWER": 4.0,
+        "TRUE_THRESHOLD": 0.51,
+        "FALSE_THRESHOLD": 0.49,
+        "NO_EVIDENCE_MARGIN": 0.65
+      },
+      "all_checks_pass": null
+    },
+    "B. Two-way": {
+      "neutral_share": 0.22380952380952382,
+      "dev_correct_frozen": 141,
+      "dev_correct_retuned": 143,
+      "resampled_estimate": 0.8215116279069768,
+      "retuned_params": {
+        "FUSION_W1": 0.55,
+        "FUSION_W2": 0.45,
+        "CLAIM_AGGREGATION": "pool",
+        "EVIDENCE_MIN_SIMILARITY": 0.35,
+        "SIMILARITY_POWER": 2.0,
+        "TRUE_THRESHOLD": 0.500001,
+        "FALSE_THRESHOLD": 0.499999,
+        "NO_EVIDENCE_MARGIN": 0.65
+      },
+      "all_checks_pass": false
+    },
+    "C. Both directions": {
+      "neutral_share": 0.691156462585034,
+      "dev_correct_frozen": 138,
+      "dev_correct_retuned": 141,
+      "resampled_estimate": 0.791860465116279,
+      "retuned_params": {
+        "FUSION_W1": 0.4,
+        "FUSION_W2": 0.6,
+        "CLAIM_AGGREGATION": "mean",
+        "EVIDENCE_MIN_SIMILARITY": 0.35,
+        "SIMILARITY_POWER": 4.0,
+        "TRUE_THRESHOLD": 0.500001,
+        "FALSE_THRESHOLD": 0.499999,
+        "NO_EVIDENCE_MARGIN": 0.65
+      },
+      "all_checks_pass": false
+    },
+    "D. Both directions + two-way": {
+      "neutral_share": 0.12312925170068027,
+      "dev_correct_frozen": 140,
+      "dev_correct_retuned": 141,
+      "resampled_estimate": 0.7988372093023255,
+      "retuned_params": {
+        "FUSION_W1": 0.5,
+        "FUSION_W2": 0.5,
+        "CLAIM_AGGREGATION": "mean",
+        "EVIDENCE_MIN_SIMILARITY": 0.35,
+        "SIMILARITY_POWER": 2.0,
+        "TRUE_THRESHOLD": 0.500001,
+        "FALSE_THRESHOLD": 0.499999,
+        "NO_EVIDENCE_MARGIN": 0.65
+      },
+      "all_checks_pass": false
+    }
+  },
+  "articles": "dev (172)",
+  "test_set_used": false
+}

@@ -1,0 +1,7 @@
+variant,check,value,pass
+Variant A: separate weight per language,1. resampled estimate higher than the candidate's,0.788 vs 0.793,False
+Variant A: separate weight per language,2. resampled English and Malay not lower than the candidate's,English 0.700 vs 0.706; Malay 0.944 vs 0.947,False
+Variant A: separate weight per language,3. at least 3 more dev articles right than the candidate,+1 (140 vs 139),False
+Variant B: all settings per language,1. resampled estimate higher than the candidate's,0.778 vs 0.793,False
+Variant B: all settings per language,2. resampled English and Malay not lower than the candidate's,English 0.688 vs 0.706; Malay 0.937 vs 0.947,False
+Variant B: all settings per language,3. at least 3 more dev articles right than the candidate,+0 (139 vs 139),False

@@ -1,0 +1,594 @@
+{
+ "request_id": 1,
+ "system_version": "final",
+ "language": "en",
+ "language_confidence": 1.0,
+ "verdict": "True",
+ "final_score": 0.8519,
+ "confidence": 0.7038,
+ "classifier": {
+  "p_real": 0.9688,
+  "label": "real",
+  "top_terms": {
+   "real": [
+    [
+     "said",
+     1.347
+    ],
+    [
+     "cooking",
+     0.43
+    ],
+    [
+     "oil",
+     0.353
+    ],
+    [
+     "committee",
+     0.309
+    ],
+    [
+     "ministry",
+     0.272
+    ]
+   ],
+   "fake": [
+    [
+     "october",
+     -1.272
+    ],
+    [
+     "however",
+     -0.325
+    ],
+    [
+     "non",
+     -0.295
+    ],
+    [
+     "today",
+     -0.274
+    ],
+    [
+     "mp",
+     -0.233
+    ]
+   ]
+  }
+ },
+ "claims": [
+  {
+   "text": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+   "position": 1,
+   "checkworthiness": 3.1,
+   "query": "Public Accounts Committee PAC RM12 13",
+   "translated": "Jawatankuasa Akaun Awam (PAC) telah meminta kerajaan untuk memperketat pemantauan dan penguatkuasaan di seluruh rantaian bekalan minyak masak yang disubsidi untuk melindungi peruntukan RM12.13 bilion daripada kebocoran dan pemanahan salah.",
+   "query_en": "",
+   "n_retrieved": 13,
+   "n_evidence": 5,
+   "evidence_raw": 0.5384,
+   "reasons": [
+    "early in article",
+    "numbers",
+    "named entities",
+    "reporting/factual verb"
+   ],
+   "query_ms": "Akaun Awam PAC memperketat RM12 13"
+  },
+  {
+   "text": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+   "position": 14,
+   "checkworthiness": 2.7,
+   "query": "16 2026 Auditor-General 2025 RM12 13",
+   "translated": "Beliau berkata laporan PAC asal, yang dikemukakan pada 16 Julai 2026, berikutan penemuan Laporan Auditor-Jeneral 2025, merangkumi lapan cadangan untuk peningkatan yang melibatkan peruntukan kerajaan berjumlah RM12.13 bilion.",
+   "query_en": "",
+   "n_retrieved": 8,
+   "n_evidence": 5,
+   "evidence_raw": 0.0012,
+   "reasons": [
+    "numbers",
+    "named entities",
+    "reporting/factual verb"
+   ],
+   "query_ms": "16 2026 Auditor-Jeneral 2025 RM12 13"
+  },
+  {
+   "text": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "position": 0,
+   "checkworthiness": 2.3,
+   "query": "PAC weaknesses RM12 13b subsidy tighter",
+   "translated": "PAC mengesan kelemahan dalam skim subsidi minyak masak RM12.13b, berusaha mengawal lebih ketat",
+   "query_en": "",
+   "n_retrieved": 1,
+   "n_evidence": 1,
+   "evidence_raw": 0.9977,
+   "reasons": [
+    "headline/lead",
+    "numbers",
+    "named entities"
+   ],
+   "query_ms": "PAC skim subsidi masak RM12 13b"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+   "source": "google_news",
+   "title": "PAC gesa kawalan ketat subsidi minyak masak, elak ketirisan peruntukan RM12.13 bilion | Sinar Harian",
+   "passage": "PAC gesa kawalan ketat subsidi minyak masak, elak ketirisan peruntukan RM12.13 bilion | Sinar Harian",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdWpzVnNnc3JLX18tajh4NTRXMEdEcXY1dTFONzU4U3VMOEtNdmtZcTUwYy1JanM1V1dlbHF2RzRkUXhLdzVzX2UzTW9yazRNN3E4QkNiMVQ4QkN4RG56RDVnSVMzam5QaVZQWGcydFBoSU9lY3o3RnFLNS1valItLTVxblRwMDY1R0VIdGJsemlONUJmaGVKbHpWLTNlb3RtUXRLeXJ4cVJwWmQ4U1JPQlA0YTMzUy1vU3JyZ2l5WENNaGFnTVlCRUhsVTRFZUc0V2h6TThRUUE5bkdNUXfSAVxBVV95cUxOc3EwNGE2YWJRWUhrWVhZZ3NENVlEeGZJakhIRDdDR2VERmJidjdBQkQtaFJYQ0hEXzNYaGF6VVVuYXhsaU5WcGJRUlJfeWpSbmM1VUJDUUtjS0lieQ?oc=5",
+   "domain": "sinarharian.com.my",
+   "lang": "ms",
+   "published": "Mon, 30 Nov 2026 07:16:00 GMT",
+   "rating": "",
+   "similarity": 0.7688,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9838,
+    "neutral": 0.0152,
+    "contradiction": 0.001
+   },
+   "support": 0.9833,
+   "credibility": 0.8,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malay-language newspaper (Sinar Harian)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation."
+  },
+  {
+   "claim": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+   "source": "google_news",
+   "title": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "passage": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUF9KU1ZfSUNyenhPY3hhc2s4TFRpS0ZjUVJzRGc3M3FfTE0talVsVG1HZG1uMjhvWWVzdmctWW9pU1lqeG1BZE50ZnJfUkE3OWRVcnRKN3M5NFA5Z1VKVFNjRmYzRE9yUUNNSnI2SFlucWNHUGlTd3h2ZWtINHh3OVl4ZHpYTXVCeTFSUEZPa3hiVEVaVWk1RzlHVGhRT295TnNOUV9LUmd6MTRYbmtWTjBWV1d6ZU0wd0U5UWZMUE9qb1NyRlRtZ2dmTEwzbXdrTmgxVTFB0gHbAUFVX3lxTE9Gb096dzQ0TkpQR3o0bGZaVjZqdk5Jb3NQUFBDWENwUGhwajgwSkwzOHpmQmQ1eWlWV0tCZUh0YnlXY1V2UF9XOEFFSWVNZTBab1lKYjYzVTRtWVFOeER5RVFuVjVyMVNBTHlVQlpQR3NqVENsaFNiTEJqZWQ2T2xMWnZkZEZ6UjZxM2J4S1dKMkZSU1NqemkyRzlhdzgzcHZmTkZneDV0V0Vhc3FhYTRJeDJIZmh5VldUX1FOZXFZejRETkhrXy1HbUI0eG1hdXgyNkV2MFFkdzNpYw?oc=5",
+   "domain": "malaymail.com",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.7128,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.3528,
+    "neutral": 0.6461,
+    "contradiction": 0.0011
+   },
+   "support": 0.3523,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian news outlet (Malay Mail)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation."
+  },
+  {
+   "claim": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+   "source": "google_news",
+   "title": "PAC wants cooking oil quota reviewed to match actual demand",
+   "passage": "PAC wants cooking oil quota reviewed to match actual demand",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMWRIcnlpNHliZXIwaEpIRHladEpNUDNVSDZkbTd3eWtITEJESmkyZmF3TFVIR3JqMzFDb2Fvdm5pV25oZmgwaXZSWWlpREpJVXJ3cU1HWHVMdkxKNHNqLVZBUFFwZTNPUnRvTkQxVERfYWdxbUVOU3FCUHNnNDdtaUZaOVdLQWZIMjVqM2gyZDlydVJkU1lfb0VKdVhZZGNnTDc2SzhXcnJDTlUzcnhScVFXbUpvcW1JbzVSLQ?oc=5",
+   "domain": "freemalaysiatoday.com",
+   "lang": "en",
+   "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.6242,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0063,
+    "neutral": 0.992,
+    "contradiction": 0.0016
+   },
+   "support": 0.0055,
+   "credibility": 0.8,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian news outlet (Free Malaysia Today)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation."
+  },
+  {
+   "claim": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+   "source": "google_news",
+   "title": "No more excuses over cooking oil subsidy leakages, PAC tells govt",
+   "passage": "No more excuses over cooking oil subsidy leakages, PAC tells govt",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZE5YX2tzbnRhOGlPSDExcWZXZjlsUEZsdFpBdTFSejlqQWVsS3lWWDV6cEsxZVRKcm0yS3VFMTRnbFhscFlRQ2RkN3NMVV9BUUhPWUY5YlZmcVc3eTBWVmVCNEc4c3dkam55NjFyWE5rQXNiLVU0TEJieXRrT3pMTEhOelZYdVA2SG1na2pOLWV5ZHNtZExnR3BCdFUyWXZSNWU5ak5SVmVPUXF4UE9KaTU2S1VPQdIBuwFBVV95cUxPVjFUanRBRlhaaXl0cVlpUW9pLU9SNFVBRGxwejZTMTZIOS1TV1pyeXVtSTlNY2dKeEhPZ1FEb1FDcG55VmctLVN6eU9zYTNydVg1dDBlNEVBbG9nRzh3eHk4YW01MWIyeF9NWFNuNExFck1taUN1c01XOTV2VkhRN3dTdmRlR0Z6TEw3Z25pa1lSOFNpT2gydmk0VndmT0pRT0tSNVdSRjhDM3VXczBzUGEtejQxdkM2bjVv?oc=5",
+   "domain": "nst.com.my",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.6083,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0058,
+    "neutral": 0.9937,
+    "contradiction": 0.0005
+   },
+   "support": 0.0055,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Major Malaysian newspaper (New Straits Times)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation."
+  },
+  {
+   "claim": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+   "source": "google_news",
+   "title": "Perketat kawalan subsidi minyak masak, elak ketirisan RM12.13 bilion",
+   "passage": "Perketat kawalan subsidi minyak masak, elak ketirisan RM12.13 bilion",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZzdQWUpqN3Jjem84RFNvcVFKRFNaNDhqQnhIbFF2Sk5jTzhNc3RjLVNLNXdja1pONmFRcnVObi14dkxGV2xIYmxyOTJKOXdjdGYta01MbERlYVpfSUZpMnpTeXZDeEtyelgtZjY5aUxoSk5QbVZzTWpLc1Z2aUEyZVFVbmphajRMZ05tLXprTUZYZGtDT2Vfay1EVndYWWNvbzU4WEFlamtVWXZqTEZyVA?oc=5",
+   "domain": "utusan.com.my",
+   "lang": "ms",
+   "published": "Mon, 30 Nov 2026 08:21:00 GMT",
+   "rating": "",
+   "similarity": 0.5862,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.9967,
+    "neutral": 0.0021,
+    "contradiction": 0.0011
+   },
+   "support": 0.9961,
+   "credibility": 0.8,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malay-language newspaper (Utusan Malaysia)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "reversed",
+   "nli_text": "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation."
+  },
+  {
+   "claim": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+   "source": "google_news",
+   "title": "PAC summons ministries, UKM over auditor general's governance findings",
+   "passage": "PAC summons ministries, UKM over auditor general's governance findings",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGNEOEVTRlJtZ2NXWWhobFUxTXNCNnF1bWJOQ180ckpKTnkzME9Kc0RsUXlxbEVjR05VMGZYVklaWmNKbHNxYlRxVURHc3g0Q1NRaFZyYjl1TkVOdWdwRzVRZXNwZ0sza2g3MVpPblRqVzl2YmxHaXJMTXRQQ1NveU5nSDBPNjY2TUIxOG5wMGdBalByQWZ1MHRpcFE4Z1BEMTYwZlJLTkRZNVFrVlktVDZyVkZoTUVHcG1R?oc=5",
+   "domain": "nst.com.my",
+   "lang": "ms",
+   "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+   "rating": "",
+   "similarity": 0.475,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.001,
+    "neutral": 0.9985,
+    "contradiction": 0.0006
+   },
+   "support": 0.0007,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Major Malaysian newspaper (New Straits Times)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion."
+  },
+  {
+   "claim": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+   "source": "google_news",
+   "title": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "passage": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUF9KU1ZfSUNyenhPY3hhc2s4TFRpS0ZjUVJzRGc3M3FfTE0talVsVG1HZG1uMjhvWWVzdmctWW9pU1lqeG1BZE50ZnJfUkE3OWRVcnRKN3M5NFA5Z1VKVFNjRmYzRE9yUUNNSnI2SFlucWNHUGlTd3h2ZWtINHh3OVl4ZHpYTXVCeTFSUEZPa3hiVEVaVWk1RzlHVGhRT295TnNOUV9LUmd6MTRYbmtWTjBWV1d6ZU0wd0U5UWZMUE9qb1NyRlRtZ2dmTEwzbXdrTmgxVTFB0gHbAUFVX3lxTE9Gb096dzQ0TkpQR3o0bGZaVjZqdk5Jb3NQUFBDWENwUGhwajgwSkwzOHpmQmQ1eWlWV0tCZUh0YnlXY1V2UF9XOEFFSWVNZTBab1lKYjYzVTRtWVFOeER5RVFuVjVyMVNBTHlVQlpQR3NqVENsaFNiTEJqZWQ2T2xMWnZkZEZ6UjZxM2J4S1dKMkZSU1NqemkyRzlhdzgzcHZmTkZneDV0V0Vhc3FhYTRJeDJIZmh5VldUX1FOZXFZejRETkhrXy1HbUI0eG1hdXgyNkV2MFFkdzNpYw?oc=5",
+   "domain": "malaymail.com",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.4331,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0029,
+    "neutral": 0.9949,
+    "contradiction": 0.0022
+   },
+   "support": 0.0018,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian news outlet (Malay Mail)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion."
+  },
+  {
+   "claim": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+   "source": "google_news",
+   "title": "PAC flags governance failures in Malaysia’s research ecosystem",
+   "passage": "PAC flags governance failures in Malaysia’s research ecosystem",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVXpsaTZsQmt4eEFfeFdqRWZwS04zLS1vdjdYc0NRallMODJsRzRUdWRVNXZyQU5GNlo5ZE5NOGVnbGdWV0Nvak9OcThQS3NKWEJLY21odEY4MFpBdGFhQkg1MEFQRTVucXZhYk9XX3lGWlBCVEtDRDU1bTJEdmhENC1oQzlIaEZRX2JtanExZ2pDd1RwWlhHVFlCTEE0TGt6YmloUWNFT1hEbkNOTi10dldCUlpRWTc3M0FYNWg2YmE?oc=5",
+   "domain": "freemalaysiatoday.com",
+   "lang": "ms",
+   "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 0.3858,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.001,
+    "neutral": 0.9968,
+    "contradiction": 0.0021
+   },
+   "support": -0.0,
+   "credibility": 0.8,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian news outlet (Free Malaysia Today)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion."
+  },
+  {
+   "claim": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+   "source": "wikipedia",
+   "title": "Lim Guan Eng",
+   "passage": "Lim telah berkhidmat sebagai Ahli Parlimen (AP) untuk Bagan, Ahli Dewan Undangan Negeri Pulau Pinang (ADUN) untuk Air Putih sejak Mac 2008. Beliau juga berkhidmat sebagai Ketua Menteri Pulau Pinang ke-4 dari Mac 2008 hingga Mei 2018, Ahli Parlimen Kota Melaka dari Ogos 1986 hingga November 1999 dan Setiausaha Agung DAP ke-4 dari September 2004 hingga Mac 2022.",
+   "url": "https://ms.wikipedia.org/wiki/Lim_Guan_Eng",
+   "domain": "wikipedia.org",
+   "lang": "ms",
+   "published": "",
+   "rating": "",
+   "similarity": 0.3554,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0052,
+    "neutral": 0.9927,
+    "contradiction": 0.0021
+   },
+   "support": 0.0042,
+   "credibility": 0.75,
+   "credibility_category": "trusted",
+   "credibility_reason": "Encyclopedia: well sourced but openly editable",
+   "snippet": "Lim Guan Eng (Cina : 林冠英; pinyin: Lín Guānyīng; Pe̍h-ōe-jī: Lîm Koàn-eng; lahir 8 Disember 1960) merupakan ahli politik dan akauntan Malaysia yang berkhidmat sebagai Menteri Kewangan Malaysia dari 2018 hingga 2020. Seorang ahli Parti Tindakan Demokratik (DAP), beliau telah berkhidmat sebagai pengerusi kebangsaan kelima parti itu sejak 2022.\nLim telah berkhidmat sebagai Ahli Parlimen (AP) untuk Bagan, Ahli Dewan Undangan Negeri Pulau Pinang (ADUN) untuk Air Putih sejak Mac 2008. Beliau juga berkhidmat sebagai Ketua Menteri Pulau Pinang ke-4 dari Mac 2008 hingga Mei 2018, Ahli Parlimen Kota Melaka dari Ogos 1986 hingga November 1999 dan Setiausaha Agung DAP ke-4 dari September 2004 hingga Mac 2022.",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion."
+  },
+  {
+   "claim": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+   "source": "google_news",
+   "title": "Shafie welcomes broader PAC probe into Sabah Pan Borneo project",
+   "passage": "Shafie welcomes broader PAC probe into Sabah Pan Borneo project",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObTY2c1RSMlpfdndMNHJVM21BTDZrazJTb2JOckJkZGdGZFFNWkl5Q2lweEtIV3FUYUh1cVExT2lJTXRlOC1GSXo0ZWxxazRLUE1wNDF1aF90SEhTcXQxRG41Nl9pcDM3SWRwb0JSX3VsN2hRYjBoRDZXZ0d1N1BNRFhIMHdqby1JLVYzcGpIb0FLM0ZFOF9fZjBKcjZ0Y29TbER1Nk5sRzk2N2ZM?oc=5",
+   "domain": "dailyexpress.com.my",
+   "lang": "ms",
+   "published": "Mon, 16 Nov 2026 04:08:12 GMT",
+   "rating": "",
+   "similarity": 0.3551,
+   "nli_label": "neutral",
+   "nli_scores": {
+    "entailment": 0.0009,
+    "neutral": 0.9983,
+    "contradiction": 0.0008
+   },
+   "support": 0.0005,
+   "credibility": 0.5,
+   "credibility_category": "unknown",
+   "credibility_reason": "Not in Iffy News or the trusted list: neutral score",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion."
+  },
+  {
+   "claim": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "source": "google_news",
+   "title": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "passage": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUF9KU1ZfSUNyenhPY3hhc2s4TFRpS0ZjUVJzRGc3M3FfTE0talVsVG1HZG1uMjhvWWVzdmctWW9pU1lqeG1BZE50ZnJfUkE3OWRVcnRKN3M5NFA5Z1VKVFNjRmYzRE9yUUNNSnI2SFlucWNHUGlTd3h2ZWtINHh3OVl4ZHpYTXVCeTFSUEZPa3hiVEVaVWk1RzlHVGhRT295TnNOUV9LUmd6MTRYbmtWTjBWV1d6ZU0wd0U5UWZMUE9qb1NyRlRtZ2dmTEwzbXdrTmgxVTFB0gHbAUFVX3lxTE9Gb096dzQ0TkpQR3o0bGZaVjZqdk5Jb3NQUFBDWENwUGhwajgwSkwzOHpmQmQ1eWlWV0tCZUh0YnlXY1V2UF9XOEFFSWVNZTBab1lKYjYzVTRtWVFOeER5RVFuVjVyMVNBTHlVQlpQR3NqVENsaFNiTEJqZWQ2T2xMWnZkZEZ6UjZxM2J4S1dKMkZSU1NqemkyRzlhdzgzcHZmTkZneDV0V0Vhc3FhYTRJeDJIZmh5VldUX1FOZXFZejRETkhrXy1HbUI0eG1hdXgyNkV2MFFkdzNpYw?oc=5",
+   "domain": "malaymail.com",
+   "lang": "en",
+   "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "rating": "",
+   "similarity": 1.0,
+   "nli_label": "entailment",
+   "nli_scores": {
+    "entailment": 0.998,
+    "neutral": 0.0013,
+    "contradiction": 0.0007
+   },
+   "support": 0.9977,
+   "credibility": 0.85,
+   "credibility_category": "trusted",
+   "credibility_reason": "Malaysian news outlet (Malay Mail)",
+   "snippet": "",
+   "title_is_claim": false,
+   "claim_reviewed": "",
+   "nli_reading": "claim",
+   "nli_text": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls"
+  }
+ ],
+ "fusion": {
+  "verdict": "True",
+  "final_score": 0.8519,
+  "confidence": 0.7038,
+  "p_real": 0.9688,
+  "evidence_score": 0.7562,
+  "evidence_raw": 0.5124,
+  "w1": 0.45,
+  "w2": 0.55,
+  "n_evidence": 11,
+  "notes": []
+ },
+ "source_status": {
+  "sebenarnya": "skipped; skipped; skipped",
+  "wikipedia": "cached (2); cached (1); cached (0)",
+  "google_news": "cached (5); cached (1); cached (1)",
+  "google_factcheck": "cached (0); cached (0); cached (0)",
+  "wikipedia (ms)": "cached (3); cached (1); cached (0)",
+  "google_news (ms)": "cached (4); cached (5); cached (0)",
+  "sebenarnya (ms)": "cached (0); cached (0); cached (0)",
+  "google_factcheck (ms)": "cached (0); cached (0); cached (0)"
+ },
+ "explanation": "The English language model rates the article's wording 0.97 likely to be real news. 3 key claim(s) were checked against 11 relevant evidence passages: 3 support, 0 contradict and 8 are neutral. Strongest evidence: malaymail.com (credibility 0.85) supports the claim \"PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls\": \"PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls\" Figure check: 7 sentence(s) with figures match malaymail.com.",
+ "timings_s": {
+  "language_detection": 1.534,
+  "classifier": 7.337,
+  "claim_extraction": 0.002,
+  "retrieval": 0.061,
+  "semantic_matching": 4.712,
+  "figure_check": 5.302,
+  "nli": 11.223,
+  "credibility": 0.001,
+  "fusion": 0.0,
+  "total": 30.172
+ },
+ "figure_check": {
+  "status": "match",
+  "pages_tried": 4,
+  "pages_read": 4,
+  "sources": [
+   {
+    "domain": "malaymail.com",
+    "title": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+    "similarity": 1.0,
+    "credibility": 0.85
+   },
+   {
+    "domain": "sinarharian.com.my",
+    "title": "PAC gesa kawalan ketat subsidi minyak masak, elak ketirisan peruntukan RM12.13 bilion | Sinar Harian",
+    "similarity": 0.7688,
+    "credibility": 0.8
+   },
+   {
+    "domain": "freemalaysiatoday.com",
+    "title": "PAC wants cooking oil quota reviewed to match actual demand",
+    "similarity": 0.6242,
+    "credibility": 0.8
+   },
+   {
+    "domain": "nst.com.my",
+    "title": "No more excuses over cooking oil subsidy leakages, PAC tells govt",
+    "similarity": 0.6083,
+    "credibility": 0.85
+   }
+  ],
+  "conflicts": [],
+  "matches": [
+   {
+    "kind": "match",
+    "article_sentence": "KUALA LUMPUR, Nov 30 — The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+    "article_numbers": [
+     "12.13 billion"
+    ],
+    "source_sentence": "KUALA LUMPUR, Nov 30 — The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforcement throughout the subsidised cooking oil supply chain to safeguard the RM12.13 billion allocation against leakages and misappropriation.",
+    "source_numbers": [
+     "12.13 billion"
+    ],
+    "domain": "malaymail.com",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/30/pac-flags-weaknesses-in-rm1213b-cooking-oil-subsidy-scheme-seeks-tighter-controls/245381",
+    "credibility": 0.85,
+    "similarity": 1.0
+   },
+   {
+    "kind": "match",
+    "article_sentence": "The chairman of the Special Committee on Corruption (JKMR) said among the measures that should be considered was adjusting subsidised cooking oil quotas in phases based on actual transaction data from the Cooking Oil Price Stabilisation Scheme System (eCOSS), in line with estimated domestic demand of between 19,000 and 30,000 tonnes per month.",
+    "article_numbers": [
+     "19,000",
+     "30,000"
+    ],
+    "source_sentence": "The chairman of the Special Committee on Corruption (JKMR) said among the measures that should be considered was adjusting subsidised cooking oil quotas in phases based on actual transaction data from the Cooking Oil Price Stabilisation Scheme System (eCOSS), in line with estimated domestic demand of between 19,000 and 30,000 tonnes per month.",
+    "source_numbers": [
+     "19,000",
+     "30,000"
+    ],
+    "domain": "malaymail.com",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/30/pac-flags-weaknesses-in-rm1213b-cooking-oil-subsidy-scheme-seeks-tighter-controls/245381",
+    "credibility": 0.85,
+    "similarity": 1.0
+   },
+   {
+    "kind": "match",
+    "article_sentence": "He said the government should also carry out document verification and cost audits with refineries before deciding whether to revise the subsidy rate for packaging companies, which has remained at RM600 per tonne since 2016.",
+    "article_numbers": [
+     "600"
+    ],
+    "source_sentence": "He said the government should also carry out document verification and cost audits with refineries before deciding whether to revise the subsidy rate for packaging companies, which has remained at RM600 per tonne since 2016.",
+    "source_numbers": [
+     "600"
+    ],
+    "domain": "malaymail.com",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/30/pac-flags-weaknesses-in-rm1213b-cooking-oil-subsidy-scheme-seeks-tighter-controls/245381",
+    "credibility": 0.85,
+    "similarity": 1.0
+   },
+   {
+    "kind": "match",
+    "article_sentence": "He said the PAC had also taken note of the government’s decision to reallocate a packaging quota of 1,370 tonnes from foreign refineries to local refineries from January 1, 2027, but stressed that the transition must be carefully managed to avoid supply disruptions.",
+    "article_numbers": [
+     "1,370"
+    ],
+    "source_sentence": "He said the PAC had also taken note of the government’s decision to reallocate a packaging quota of 1,370 tonnes from foreign refineries to local refineries from January 1, 2027, but stressed that the transition must be carefully managed to avoid supply disruptions.",
+    "source_numbers": [
+     "1,370"
+    ],
+    "domain": "malaymail.com",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/30/pac-flags-weaknesses-in-rm1213b-cooking-oil-subsidy-scheme-seeks-tighter-controls/245381",
+    "credibility": 0.85,
+    "similarity": 1.0
+   },
+   {
+    "kind": "match",
+    "article_sentence": "On the use of digital systems to implement targeted subsidies, he said the PAC welcomed the ban on non-citizens purchasing cooking oil in one-kilogramme packets and on the sale of such oil to them from March 1, 2026, as well as the pilot project involving the eCOSS mobile application.",
+    "article_numbers": [
+     "1",
+     "2026"
+    ],
+    "source_sentence": "On the use of digital systems to implement targeted subsidies, he said the PAC welcomed the ban on non-citizens purchasing cooking oil in one-kilogramme packets and on the sale of such oil to them from March 1, 2026, as well as the pilot project involving the eCOSS mobile application.",
+    "source_numbers": [
+     "1",
+     "2026"
+    ],
+    "domain": "malaymail.com",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/30/pac-flags-weaknesses-in-rm1213b-cooking-oil-subsidy-scheme-seeks-tighter-controls/245381",
+    "credibility": 0.85,
+    "similarity": 1.0
+   },
+   {
+    "kind": "match",
+    "article_sentence": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+    "article_numbers": [
+     "12.13 billion"
+    ],
+    "source_sentence": "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-General’s Report 2025, outlined eight recommendations for improvements involving government allocations totalling RM12.13 billion.",
+    "source_numbers": [
+     "12.13 billion"
+    ],
+    "domain": "malaymail.com",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/30/pac-flags-weaknesses-in-rm1213b-cooking-oil-subsidy-scheme-seeks-tighter-controls/245381",
+    "credibility": 0.85,
+    "similarity": 1.0
+   },
+   {
+    "kind": "match",
+    "article_sentence": "He added that the Ministry of Domestic Trade and Cost of Living (KPDN) submitted its final follow-up action report on October 1, 2026, before the PAC held proceedings with the ministry and the Ministry of Finance on October 8 to review the implementation of all eight recommendations. — Bernama",
+    "article_numbers": [
+     "1",
+     "2026",
+     "8"
+    ],
+    "source_sentence": "He added that the Ministry of Domestic Trade and Cost of Living (KPDN) submitted its final follow-up action report on October 1, 2026, before the PAC held proceedings with the ministry and the Ministry of Finance on October 8 to review the implementation of all eight recommendations. — Bernama",
+    "source_numbers": [
+     "1",
+     "2026",
+     "8"
+    ],
+    "domain": "malaymail.com",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/30/pac-flags-weaknesses-in-rm1213b-cooking-oil-subsidy-scheme-seeks-tighter-controls/245381",
+    "credibility": 0.85,
+    "similarity": 1.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+variant,check,value,pass
+B. Two-way,1. frozen fusion: at least +3 dev articles right,+2,False
+B. Two-way,2. frozen fusion: neither language worse,English 82 vs 80; Malay 59 vs 59,True
+B. Two-way,3. re-tuned: resampled estimate higher,0.822 vs 0.793,True
+C. Both directions,1. frozen fusion: at least +3 dev articles right,-1,False
+C. Both directions,2. frozen fusion: neither language worse,English 79 vs 80; Malay 59 vs 59,False
+C. Both directions,3. re-tuned: resampled estimate higher,0.792 vs 0.793,False
+D. Both directions + two-way,1. frozen fusion: at least +3 dev articles right,+1,False
+D. Both directions + two-way,2. frozen fusion: neither language worse,English 82 vs 80; Malay 58 vs 59,False
+D. Both directions + two-way,3. re-tuned: resampled estimate higher,0.799 vs 0.793,True

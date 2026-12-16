@@ -1,0 +1,3 @@
+split,articles,with evidence,with cross-language evidence,ONLY cross-language evidence,passages per article,cross-language share of passages
+dev,62.0,60.0,58.0,7.0,8.096774193548388,0.5258964143426295
+test,62.0,60.0,56.0,3.0,8.306451612903226,0.4174757281553398

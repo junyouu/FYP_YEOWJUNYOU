@@ -1,0 +1,4 @@
+system,correct,articles,accuracy,95% CI,fake recall,real recall,Uncertain,English,Malay
+Full final system,140,172,0.814,0.750-0.866,0.8545,0.7949,0,81/110,59/62
+Classifier only,139,172,0.8081,0.744-0.860,0.8545,0.7863,0,80/110,59/62
+Evidence only,98,172,0.5698,0.494-0.640,0.6182,0.547,3,60/110,38/62

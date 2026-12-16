@@ -1,0 +1,7 @@
+subset,lang,label,dev,test
+my_en_news,en,1,25,25
+my_ms_news,ms,1,38,37
+politifact,en,0,43,43
+politifact,en,1,42,43
+sebenarnya,ms,0,12,12
+sebenarnya,ms,1,12,13

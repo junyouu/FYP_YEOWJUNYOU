@@ -1,0 +1,30 @@
+{
+  "config": {
+    "clf": "v2",
+    "debunk": true,
+    "normalize": false,
+    "year_gate": false,
+    "term_gate": null,
+    "strong": 0.8,
+    "per_lang": false
+  },
+  "chosen_fixes": [
+    "strong refutation (sim >= 0.8)",
+    "debunk channel"
+  ],
+  "cautious_delta": 0.2,
+  "fusion": {
+    "FUSION_W1": 0.55,
+    "FUSION_W2": 0.45,
+    "CLAIM_AGGREGATION": "mean",
+    "EVIDENCE_MIN_SIMILARITY": 0.55,
+    "SIMILARITY_POWER": 4.0,
+    "TRUE_THRESHOLD": 0.500001,
+    "FALSE_THRESHOLD": 0.499999,
+    "NO_EVIDENCE_MARGIN": 0.51
+  },
+  "classifier_choice": {
+    "en": false,
+    "ms": false
+  }
+}

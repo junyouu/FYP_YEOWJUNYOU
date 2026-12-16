@@ -1,0 +1,6 @@
+id,lang,group,truth,P(real),candidate,variant A,variant B,title
+pf-real-01,en,politifact,True,0.587,Uncertain,True,True,
+pf-real-16,en,politifact,True,0.524,Uncertain,False,True,
+pf-real-18,en,politifact,True,0.341,True,True,False,
+en-news-35,en,my_en_news,True,0.431,True,True,False,King gives royal assent to 12 Acts passed by Parliament
+pf-fake-76,en,politifact,False,0.516,Uncertain,True,True,

@@ -1,0 +1,7 @@
+,all texts,in scope (en/ms),other languages rejected,ms/id/jv/su only,ms per text
+langdetect only,0.9532,0.9943,0.7731,0.4381,5.2916
+original detector,0.9482,0.9974,0.7327,0.4286,6.8244
+lingua,0.9093,0.8974,0.9615,0.8857,10.741
++ script check,0.955,0.9974,0.7692,0.4286,4.8672
++ window voting,0.9571,1.0,0.7692,0.4286,12.3791
++ Malay-relatives check (system),0.9918,0.9987,0.9615,0.9048,10.8288

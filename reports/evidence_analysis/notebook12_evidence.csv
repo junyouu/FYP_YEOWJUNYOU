@@ -1,0 +1,5 @@
+run,lang,truth,has evidence,passages,English passages,fact-check passages,has fact-check,max similarity
+v2 without translation,ms,fake,1.0,5.08,0.0,0.64,0.44,0.622868
+v2 without translation,ms,real,1.0,12.32,0.0,0.56,0.28,0.801752
+v2,ms,fake,1.0,11.36,8.36,1.04,0.64,0.739676
+v2,ms,real,1.0,13.72,5.96,0.32,0.24,0.815052

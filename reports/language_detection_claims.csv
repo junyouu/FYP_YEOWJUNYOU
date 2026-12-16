@@ -1,0 +1,38 @@
+claim,expected,1. langdetect only,2. + function words,3. + vocabulary votes (original)
+Vaccines cause autism in children,en,other,en,en
+5G towers spread the coronavirus,en,en,en,en
+Bill Gates wants to microchip everyone,en,en,en,en
+The Prime Minister resigned yesterday,en,en,en,en
+NASA confirms the Earth will go dark for six days,en,en,en,en
+Drinking hot water kills the virus,en,other,other,en
+Trump wins election,en,en,en,en
+Malaysia bans all imports of rice from Thailand,en,en,en,en
+Petrol prices will rise next week,en,en,en,en
+Scientists discover cure for diabetes,en,en,en,en
+Floods hit Kelantan again,en,ms,ms,ms
+WHO declares new global pandemic,en,other,en,en
+Apple to stop making iPhones,en,en,en,en
+Eating garlic prevents infection,en,en,en,en
+Government doubles minimum wage,en,en,en,en
+Vaksin menyebabkan autisme pada kanak-kanak,ms,ms,ms,ms
+Menara 5G menyebarkan virus korona,ms,ms,ms,ms
+Kerajaan akan menaikkan harga minyak RON95 esok,ms,ms,ms,ms
+Perdana Menteri meletak jawatan semalam,ms,ms,ms,ms
+Minum air panas boleh membunuh virus,ms,ms,ms,ms
+Harga telur naik,ms,ms,ms,ms
+Banjir kilat di Kuala Lumpur,ms,ms,ms,ms
+Cuti umum tambahan pada hari Isnin,ms,ms,ms,ms
+Gaji minimum dinaikkan kepada RM2000,ms,ms,ms,ms
+Sekolah ditutup minggu depan,ms,ms,ms,ms
+Gempa bumi Sabah,ms,ms,ms,ms
+Najib dibebaskan,ms,ms,ms,ms
+Bantuan tunai untuk semua rakyat,ms,ms,ms,ms
+Makan bawang putih elak jangkitan,ms,ms,ms,ms
+PM Anwar umum cuti umum,ms,other,other,ms
+Le gouvernement a annoncé une hausse des prix du carburant,other,other,other,other
+El gobierno anunció un aumento del precio de la gasolina,other,other,other,other
+Die Regierung hat eine Erhöhung der Benzinpreise angekündigt,other,other,other,other
+政府宣布燃油价格上涨,other,other,other,other
+அரசாங்கம் எரிபொருள் விலை உயர்வை அறிவித்தது,other,other,other,other
+الحكومة تعلن عن زيادة أسعار الوقود,other,other,other,other
+政府は燃料価格の値上げを発表した,other,other,other,other

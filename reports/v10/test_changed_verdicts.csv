@@ -1,0 +1,9 @@
+id,lang,group,truth,P(real),malay_hoax,clauses_plus,title
+pf-real-08,en,politifact,True,0.564,Uncertain,False,
+pf-real-54,en,politifact,True,0.473,False,True,
+pf-fake-40,en,politifact,False,0.599,True,False,
+en-news-11,en,my_en_news,True,0.376,False,True,Selangor Sultan proposes RM10 monthly donations from UPM alu
+ms-news-02,ms,my_ms_news,True,0.462,False,True,TNB akan bangun kapasiti tenaga boleh baharu untuk Google
+pf-fake-67,en,politifact,False,0.311,False,True,
+ms-hoax-18,ms,sebenarnya,False,0.449,Uncertain,False,Produk Makanan Ringan Jenama Snek Ku Berstatus Tidak Halal
+ms-hoax-23,ms,sebenarnya,False,0.524,False,True,KM P. Pinang Menghadkan Aktiviti Solat Di Semua Masjid Di P.

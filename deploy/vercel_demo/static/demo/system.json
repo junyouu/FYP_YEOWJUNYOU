@@ -1,0 +1,18 @@
+{
+ "system_version": "final",
+ "w1": 0.45,
+ "w2": 0.55,
+ "true_threshold": 0.500001,
+ "false_threshold": 0.499999,
+ "no_evidence_margin": 0.51,
+ "min_words": 50,
+ "max_words": 5000,
+ "claims_per_article": 3,
+ "languages": [
+  "en",
+  "ms"
+ ],
+ "fact_check_api": true,
+ "models_ready": true,
+ "saved_on": "14 Dec 2026"
+}

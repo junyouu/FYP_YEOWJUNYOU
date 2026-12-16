@@ -1,0 +1,5 @@
+,accuracy (21 pairs),recall: supports (7),recall: neutral (5),recall: contradicts (9)
+A. Current,0.8571428571428571,1.0,0.8,0.7777777777777778
+B. Two-way,0.7619047619047619,1.0,0.0,1.0
+C. Both directions,0.9523809523809523,1.0,0.8,1.0
+D. Both directions + two-way,0.8095238095238095,1.0,0.2,1.0

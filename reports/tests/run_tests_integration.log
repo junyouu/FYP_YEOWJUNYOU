@@ -1,0 +1,58 @@
+
+$ C:\Users\junyo\AppData\Local\Python\pythoncore-3.14-64\python.exe -m pytest tests/integration -v -p no:cacheprovider --junitxml=C:\Users\junyo\OneDrive\Desktop\FYP Code\reports\tests\integration_junit.xml -o junit_family=xunit2
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\junyo\AppData\Local\Python\pythoncore-3.14-64\python.exe
+rootdir: C:\Users\junyo\OneDrive\Desktop\FYP Code
+configfile: pytest.ini
+plugins: anyio-4.13.0
+collecting ... collected 41 items
+
+tests/integration/test_language_routing.py::test_article_routed_to_model_of_detected_language[en-real-09-en] PASSED [  2%]
+tests/integration/test_language_routing.py::test_article_routed_to_model_of_detected_language[en-fake-04-en] PASSED [  4%]
+tests/integration/test_language_routing.py::test_article_routed_to_model_of_detected_language[ms-real-05-ms] PASSED [  7%]
+tests/integration/test_language_routing.py::test_article_routed_to_model_of_detected_language[ms-fake-09-ms] PASSED [  9%]
+tests/integration/test_language_routing.py::test_unsupported_language_article_gets_no_classifier[text0-Indonesian article] PASSED [ 12%]
+tests/integration/test_language_routing.py::test_unsupported_language_article_gets_no_classifier[text1-Chinese article] PASSED [ 14%]
+tests/integration/test_language_routing.py::test_both_language_models_are_available PASSED [ 17%]
+tests/integration/test_language_routing.py::test_each_language_uses_its_own_preprocessing PASSED [ 19%]
+tests/integration/test_pipeline_live.py::test_live_end_to_end[en-fake-02] PASSED [ 21%]
+tests/integration/test_pipeline_live.py::test_live_end_to_end[en-real-01] PASSED [ 24%]
+tests/integration/test_pipeline_live.py::test_live_end_to_end[ms-fake-01] PASSED [ 26%]
+tests/integration/test_pipeline_live.py::test_live_end_to_end[ms-real-05] PASSED [ 29%]
+tests/integration/test_pipeline_live.py::test_live_v2_finds_english_evidence_for_a_malay_hoax PASSED [ 31%]
+tests/integration/test_pipeline_models.py::test_english_article_supported_by_evidence PASSED [ 34%]
+tests/integration/test_pipeline_models.py::test_english_article_refuted_by_evidence XFAIL [ 36%]
+tests/integration/test_pipeline_models.py::test_malay_article_refuted_by_fact_check PASSED [ 39%]
+tests/integration/test_pipeline_models.py::test_malay_article_supported_by_news PASSED [ 41%]
+tests/integration/test_pipeline_models.py::test_cross_lingual_english_article_with_malay_evidence XFAIL [ 43%]
+tests/integration/test_pipeline_models.py::test_irrelevant_evidence_is_filtered_out PASSED [ 46%]
+tests/integration/test_pipeline_models.py::test_low_credibility_source_has_less_influence PASSED [ 48%]
+tests/integration/test_pipeline_wiring.py::test_supporting_evidence_from_trusted_source_gives_true PASSED [ 51%]
+tests/integration/test_pipeline_wiring.py::test_refuting_fact_check_gives_false PASSED [ 53%]
+tests/integration/test_pipeline_wiring.py::test_low_credibility_source_counts_less_than_trusted_source PASSED [ 56%]
+tests/integration/test_pipeline_wiring.py::test_unsupported_language_stops_before_classifier_and_retrieval PASSED [ 58%]
+tests/integration/test_pipeline_wiring.py::test_no_relevant_evidence_falls_back_to_classifier PASSED [ 60%]
+tests/integration/test_pipeline_wiring.py::test_failing_source_is_reported_and_pipeline_still_answers PASSED [ 63%]
+tests/integration/test_pipeline_wiring.py::test_claim_aggregation_setting_reaches_fusion PASSED [ 65%]
+tests/integration/test_pipeline_wiring.py::test_result_contains_claims_timings_and_explanation PASSED [ 68%]
+tests/integration/test_pipeline_wiring.py::test_invalid_input_rejected[] PASSED [ 70%]
+tests/integration/test_pipeline_wiring.py::test_invalid_input_rejected[   ] PASSED [ 73%]
+tests/integration/test_pipeline_wiring.py::test_invalid_input_rejected[None] PASSED [ 75%]
+tests/integration/test_pipeline_wiring.py::test_invalid_input_rejected[42] PASSED [ 78%]
+tests/integration/test_pipeline_wiring.py::test_invalid_input_rejected[Vaccines cause autism] PASSED [ 80%]
+tests/integration/test_pipeline_wiring.py::test_invalid_input_rejected[bad5] PASSED [ 82%]
+tests/integration/test_pipeline_wiring.py::test_invalid_input_rejected[bad6] PASSED [ 85%]
+tests/integration/test_pipeline_wiring.py::test_fifty_word_article_is_accepted PASSED [ 87%]
+tests/integration/test_pipeline_wiring.py::test_versions_select_their_components PASSED [ 90%]
+tests/integration/test_pipeline_wiring.py::test_contradiction_weight_of_each_version_is_applied[v1] PASSED [ 92%]
+tests/integration/test_pipeline_wiring.py::test_contradiction_weight_of_each_version_is_applied[v2] PASSED [ 95%]
+tests/integration/test_v3_pipeline.py::test_v3_refuted_core_claim_is_not_outvoted XFAIL [ 97%]
+tests/integration/test_v3_pipeline.py::test_v3_core_claim_matches_a_shorter_headline XFAIL [100%]
+
+- generated xml file: C:\Users\junyo\OneDrive\Desktop\FYP Code\reports\tests\integration_junit.xml -
+=========================== short test summary info ===========================
+XFAIL tests/integration/test_pipeline_models.py::test_english_article_refuted_by_evidence - Known limitation (pooled claim evidence): the refuted core claim (London, support -1.00) is outweighed by a supported background claim (Gustave Eiffel, +1.00), and the classifier gives P = 0.75, so the article is called True. 'min' aggregation would catch it but scores 46% vs 60% on the dev set because NLI over-predicts contradictions.
+XFAIL tests/integration/test_pipeline_models.py::test_cross_lingual_english_article_with_malay_evidence - Known limitation: the extracted claim is the lead sentence with an extra detail ('confirmed on Monday that...'), and XLM-R rates the Malay headline as neutral (entailment 0.001). With the shorter headline as the claim the pair was judged entailment.
+XFAIL tests/integration/test_v3_pipeline.py::test_v3_refuted_core_claim_is_not_outvoted - Known limitation, not fixed by Version 3: the strong-refutation override needs similarity >= 0.8 (chosen on dev), but the London claim matches the Paris passage less closely, so its contradiction still counts half (claim score -0.50); with w1 = 0.55 and P = 0.84 the article is True.
+XFAIL tests/integration/test_v3_pipeline.py::test_v3_core_claim_matches_a_shorter_headline - core-claim NLI not adopted in Version 3 (notebook 14)
+================== 37 passed, 4 xfailed in 171.69s (0:02:51) ==================

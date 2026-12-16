@@ -1,0 +1,7 @@
+comparison,split,only fallback right,only new system right,exact McNemar p
+"New system, notebook 16 model as deployed vs fallback",dev,9,4,0.266845703125
+"New system, notebook 16 model as deployed vs fallback",test,4,5,1.0
+"New system, notebook 16 model as deployed vs fallback",all,13,9,0.5234670639038086
+"New system, held-out model (fair) vs fallback",dev,9,4,0.266845703125
+"New system, held-out model (fair) vs fallback",test,4,6,0.75390625
+"New system, held-out model (fair) vs fallback",all,13,10,0.6776394844055176

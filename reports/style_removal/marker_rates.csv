@@ -1,0 +1,15 @@
+marker,real articles %,fake articles %,real % after,fake % after
+Reuters dateline or credit,61.56,1.51,0.0,0.0
+AP dateline,0.28,0.03,0.0,0.0
+Reporting/Editing by (wire trailer),0.97,0.03,0.014371532867695668,0.006935534209522489
+Featured image,0.0,25.65,0.0,0.0
+Getty Images,0.01,13.96,0.0,0.0
+image/photo via,0.0,21.66,0.0,0.0
+pic.twitter.com / twitter.com link,0.03,11.22,0.0,0.0
+@handle,8.19,19.55,0.0028743065735391334,0.010403301314283733
+[VIDEO] / (VIDEO) / WATCH:,0.13,24.7,0.0,0.0
+BREAKING,0.06,3.13,0.028743065735391336,0.8704095432950723
+Read more: / h/t,0.0,4.15,0.0,0.0
+21st Century Wire,0.0,2.23,0.0,0.0
+Breitbart (site self-reference),9.54,3.17,9.511080451840993,2.9718764087803864
+Follow ... on Twitter (author trailer),6.51,1.19,0.0,0.0

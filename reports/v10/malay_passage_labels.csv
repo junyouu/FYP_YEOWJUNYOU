@@ -1,0 +1,4 @@
+group,truth,entailment,neutral,contradiction,articles with a sided Malay passage
+my_en_news,real,26,76,15,19
+politifact,fake,3,38,6,9
+politifact,real,5,38,14,11

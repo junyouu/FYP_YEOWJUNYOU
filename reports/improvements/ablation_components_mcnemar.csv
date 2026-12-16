@@ -1,0 +1,5 @@
+version,comparison,only component right,only fusion right,McNemar p
+Original (v1),fusion vs ML only,2,4,0.6875
+Original (v1),fusion vs Evidence only,3,9,0.14599609375
+Version 2,fusion vs ML only,4,6,0.75390625
+Version 2,fusion vs Evidence only,3,8,0.2265625

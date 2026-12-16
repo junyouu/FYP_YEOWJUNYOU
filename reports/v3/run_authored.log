@@ -1,0 +1,121 @@
+retrieval v3; sources: ['wikipedia', 'google_news', 'sebenarnya', 'google_factcheck']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7085.27it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:  91%|█████████ | 357/393 [00:00<00:00, 3569.00it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 3591.48it/s]
+[transformers] [1mXLMRobertaForSequenceClassification LOAD REPORT[0m from: joeddav/xlm-roberta-large-xnli
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[  1/100] en-real-01   en P=0.7133 claims=3 evidence=20 -> True (84.0s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[  2/100] en-real-02   en P=0.0358 claims=3 evidence=20 -> False (32.3s)
+[  3/100] en-real-03   en P=0.2308 claims=3 evidence=14 -> False (28.5s)
+[  4/100] en-real-04   en P=0.7705 claims=3 evidence=18 -> True (34.2s)
+[  5/100] en-real-05   en P=0.1648 claims=3 evidence=18 -> False (32.2s)
+[  6/100] en-real-06   en P=0.7542 claims=3 evidence=22 -> False (34.2s)
+[  7/100] en-real-07   en P=0.4211 claims=3 evidence=21 -> False (35.2s)
+[  8/100] en-real-08   en P=0.3298 claims=3 evidence=18 -> False (33.3s)
+[  9/100] en-real-09   en P=0.5941 claims=3 evidence=23 -> False (37.2s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[ 10/100] en-real-10   en P=0.6972 claims=3 evidence=12 -> False (29.7s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[ 11/100] en-real-11   en P=0.9552 claims=3 evidence=20 -> False (33.6s)
+[ 12/100] en-real-12   en P=0.8941 claims=3 evidence=21 -> True (37.6s)
+[ 13/100] en-real-13   en P=0.9763 claims=3 evidence=18 -> True (25.9s)
+[ 14/100] en-real-14   en P=0.0565 claims=3 evidence=18 -> False (25.8s)
+[ 15/100] en-real-15   en P=0.7516 claims=3 evidence=23 -> True (28.2s)
+[ 16/100] en-real-16   en P=0.9576 claims=3 evidence=15 -> True (21.9s)
+[ 17/100] en-real-17   en P=0.5625 claims=3 evidence=22 -> False (28.9s)
+[ 18/100] en-real-18   en P=0.9984 claims=3 evidence=21 -> True (23.7s)
+[ 19/100] en-real-19   en P=0.0494 claims=3 evidence=22 -> False (24.8s)
+[ 20/100] en-real-20   en P=0.3699 claims=3 evidence=24 -> True (27.0s)
+[ 21/100] en-real-21   en P=0.5385 claims=3 evidence=21 -> True (28.4s)
+[ 22/100] en-real-22   en P=0.996 claims=3 evidence=15 -> True (18.9s)
+[ 23/100] en-real-23   en P=0.3752 claims=2 evidence=7 -> True (14.1s)
+[ 24/100] en-real-24   en P=0.7965 claims=3 evidence=21 -> True (25.4s)
+[ 25/100] en-real-25   en P=0.0614 claims=3 evidence=13 -> True (24.3s)
+[ 26/100] en-fake-01   en P=0.002 claims=3 evidence=20 -> False (27.7s)
+[ 27/100] en-fake-02   en P=0.1696 claims=3 evidence=18 -> False (21.0s)
+[ 28/100] en-fake-03   en P=0.1139 claims=2 evidence=16 -> False (16.8s)
+[ 29/100] en-fake-04   en P=0.0936 claims=2 evidence=10 -> False (10.9s)
+[ 30/100] en-fake-05   en P=0.3565 claims=3 evidence=21 -> False (26.8s)
+[ 31/100] en-fake-06   en P=0.01 claims=3 evidence=21 -> False (31.0s)
+[ 32/100] en-fake-07   en P=0.0182 claims=3 evidence=20 -> False (25.3s)
+[ 33/100] en-fake-08   en P=0.2733 claims=3 evidence=20 -> False (25.2s)
+[ 34/100] en-fake-09   en P=0.121 claims=3 evidence=17 -> False (27.1s)
+[ 35/100] en-fake-10   en P=0.0385 claims=3 evidence=24 -> False (28.3s)
+[ 36/100] en-fake-11   en P=0.1939 claims=3 evidence=24 -> False (26.8s)
+[ 37/100] en-fake-12   en P=0.0687 claims=1 evidence=5 -> False (6.5s)
+[ 38/100] en-fake-13   en P=0.788 claims=3 evidence=20 -> True (27.1s)
+[ 39/100] en-fake-14   en P=0.2377 claims=3 evidence=18 -> False (27.0s)
+[ 40/100] en-fake-15   en P=0.0226 claims=2 evidence=13 -> False (18.1s)
+[ 41/100] en-fake-16   en P=0.3518 claims=3 evidence=16 -> False (22.4s)
+[ 42/100] en-fake-17   en P=0.0362 claims=3 evidence=17 -> False (26.4s)
+[ 43/100] en-fake-18   en P=0.1518 claims=3 evidence=21 -> False (21.5s)
+[ 44/100] en-fake-19   en P=0.3716 claims=3 evidence=18 -> False (20.4s)
+[ 45/100] en-fake-20   en P=0.1257 claims=3 evidence=13 -> False (20.6s)
+[ 46/100] en-fake-21   en P=0.4576 claims=3 evidence=13 -> False (19.2s)
+[ 47/100] en-fake-22   en P=0.3178 claims=3 evidence=16 -> False (22.5s)
+[ 48/100] en-fake-23   en P=0.4612 claims=3 evidence=13 -> False (23.8s)
+[ 49/100] en-fake-24   en P=0.2612 claims=3 evidence=9 -> False (15.2s)
+[ 50/100] en-fake-25   en P=0.0173 claims=2 evidence=15 -> False (20.2s)
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 15581.01it/s]
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 9053.13it/s]
+[ 51/100] ms-real-01   ms P=0.961 claims=3 evidence=23 -> True (47.3s)
+[ 52/100] ms-real-02   ms P=0.3057 claims=2 evidence=10 -> False (20.7s)
+[ 53/100] ms-real-03   ms P=0.912 claims=3 evidence=24 -> True (33.4s)
+[ 54/100] ms-real-04   ms P=0.9419 claims=3 evidence=17 -> True (33.0s)
+[ 55/100] ms-real-05   ms P=0.4641 claims=2 evidence=14 -> False (25.3s)
+[ 56/100] ms-real-06   ms P=0.9599 claims=3 evidence=16 -> True (29.3s)
+[ 57/100] ms-real-07   ms P=0.9388 claims=3 evidence=19 -> True (35.4s)
+[ 58/100] ms-real-08   ms P=0.9359 claims=3 evidence=16 -> False (37.2s)
+[ 59/100] ms-real-09   ms P=0.9527 claims=3 evidence=20 -> True (37.5s)
+[ 60/100] ms-real-10   ms P=0.7391 claims=3 evidence=23 -> True (35.5s)
+[ 61/100] ms-real-11   ms P=0.3934 claims=3 evidence=20 -> False (36.6s)
+source google_news (en, debunk) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 62/100] ms-real-12   ms P=0.7322 claims=3 evidence=20 -> True (34.2s)
+[ 63/100] ms-real-13   ms P=0.8983 claims=3 evidence=20 -> True (33.1s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 64/100] ms-real-14   ms P=0.3686 claims=3 evidence=16 -> True (30.7s)
+[ 65/100] ms-real-15   ms P=0.5746 claims=3 evidence=22 -> True (36.9s)
+[ 66/100] ms-real-16   ms P=0.6756 claims=3 evidence=16 -> True (28.3s)
+[ 67/100] ms-real-17   ms P=0.9533 claims=3 evidence=17 -> True (39.4s)
+[ 68/100] ms-real-18   ms P=0.5852 claims=2 evidence=11 -> True (22.4s)
+[ 69/100] ms-real-19   ms P=0.7854 claims=3 evidence=21 -> False (31.6s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 70/100] ms-real-20   ms P=0.6553 claims=2 evidence=6 -> True (14.6s)
+[ 71/100] ms-real-21   ms P=0.4349 claims=3 evidence=20 -> True (36.4s)
+[ 72/100] ms-real-22   ms P=0.243 claims=3 evidence=19 -> True (37.6s)
+[ 73/100] ms-real-23   ms P=0.8543 claims=3 evidence=24 -> True (35.4s)
+[ 74/100] ms-real-24   ms P=0.9298 claims=3 evidence=19 -> True (30.7s)
+[ 75/100] ms-real-25   ms P=0.8952 claims=3 evidence=22 -> True (32.9s)
+[ 76/100] ms-fake-01   ms P=0.4457 claims=3 evidence=21 -> False (29.0s)
+[ 77/100] ms-fake-02   ms P=0.4662 claims=3 evidence=21 -> False (37.1s)
+[ 78/100] ms-fake-03   ms P=0.221 claims=3 evidence=19 -> False (27.8s)
+[ 79/100] ms-fake-04   ms P=0.2243 claims=3 evidence=21 -> False (27.6s)
+[ 80/100] ms-fake-05   ms P=0.422 claims=3 evidence=14 -> False (33.4s)
+[ 81/100] ms-fake-06   ms P=0.7993 claims=3 evidence=12 -> True (30.4s)
+[ 82/100] ms-fake-07   ms P=0.319 claims=3 evidence=22 -> False (35.1s)
+[ 83/100] ms-fake-08   ms P=0.7412 claims=3 evidence=12 -> False (30.0s)
+[ 84/100] ms-fake-09   ms P=0.493 claims=3 evidence=21 -> False (33.5s)
+[ 85/100] ms-fake-10   ms P=0.3688 claims=3 evidence=9 -> False (26.4s)
+[ 86/100] ms-fake-11   ms P=0.7341 claims=2 evidence=16 -> True (13.6s)
+[ 87/100] ms-fake-12   ms P=0.0234 claims=2 evidence=15 -> False (27.7s)
+[ 88/100] ms-fake-13   ms P=0.5255 claims=3 evidence=21 -> False (43.5s)
+[ 89/100] ms-fake-14   ms P=0.7117 claims=2 evidence=12 -> False (21.9s)
+[ 90/100] ms-fake-15   ms P=0.8621 claims=3 evidence=10 -> True (29.9s)
+[ 91/100] ms-fake-16   ms P=0.4248 claims=2 evidence=12 -> False (22.9s)
+[ 92/100] ms-fake-17   ms P=0.8857 claims=3 evidence=11 -> True (29.7s)
+[ 93/100] ms-fake-18   ms P=0.6774 claims=3 evidence=23 -> False (33.8s)
+[ 94/100] ms-fake-19   ms P=0.2862 claims=3 evidence=18 -> False (33.2s)
+[ 95/100] ms-fake-20   ms P=0.5092 claims=2 evidence=13 -> False (21.2s)
+[ 96/100] ms-fake-21   ms P=0.1372 claims=3 evidence=21 -> False (36.4s)
+[ 97/100] ms-fake-22   ms P=0.1646 claims=3 evidence=17 -> False (35.7s)
+[ 98/100] ms-fake-23   ms P=0.6614 claims=3 evidence=20 -> True (32.9s)
+[ 99/100] ms-fake-24   ms P=0.2821 claims=2 evidence=15 -> True (21.4s)
+[100/100] ms-fake-25   ms P=0.2655 claims=2 evidence=13 -> False (18.3s)
+saved reports\v3\raw_authored_v3.json in 47.9 min

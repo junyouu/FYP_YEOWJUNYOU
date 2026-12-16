@@ -1,0 +1,4 @@
+check,value,pass
+1. resampled estimate higher than malay_hoax's,0.808 vs 0.793,True
+2. resampled English and Malay not lower,English 0.732 vs 0.706; Malay 0.942 vs 0.947,False
+3. at least +3 dev articles right (fusion tuned on dev),+2,False

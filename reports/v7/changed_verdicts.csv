@@ -1,0 +1,7 @@
+id,lang,group,truth,P(real),A. Current,B. Two-way,C. Both directions,D. Both directions + two-way,title
+pf-real-16,en,politifact,True,0.524,Uncertain,False,Uncertain,False,
+en-news-16,en,my_en_news,True,0.538,True,True,Uncertain,True,"PAS the real winner, multiple parties depending on it, says "
+en-news-27,en,my_en_news,True,0.316,False,True,Uncertain,True,Neymar passes 500 goals with double for Santos
+ms-news-75,ms,my_ms_news,True,0.52,True,True,True,Uncertain,"Tiga PPS dibuka di Kedah, tempatkan 157 mangsa banjir"
+pf-real-63,en,politifact,True,0.344,False,Uncertain,False,False,
+pf-fake-76,en,politifact,False,0.516,Uncertain,False,Uncertain,False,

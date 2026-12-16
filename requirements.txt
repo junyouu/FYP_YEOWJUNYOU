@@ -1,0 +1,35 @@
+# data + classical ML (preprocessing, notebooks 01-06)
+pandas
+numpy
+scipy
+scikit-learn==1.8.0      # the saved models/*.joblib were fitted with this version
+xgboost
+nltk
+PySastrawi
+joblib
+matplotlib
+wordcloud
+
+# language detection, evidence retrieval, credibility
+langdetect
+requests
+beautifulsoup4
+tldextract
+
+# semantic matching + NLI (CPU is enough)
+torch
+transformers
+sentence-transformers
+
+# optional: only for the comparison in notebook 07
+# lingua-language-detector
+
+# API + dashboard (api/)
+fastapi
+uvicorn
+
+# notebooks + tests
+jupyter
+nbformat
+pytest
+httpx                    # FastAPI's TestClient (tests/integration/test_api.py)

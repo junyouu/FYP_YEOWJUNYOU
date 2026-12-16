@@ -1,0 +1,28 @@
+{
+  "test_correct": {
+    "malay_hoax (final system so far)": 128,
+    "malay_hoax_clauses_plus (candidate)": 131
+  },
+  "test_accuracy": {
+    "malay_hoax (final system so far)": 0.7398843930635838,
+    "malay_hoax_clauses_plus (candidate)": 0.7572254335260116
+  },
+  "mcnemar": {
+    "only_malay_hoax": 2,
+    "only_clauses_plus": 5,
+    "p": 0.453125
+  },
+  "figure_check_conflicts_on_test": 0,
+  "fusion": {
+    "w1": 0.45,
+    "w2": 0.55,
+    "true_threshold": 0.500001,
+    "false_threshold": 0.499999,
+    "no_evidence_margin": 0.51,
+    "aggregation": "mean",
+    "min_similarity": 0.35,
+    "similarity_power": 4.0
+  },
+  "test_looks": 2,
+  "articles": "test (173)"
+}

@@ -1,0 +1,9 @@
+{
+  "passages": 2918,
+  "search_vs_detected_agreement": 0.9975592747559274,
+  "malay_articles": 124,
+  "english_articles": 221,
+  "malay_cross_share": 0.47099311701081614,
+  "english_cross_share": 0.0015781167806417674,
+  "test_set_scored": false
+}

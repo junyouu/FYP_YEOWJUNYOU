@@ -1,0 +1,1115 @@
+[
+  {
+    "test": "test_article_routed_to_model_of_detected_language[en-real-09-en]",
+    "file": "test_language_routing.py",
+    "article": "en-real-09",
+    "detected": "en",
+    "method": "window_vote",
+    "p_real": 0.5656
+  },
+  {
+    "test": "test_article_routed_to_model_of_detected_language[en-fake-04-en]",
+    "file": "test_language_routing.py",
+    "article": "en-fake-04",
+    "detected": "en",
+    "method": "window_vote",
+    "p_real": 0.0526
+  },
+  {
+    "test": "test_article_routed_to_model_of_detected_language[ms-real-05-ms]",
+    "file": "test_language_routing.py",
+    "article": "ms-real-05",
+    "detected": "ms",
+    "method": "window_vote",
+    "p_real": 0.3106
+  },
+  {
+    "test": "test_article_routed_to_model_of_detected_language[ms-fake-09-ms]",
+    "file": "test_language_routing.py",
+    "article": "ms-fake-09",
+    "detected": "ms",
+    "method": "window_vote",
+    "p_real": 0.3649
+  },
+  {
+    "test": "test_live_end_to_end[en-fake-02]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (en-fake-02)",
+    "article": "COVID-19 vaccines contain microchips to track people, documents reveal",
+    "language": "en",
+    "verdict": "False",
+    "final_score": 0.4422,
+    "p_real": 0.0757,
+    "evidence_score": 0.5993,
+    "claims": [
+      "COVID-19 vaccines contain microchips to track people, documents reveal",
+      "The plan was reportedly funded by Bill Gates, who has spoken about digital certificates for vaccinat",
+      "Several nurses have said they saw a metallic substance in the vials."
+    ],
+    "evidence": [
+      [
+        "britannica.com",
+        "neutral",
+        0.7265,
+        0.5
+      ],
+      [
+        "journalistsresource.org",
+        "neutral",
+        0.7156,
+        0.5
+      ],
+      [
+        "coe.gatech.edu",
+        "neutral",
+        0.6629,
+        0.8
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6429,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6214,
+        0.75
+      ],
+      [
+        "factcheck.afp.com",
+        "entailment",
+        0.7077,
+        1.0
+      ],
+      [
+        "bbc.com",
+        "neutral",
+        0.5723,
+        0.9
+      ],
+      [
+        "factcheck.org",
+        "neutral",
+        0.5226,
+        1.0
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.4471,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.426,
+        0.75
+      ]
+    ],
+    "source_status": {
+      "sebenarnya": "skipped; skipped; skipped",
+      "wikipedia": "ok (5); ok (5); ok (2)",
+      "google_news": "ok (5); ok (5); ok (5)",
+      "google_factcheck": "ok (0); ok (1); ok (0)"
+    },
+    "total_s": 46.706
+  },
+  {
+    "test": "test_live_end_to_end[en-real-01]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (en-real-01)",
+    "article": "Anwar Ibrahim sworn in as Malaysia's 10th prime minister",
+    "language": "en",
+    "verdict": "True",
+    "final_score": 0.5235,
+    "p_real": 0.439,
+    "evidence_score": 0.5597,
+    "claims": [
+      "Anwar Ibrahim sworn in as Malaysia's 10th prime minister",
+      "The Pakatan Harapan chairman took the oath of office before the Yang di-Pertuan Agong, Al-Sultan Abd",
+      "The King had met the leaders of the main coalitions before deciding that Anwar commanded the support"
+    ],
+    "evidence": [
+      [
+        "wikipedia.org",
+        "entailment",
+        0.8049,
+        0.75
+      ],
+      [
+        "zaobao.com.sg",
+        "neutral",
+        0.7974,
+        0.5
+      ],
+      [
+        "wikipedia.org",
+        "contradiction",
+        0.7802,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "entailment",
+        0.7606,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6343,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.7596,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.58,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.5523,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.5436,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "contradiction",
+        0.5209,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6201,
+        0.75
+      ],
+      [
+        "fulcrum.sg",
+        "neutral",
+        0.515,
+        0.5
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.4622,
+        0.75
+      ],
+      [
+        "eurasiareview.com",
+        "neutral",
+        0.4534,
+        0.5
+      ],
+      [
+        "straitstimes.com",
+        "neutral",
+        0.443,
+        0.85
+      ]
+    ],
+    "source_status": {
+      "sebenarnya": "skipped; skipped; skipped",
+      "wikipedia": "ok (5); ok (5); ok (5)",
+      "google_news": "ok (5); ok (5); ok (5)",
+      "google_factcheck": "ok (1); ok (0); ok (0)"
+    },
+    "total_s": 19.197
+  },
+  {
+    "test": "test_live_end_to_end[ms-fake-01]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (ms-fake-01)",
+    "article": "Vaksin COVID-19 mengandungi cip mikro untuk mengesan rakyat",
+    "language": "ms",
+    "verdict": "False",
+    "final_score": 0.4206,
+    "p_real": 0.2341,
+    "evidence_score": 0.5005,
+    "claims": [
+      "Vaksin COVID-19 mengandungi cip mikro untuk mengesan rakyat",
+      "Cip itu dikatakan bersambung dengan rangkaian telefon dan menghantar maklumat peribadi ke pangkalan ",
+      "Beberapa jururawat mendakwa mereka melihat bahan seperti logam di dalam botol vaksin."
+    ],
+    "evidence": [
+      [
+        "semakanfakta.afp.com",
+        "neutral",
+        0.8413,
+        0.95
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.7635,
+        0.75
+      ],
+      [
+        "hmetro.com.my",
+        "neutral",
+        0.7283,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6967,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6771,
+        0.75
+      ],
+      [
+        "beritaharian.sg",
+        "neutral",
+        0.4357,
+        0.5
+      ],
+      [
+        "kosmo.com.my",
+        "neutral",
+        0.4025,
+        0.75
+      ]
+    ],
+    "source_status": {
+      "wikipedia": "ok (5); ok (5); ok (1)",
+      "google_news": "ok (1); ok (0); ok (5)",
+      "sebenarnya": "ok (1); ok (0); ok (0)",
+      "google_factcheck": "ok (4); ok (0); ok (0)"
+    },
+    "total_s": 14.527
+  },
+  {
+    "test": "test_live_end_to_end[ms-real-05]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (ms-real-05)",
+    "article": "Perintah Kawalan Pergerakan berkuat kuasa di seluruh negara",
+    "language": "ms",
+    "verdict": "False",
+    "final_score": 0.327,
+    "p_real": 0.3106,
+    "evidence_score": 0.334,
+    "claims": [
+      "Perintah Kawalan Pergerakan (PKP) berkuat kuasa di seluruh negara mulai 18 Mac 2020 bagi mengekang p",
+      "Perdana Menteri, Tan Sri Muhyiddin Yassin, mengumumkan bahawa semua perhimpunan dilarang dan rakyat "
+    ],
+    "evidence": [
+      [
+        "sinarharian.com.my",
+        "neutral",
+        0.7231,
+        0.8
+      ],
+      [
+        "wikipedia.org",
+        "contradiction",
+        0.6565,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6296,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.6003,
+        0.75
+      ],
+      [
+        "facebook.com",
+        "neutral",
+        0.5935,
+        0.5
+      ],
+      [
+        "wikipedia.org",
+        "contradiction",
+        0.5168,
+        0.75
+      ],
+      [
+        "facebook.com",
+        "neutral",
+        0.4634,
+        0.5
+      ],
+      [
+        "wikipedia.org",
+        "contradiction",
+        0.4372,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.4204,
+        0.75
+      ],
+      [
+        "sebenarnya.my",
+        "contradiction",
+        0.4089,
+        1.0
+      ]
+    ],
+    "source_status": {
+      "wikipedia": "ok (5); ok (5)",
+      "google_news": "ok (5); ok (5)",
+      "sebenarnya": "ok (5); ok (5)",
+      "google_factcheck": "ok (0); ok (0)"
+    },
+    "total_s": 13.829
+  },
+  {
+    "test": "test_live_v2_finds_english_evidence_for_a_malay_hoax",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live v2: Malay hoax, English evidence via translation",
+    "translated": "COVID-19 vaccine contains microchip to detect people",
+    "english_passages": 13,
+    "article": "Vaksin COVID-19 mengandungi cip mikro untuk mengesan rakyat",
+    "language": "ms",
+    "verdict": "False",
+    "final_score": 0.3592,
+    "p_real": 0.4457,
+    "evidence_score": 0.3496,
+    "claims": [
+      "Vaksin COVID-19 mengandungi cip mikro untuk mengesan rakyat",
+      "Cip itu dikatakan bersambung dengan rangkaian telefon dan menghantar maklumat peribadi ke pangkalan ",
+      "Beberapa jururawat mendakwa mereka melihat bahan seperti logam di dalam botol vaksin."
+    ],
+    "evidence": [
+      [
+        "factcheck.org",
+        "contradiction",
+        0.7685,
+        1.0
+      ],
+      [
+        "archive.cdc.gov",
+        "neutral",
+        0.7648,
+        0.9
+      ],
+      [
+        "usatoday.com",
+        "contradiction",
+        0.7611,
+        0.5
+      ],
+      [
+        "hmetro.com.my",
+        "neutral",
+        0.7283,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.7171,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.5568,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.5519,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.5198,
+        0.75
+      ],
+      [
+        "wikipedia.org",
+        "contradiction",
+        0.4534,
+        0.75
+      ],
+      [
+        "carnegieendowment.org",
+        "neutral",
+        0.441,
+        0.5
+      ],
+      [
+        "lancasteronline.com",
+        "neutral",
+        0.4558,
+        0.5
+      ],
+      [
+        "nature.com",
+        "neutral",
+        0.4552,
+        0.9
+      ],
+      [
+        "nature.com",
+        "neutral",
+        0.4231,
+        0.9
+      ],
+      [
+        "bannerhealth.com",
+        "neutral",
+        0.3968,
+        0.5
+      ],
+      [
+        "lobakmerah.com",
+        "neutral",
+        0.3929,
+        0.5
+      ]
+    ],
+    "source_status": {
+      "wikipedia": "ok (1); ok (4); ok (1)",
+      "google_news": "ok (1); ok (0); ok (1)",
+      "sebenarnya": "ok (1); ok (0); ok (0)",
+      "google_factcheck": "ok (0); ok (0); ok (0)",
+      "wikipedia (en)": "ok (5); ok (5); ok (1)",
+      "google_news (en)": "ok (5); ok (5); ok (5)",
+      "google_factcheck (en)": "ok (6); ok (0); ok (0)"
+    },
+    "total_s": 30.502
+  },
+  {
+    "test": "test_article_routed_to_model_of_detected_language[en-news-14-en]",
+    "file": "test_language_routing.py",
+    "article": "en-news-14",
+    "detected": "en",
+    "method": "window_vote",
+    "p_real": 0.9623
+  },
+  {
+    "test": "test_article_routed_to_model_of_detected_language[pf-fake-56-en]",
+    "file": "test_language_routing.py",
+    "article": "pf-fake-56",
+    "detected": "en",
+    "method": "window_vote",
+    "p_real": 0.0183
+  },
+  {
+    "test": "test_article_routed_to_model_of_detected_language[ms-news-14-ms]",
+    "file": "test_language_routing.py",
+    "article": "ms-news-14",
+    "detected": "ms",
+    "method": "window_vote",
+    "p_real": 0.6818
+  },
+  {
+    "test": "test_article_routed_to_model_of_detected_language[ms-hoax-04-ms]",
+    "file": "test_language_routing.py",
+    "article": "ms-hoax-04",
+    "detected": "ms",
+    "method": "window_vote",
+    "p_real": 0.6822
+  },
+  {
+    "test": "test_unsupported_language_article_gets_no_classifier[text0-Indonesian article]",
+    "file": "test_language_routing.py",
+    "article": "Indonesian article",
+    "detected": "other",
+    "method": "window_vote+indonesian_spelling",
+    "p_real": null
+  },
+  {
+    "test": "test_unsupported_language_article_gets_no_classifier[text1-Chinese article]",
+    "file": "test_language_routing.py",
+    "article": "Chinese article",
+    "detected": "other",
+    "method": "non_latin_script",
+    "p_real": null
+  },
+  {
+    "test": "test_live_end_to_end[pf-fake-56]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (pf-fake-56)",
+    "article": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+    "language": "en",
+    "verdict": "False",
+    "final_score": 0.2057,
+    "p_real": 0.0183,
+    "evidence_score": 0.286,
+    "claims": [
+      "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0",
+      "President Obama has ordered a $200,000, life-sized, bronze statue of himself, with plans to install ",
+      "William Howard Taft left his giant bathtub."
+    ],
+    "evidence": [
+      [
+        "snopes.com",
+        "neutral",
+        0.8421,
+        1.0
+      ],
+      [
+        "factcheck.org",
+        "contradiction",
+        0.5548,
+        1.0
+      ],
+      [
+        "jacksonville.com",
+        "neutral",
+        0.4423,
+        0.5
+      ],
+      [
+        "fullfact.org",
+        "contradiction",
+        0.488,
+        1.0
+      ],
+      [
+        "snopes.com",
+        "neutral",
+        0.4333,
+        1.0
+      ],
+      [
+        "smithsonianmag.com",
+        "contradiction",
+        0.7463,
+        0.5
+      ],
+      [
+        "history.com",
+        "contradiction",
+        0.7428,
+        0.5
+      ],
+      [
+        "mentalfloss.com",
+        "neutral",
+        0.6216,
+        0.5
+      ],
+      [
+        "scotusblog.com",
+        "contradiction",
+        0.3962,
+        0.5
+      ],
+      [
+        "constitutioncenter.org",
+        "contradiction",
+        0.3678,
+        0.5
+      ]
+    ],
+    "source_status": {
+      "sebenarnya": "skipped; skipped; skipped",
+      "wikipedia": "ok (5); ok (5); ok (5)",
+      "google_news": "ok (4); ok (5); ok (5)",
+      "google_factcheck": "ok (0); ok (3); ok (1)"
+    },
+    "total_s": 40.292
+  },
+  {
+    "test": "test_live_end_to_end[en-news-14]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (en-news-14)",
+    "article": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls",
+    "language": "en",
+    "verdict": "True",
+    "final_score": 0.7768,
+    "p_real": 0.9623,
+    "evidence_score": 0.6973,
+    "claims": [
+      "The Public Accounts Committee (PAC) has called on the government to tighten monitoring and enforceme",
+      "He said the original PAC report, tabled on July 16, 2026, following the findings of the Auditor-Gene",
+      "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls"
+    ],
+    "evidence": [
+      [
+        "thestar.com.my",
+        "neutral",
+        0.7454,
+        0.85
+      ],
+      [
+        "malaymail.com",
+        "neutral",
+        0.7128,
+        0.85
+      ],
+      [
+        "freemalaysiatoday.com",
+        "neutral",
+        0.6242,
+        0.8
+      ],
+      [
+        "malaymail.com",
+        "neutral",
+        0.4331,
+        0.85
+      ],
+      [
+        "malaysia.news.yahoo.com",
+        "neutral",
+        0.4293,
+        0.5
+      ],
+      [
+        "thestar.com.my",
+        "neutral",
+        0.3805,
+        0.85
+      ],
+      [
+        "nst.com.my",
+        "neutral",
+        0.3654,
+        0.85
+      ],
+      [
+        "wikipedia.org",
+        "neutral",
+        0.3634,
+        0.75
+      ],
+      [
+        "malaymail.com",
+        "entailment",
+        1.0,
+        0.85
+      ],
+      [
+        "thestar.com.my",
+        "neutral",
+        0.8075,
+        0.85
+      ],
+      [
+        "nst.com.my",
+        "neutral",
+        0.6438,
+        0.85
+      ],
+      [
+        "freemalaysiatoday.com",
+        "neutral",
+        0.5676,
+        0.8
+      ],
+      [
+        "thesun.my",
+        "neutral",
+        0.5141,
+        0.5
+      ]
+    ],
+    "source_status": {
+      "sebenarnya": "skipped; skipped; skipped",
+      "wikipedia": "ok (2); ok (5); ok (0)",
+      "google_news": "ok (5); ok (5); ok (5)",
+      "google_factcheck": "ok (1); ok (0); ok (0)"
+    },
+    "total_s": 13.971
+  },
+  {
+    "test": "test_live_end_to_end[ms-hoax-04]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (ms-hoax-04)",
+    "article": "Kadar Denda JPJ Dinaikkan 1 Mac 2017",
+    "language": "ms",
+    "verdict": "False",
+    "final_score": 0.4419,
+    "p_real": 0.6822,
+    "evidence_score": 0.3389,
+    "claims": [
+      "Kadar Denda JPJ Dinaikkan 1 Mac 2017"
+    ],
+    "evidence": [
+      [
+        "sebenarnya.my",
+        "contradiction",
+        0.4624,
+        1.0
+      ]
+    ],
+    "source_status": {
+      "wikipedia": "ok (1)",
+      "google_news": "ok (5)",
+      "sebenarnya": "ok (1)",
+      "google_factcheck": "ok (0)"
+    },
+    "total_s": 4.406
+  },
+  {
+    "test": "test_live_end_to_end[ms-news-14]",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live sources (ms-news-14)",
+    "article": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik",
+    "language": "ms",
+    "verdict": "True",
+    "final_score": 0.5203,
+    "p_real": 0.6818,
+    "evidence_score": 0.4511,
+    "claims": [
+      "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadual",
+      "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+      "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden k"
+    ],
+    "evidence": [
+      [
+        "freemalaysiatoday.com",
+        "neutral",
+        0.8608,
+        0.8
+      ],
+      [
+        "sinarharian.com.my",
+        "neutral",
+        0.7574,
+        0.8
+      ],
+      [
+        "berita.mediacorp.sg",
+        "neutral",
+        0.7172,
+        0.5
+      ],
+      [
+        "astroawani.com",
+        "neutral",
+        0.6613,
+        0.85
+      ],
+      [
+        "umno-online.my",
+        "neutral",
+        0.5697,
+        0.5
+      ],
+      [
+        "freemalaysiatoday.com",
+        "contradiction",
+        0.6034,
+        0.8
+      ],
+      [
+        "wikipedia.org",
+        "contradiction",
+        0.372,
+        0.75
+      ],
+      [
+        "sinarharian.com.my",
+        "neutral",
+        0.4684,
+        0.8
+      ],
+      [
+        "freemalaysiatoday.com",
+        "neutral",
+        0.4085,
+        0.8
+      ]
+    ],
+    "source_status": {
+      "wikipedia": "ok (5); ok (5); ok (5)",
+      "google_news": "ok (5); ok (1); ok (5)",
+      "sebenarnya": "ok (0); ok (0); ok (0)",
+      "google_factcheck": "ok (0); ok (0); ok (0)"
+    },
+    "total_s": 13.384
+  },
+  {
+    "test": "test_live_v2_finds_english_evidence_for_a_malay_article",
+    "file": "test_pipeline_live.py",
+    "scenario": "Live v2: Malay article, English evidence via translation",
+    "translated": "(AFP image) KUALA LUMPUR: Prime Minister Anwar Ibrahim's visit to Dhaka, Bangladesh, scheduled for December 7 and 8, was postponed due to the country's slump and prolonged risk of political violence.",
+    "english_passages": 6,
+    "article": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik",
+    "language": "ms",
+    "verdict": "True",
+    "final_score": 0.5525,
+    "p_real": 0.8379,
+    "evidence_score": 0.5208,
+    "claims": [
+      "(Gambar AFP) KUALA LUMPUR: Lawatan Perdana Menteri Anwar Ibrahim ke Dhaka, Bangladesh, yang dijadual",
+      "Beliau bertemu Anwar ketika perdana menteri mengadakan lawatan rasmi ke Dhaka pada Oktober 2024.",
+      "Menerusi hantaran di Facebook hari ini, Anwar berkata penangguhan itu turut mengambil kira insiden k"
+    ],
+    "evidence": [
+      [
+        "hmetro.com.my",
+        "neutral",
+        0.8608,
+        0.75
+      ],
+      [
+        "malaymail.com",
+        "entailment",
+        0.8465,
+        0.85
+      ],
+      [
+        "sinardaily.my",
+        "neutral",
+        0.8197,
+        0.5
+      ],
+      [
+        "nst.com.my",
+        "neutral",
+        0.8142,
+        0.85
+      ],
+      [
+        "berita.rtm.gov.my",
+        "neutral",
+        0.8011,
+        0.9
+      ],
+      [
+        "astroawani.com",
+        "neutral",
+        0.735,
+        0.85
+      ],
+      [
+        "berita.rtm.gov.my",
+        "neutral",
+        0.7065,
+        0.9
+      ],
+      [
+        "utusan.com.my",
+        "neutral",
+        0.6816,
+        0.8
+      ],
+      [
+        "freemalaysiatoday.com",
+        "contradiction",
+        0.6034,
+        0.8
+      ],
+      [
+        "theedgemalaysia.com",
+        "contradiction",
+        0.5518,
+        0.85
+      ],
+      [
+        "theprint.in",
+        "neutral",
+        0.561,
+        0.5
+      ],
+      [
+        "thedailystar.net",
+        "neutral",
+        0.5436,
+        0.5
+      ],
+      [
+        "tbsnews.net",
+        "neutral",
+        0.5123,
+        0.5
+      ],
+      [
+        "sinarharian.com.my",
+        "neutral",
+        0.4684,
+        0.8
+      ],
+      [
+        "berita.mediacorp.sg",
+        "neutral",
+        0.4446,
+        0.5
+      ]
+    ],
+    "source_status": {
+      "wikipedia": "ok (1); ok (5); ok (5)",
+      "google_news": "ok (5); ok (5); ok (5)",
+      "sebenarnya": "ok (5); ok (0); ok (0)",
+      "google_factcheck": "ok (0); ok (0); ok (0)",
+      "wikipedia (en)": "ok (5); ok (5); ok (5)",
+      "google_news (en)": "ok (5); ok (5); ok (5)",
+      "google_factcheck (en)": "ok (0); ok (0); ok (0)"
+    },
+    "total_s": 34.505
+  },
+  {
+    "test": "test_english_article_supported_by_evidence",
+    "file": "test_pipeline_models.py",
+    "scenario": "EN article, supporting Wikipedia evidence",
+    "article": "The Eiffel Tower is located in Paris, France",
+    "language": "en",
+    "verdict": "True",
+    "final_score": 0.7249,
+    "p_real": 0.5664,
+    "evidence_score": 0.7928,
+    "claims": [
+      "The Eiffel Tower is located in Paris and was completed in 1889 for the World's Fair.",
+      "The wrought-iron tower was designed by the company of engineer Gustave Eiffel.",
+      "It attracts about six million visitors every year, according to its operator."
+    ],
+    "evidence": [
+      [
+        "en.wikipedia.org",
+        "neutral",
+        0.7989,
+        0.75
+      ],
+      [
+        "en.wikipedia.org",
+        "entailment",
+        0.8711,
+        0.75
+      ]
+    ],
+    "source_status": {
+      "fixed": "ok (1); ok (1); ok (1)"
+    },
+    "total_s": 7.253
+  },
+  {
+    "test": "test_malay_article_refuted_by_fact_check",
+    "file": "test_pipeline_models.py",
+    "scenario": "MS article, sebenarnya.my fact-check refutes it",
+    "article": "Harga RON95 akan dinaikkan esok",
+    "language": "ms",
+    "verdict": "False",
+    "final_score": 0.2211,
+    "p_real": 0.6062,
+    "evidence_score": 0.0561,
+    "claims": [
+      "Harga petrol RON95 akan dinaikkan esok kepada RM3.50 seliter, menurut mesej yang tular di media sosi",
+      "Mesej itu mendakwa Kementerian Kewangan telah meluluskan kenaikan tersebut dalam mesyuarat semalam."
+    ],
+    "evidence": [
+      [
+        "sebenarnya.my",
+        "contradiction",
+        0.7006,
+        1.0
+      ],
+      [
+        "sebenarnya.my",
+        "contradiction",
+        0.4714,
+        1.0
+      ]
+    ],
+    "source_status": {
+      "fixed": "ok (1); ok (1)"
+    },
+    "total_s": 1.472
+  },
+  {
+    "test": "test_malay_article_supported_by_news",
+    "file": "test_pipeline_models.py",
+    "scenario": "MS article, supporting Bernama headline",
+    "article": "Kerajaan umum 1 Disember cuti umum tambahan",
+    "language": "ms",
+    "verdict": "True",
+    "final_score": 0.9677,
+    "p_real": 0.9448,
+    "evidence_score": 0.9776,
+    "claims": [
+      "Kerajaan umum 1 Disember cuti umum tambahan",
+      "Perdana Menteri berkata keputusan itu dibuat dalam mesyuarat Kabinet pada Rabu bagi meraikan kejayaa"
+    ],
+    "evidence": [
+      [
+        "bernama.com",
+        "entailment",
+        0.981,
+        0.95
+      ]
+    ],
+    "source_status": {
+      "fixed": "ok (1); ok (1)"
+    },
+    "total_s": 0.809
+  },
+  {
+    "test": "test_irrelevant_evidence_is_filtered_out",
+    "file": "test_pipeline_models.py",
+    "scenario": "Only irrelevant evidence (filtered by semantic matching)",
+    "article": "The Eiffel Tower is located in Paris, France",
+    "language": "en",
+    "verdict": "True",
+    "final_score": 0.5664,
+    "p_real": 0.5664,
+    "evidence_score": null,
+    "claims": [
+      "The Eiffel Tower is located in Paris and was completed in 1889 for the World's Fair.",
+      "The wrought-iron tower was designed by the company of engineer Gustave Eiffel.",
+      "It attracts about six million visitors every year, according to its operator."
+    ],
+    "evidence": [],
+    "source_status": {
+      "fixed": "ok (1); ok (1); ok (1)"
+    },
+    "total_s": 0.679
+  },
+  {
+    "test": "test_low_credibility_source_has_less_influence",
+    "file": "test_pipeline_models.py",
+    "scenario": "Same refutation from Reuters vs an Iffy-listed site",
+    "article": "The Eiffel Tower is located in Paris, France",
+    "final_with_reuters": 0.6299,
+    "final_with_iffy_site": 0.7123
+  },
+  {
+    "test": "test_supporting_evidence_from_trusted_source_gives_true",
+    "file": "test_pipeline_wiring.py",
+    "article": "The Eiffel Tower is located in Paris, France\nPARIS: The Eiffel Tower is located ",
+    "verdict": "True",
+    "final_score": 0.8306,
+    "n_claims": 3
+  },
+  {
+    "test": "test_refuting_fact_check_gives_false",
+    "file": "test_pipeline_wiring.py",
+    "article": "Kerajaan akan menaikkan harga RON95 esok\nKUALA LUMPUR: Kerajaan akan menaikkan h",
+    "verdict": "False",
+    "final_score": 0.345,
+    "n_claims": 2
+  },
+  {
+    "test": "test_unsupported_language_stops_before_classifier_and_retrieval",
+    "file": "test_pipeline_wiring.py",
+    "article": "新冠疫苗含有芯片的说法在社交媒体上广泛流传。卫生部表示这种说法完全错误，没有任何",
+    "verdict": "Unsupported language",
+    "language": "other"
+  }
+]

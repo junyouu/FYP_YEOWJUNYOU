@@ -1,0 +1,5 @@
+setting,article language,articles with counted evidence,most influential passage is cross-language,  % of articles,mean cross-language share of influence,articles where cross-language influence > 50%,strong passages,strong passages cross-language,articles with a strong cross-language passage
+"candidate (sim >= 0.35, power 4)",English,213,0,0.0,0.00022009946622630815,0,84,0,0
+"candidate (sim >= 0.35, power 4)",Malay,120,57,0.475,0.4617057752647225,56,66,24,17
+"fallback (sim >= 0.55, power 1)",English,183,0,0.0,0.0,0,56,0,0
+"fallback (sim >= 0.55, power 1)",Malay,99,50,0.5050505050505051,0.4686775653702036,49,42,16,12

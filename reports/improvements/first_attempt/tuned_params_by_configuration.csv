@@ -1,0 +1,8 @@
+,FUSION_W1,FUSION_W2,CLAIM_AGGREGATION,EVIDENCE_MIN_SIMILARITY,SIMILARITY_POWER,TRUE_THRESHOLD,FALSE_THRESHOLD,NO_EVIDENCE_MARGIN
+Original (notebook 09 run),0.3,0.7,pool,0.35,4.0,0.51,0.49,0.51
+Original (re-run),0.3,0.7,pool,0.35,4.0,0.51,0.49,0.51
++ improved classifiers,0.45,0.55,pool,0.35,4.0,0.51,0.49,0.51
++ Fact Check key only,0.25,0.75,pool,0.45,4.0,0.51,0.49,0.51
++ retrieval v2 (with key),0.0,1.0,mean,0.35,4.0,0.51,0.49,0.51
++ NLI fix,0.15,0.85,pool,0.35,1.0,0.51,0.49,0.51
+Version 2 (all changes),0.0,1.0,pool,0.35,2.0,0.51,0.49,0.51

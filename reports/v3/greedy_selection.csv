@@ -1,0 +1,4 @@
+step,added,dev correct,dev accuracy
+0,"(Version 2, re-tuned)",137,0.7828571428571428
+1,strong refutation (sim >= 0.8),138,0.7885714285714286
+2,debunk channel,139,0.7942857142857143

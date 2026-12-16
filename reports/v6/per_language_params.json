@@ -1,0 +1,71 @@
+{
+  "classifier": "malay_hoax (unchanged)",
+  "retrieval": "v2",
+  "nli": "v2",
+  "variants": {
+    "Variant A: separate weight per language": {
+      "fusion": {
+        "en": {
+          "FUSION_W1": 0.7,
+          "FUSION_W2": 0.3,
+          "CLAIM_AGGREGATION": "pool",
+          "EVIDENCE_MIN_SIMILARITY": 0.35,
+          "SIMILARITY_POWER": 4.0,
+          "TRUE_THRESHOLD": 0.500001,
+          "FALSE_THRESHOLD": 0.499999,
+          "NO_EVIDENCE_MARGIN": 0.65
+        },
+        "ms": {
+          "FUSION_W1": 0.45,
+          "FUSION_W2": 0.55,
+          "CLAIM_AGGREGATION": "pool",
+          "EVIDENCE_MIN_SIMILARITY": 0.35,
+          "SIMILARITY_POWER": 4.0,
+          "TRUE_THRESHOLD": 0.500001,
+          "FALSE_THRESHOLD": 0.499999,
+          "NO_EVIDENCE_MARGIN": 0.65
+        }
+      },
+      "dev": {
+        "correct": 140,
+        "articles": 172,
+        "accuracy": 0.813953488372093,
+        "resampled_estimate": 0.7877906976744187
+      },
+      "recommended_for_test": false
+    },
+    "Variant B: all settings per language": {
+      "fusion": {
+        "en": {
+          "FUSION_W1": 0.8,
+          "FUSION_W2": 0.2,
+          "CLAIM_AGGREGATION": "pool",
+          "EVIDENCE_MIN_SIMILARITY": 0.35,
+          "SIMILARITY_POWER": 2.0,
+          "TRUE_THRESHOLD": 0.500001,
+          "FALSE_THRESHOLD": 0.499999,
+          "NO_EVIDENCE_MARGIN": 0.65
+        },
+        "ms": {
+          "FUSION_W1": 0.5,
+          "FUSION_W2": 0.5,
+          "CLAIM_AGGREGATION": "pool",
+          "EVIDENCE_MIN_SIMILARITY": 0.55,
+          "SIMILARITY_POWER": 1.0,
+          "TRUE_THRESHOLD": 0.500001,
+          "FALSE_THRESHOLD": 0.499999,
+          "NO_EVIDENCE_MARGIN": 0.51
+        }
+      },
+      "dev": {
+        "correct": 139,
+        "articles": 172,
+        "accuracy": 0.8081395348837209,
+        "resampled_estimate": 0.7779069767441861
+      },
+      "recommended_for_test": false
+    }
+  },
+  "test_set_used": false,
+  "test_accuracy": null
+}

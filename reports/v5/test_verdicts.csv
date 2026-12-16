@@ -1,0 +1,187 @@
+id,group,truth,candidate,fallback,P (old),P (new),headline
+pf-real-02,politifact,True,True,True,0.99,0.99,Krugman calls Senate health care bill similar to law in Massachusetts The recent
+pf-real-03,politifact,True,True,True,0.731,0.731,Israel should welcome Rouhani's election victory Such a reaction would be unders
+pf-real-08,politifact,True,Uncertain,True,0.564,0.564,"Expanding Opportunity — #KempForum16 Expanding Opportunity — #KempForum16
+Paul R"
+pf-real-11,politifact,True,False,True,0.017,0.017,Protecting Our Children from the Dangers of Smoking Protecting Our Children from
+pf-real-12,politifact,True,False,False,0.49,0.49,"John McCain for President For Immediate Release
+July 15, 2008 Contact: Press Off"
+pf-real-15,politifact,True,False,True,0.002,0.002,"Pledge of Allegiance E-mail Pledge of Allegiance E-mail
+The following is the tex"
+pf-real-17,politifact,True,False,False,0.317,0.317,"To young people who are undocumented: This is your country, too. To young people"
+pf-real-19,politifact,True,False,False,0.077,0.077,VIDEO: Special Preview Of Jersey Shore In Miami! Click to share on Facebook (Ope
+pf-real-21,politifact,True,False,True,0.111,0.111,Congressman Pence Discusses House Republican Energy Bill on MSNBC's Morning Joe 
+pf-real-22,politifact,True,True,True,0.91,0.91,Obama: Mitt Romney refused to say whether he supports Lilly Ledbetter Act Update
+pf-real-23,politifact,True,True,True,0.564,0.564,Already a lost decade: Working-age household income down more than 10% since 200
+pf-real-24,politifact,True,True,True,0.992,0.992,Iraq pullout could create chaos WASHINGTON — U.S. troops could withdraw from Ira
+pf-real-25,politifact,True,True,True,0.627,0.627,"Harry Reid Says GOP Should ""Stop Crying"" About Reconciliation (AP Photo/Pablo Ma"
+pf-real-27,politifact,True,False,True,0.044,0.044,"Rule by Rentiers Of course, that’s not the way what I call the Pain Caucus makes"
+pf-real-29,politifact,True,True,True,0.991,0.991,"Donald Trump, Billy Bush: Interview Scrambles Race The bombshell dropped on the "
+pf-real-30,politifact,True,False,False,0.045,0.045,Rand Paul: We Must Demilitarize the Police The shooting of 18-year-old Michael B
+pf-real-33,politifact,True,True,True,0.957,0.957,"Rick Perry says he switched to GOP at a younger age than Reagan did ""I became a "
+pf-real-36,politifact,True,False,False,0.097,0.097,Hillary Clinton says guns exceed next nine categories as leading cause of death 
+pf-real-38,politifact,True,False,True,0.059,0.059,House GOP Introduces Keep Terrorists Out of America Act House GOP Introduces Kee
+pf-real-39,politifact,True,False,False,0.34,0.34,"Mitch McConnell, Alison Lundergan Grimes Have 'Sharp Differences' on Campaign Fi"
+pf-real-40,politifact,True,True,True,0.89,0.89,"Trump asking Congress, not Mexico, to pay for border wall Washington (CNN) Presi"
+pf-real-42,politifact,True,True,True,0.719,0.719,Did Bernie Sanders vote against background checks and waiting periods for gun pu
+pf-real-43,politifact,True,False,False,0.296,0.296,"President Trump in Moon Township, Pennsylvania March 10, 2018
+2018-03-10T22:31:0"
+pf-real-45,politifact,True,True,True,0.951,0.951,"Illinois General Assembly ×
+The Illinois General Assembly offers the Google Tran"
+pf-real-48,politifact,True,True,True,0.609,0.609,"Interest Group Ratings Budget, Spending and Taxes
+2001 On the votes that the Ame"
+pf-real-50,politifact,True,False,True,0.138,0.138,"Care Without Coverage: Too Little, Too Late × Close Downloading and Using eBooks"
+pf-real-52,politifact,True,False,False,0.057,0.057,Trump on Prejean: Same as Obama Barack Obama ended up in the middle of an unlike
+pf-real-54,politifact,True,False,False,0.473,0.473,Why the Public Option Isn't the Only Answer to Health-Care Reform A dangerous se
+pf-real-56,politifact,True,True,False,0.86,0.86,"Palin: Pioneer, maverick -- and now game-changer (CNN) -- The McCain campaign ca"
+pf-real-60,politifact,True,True,True,0.803,0.803,"Donald Trump featured in new jihadist recruitment video Last month, The Washingt"
+pf-fake-02,politifact,False,False,False,0.039,0.039,Mother Issues Warning to Parents After Watching Her Baby Boy Die Within Minutes 
+pf-fake-03,politifact,False,False,False,0.001,0.001,"Lisa Page Squeals: DNC Server Was Not Hacked By Russia Lisa Page, former FBI law"
+pf-fake-08,politifact,False,False,False,0.209,0.209,"Paul Ryan: “22 Million Americans Choose To Be Poor, So It’s Their Own Problem If"
+pf-fake-11,politifact,False,False,False,0.025,0.025,United Airlines Flight Attendant Slaps Crying Baby During Flight During a flight
+pf-fake-12,politifact,False,False,False,0.02,0.02,"Russian source behind Trump dossier killed in Russian plane crash, Rosatom CFO a"
+pf-fake-15,politifact,False,False,False,0.385,0.385,Man charged with murder after driving into anti-far-right protesters in Charlott
+pf-fake-17,politifact,False,True,True,0.632,0.632,"Inside a Fake News Sausage Factory: ‘This Is All About Income’ In Tbilisi, the t"
+pf-fake-19,politifact,False,True,True,0.924,0.924,Who is affected by the government shutdown? Thousands of government workers are 
+pf-fake-21,politifact,False,False,False,0.002,0.002,Puerto Rico Mayor Facing Fraud Charges Over Millions In Gov’t Funds Miguel G. Or
+pf-fake-22,politifact,False,False,False,0.004,0.004,Clinton Foundations Sends Water To Houston For $7 A Bottle Fact Check Fact-Check
+pf-fake-23,politifact,False,False,False,0.004,0.004,"Over 30,000 Graduates, Including Scientists, Claim Global Warming NOT Caused By "
+pf-fake-24,politifact,False,False,True,0.0,0.0,"NRA President Jim Porter Falsely Accused of Saying, “It’s Only A Matter Of Time "
+pf-fake-25,politifact,False,False,False,0.258,0.258,"Man pardoned by Obama ‘executed’ by masked men at halfway house SAGINAW, Mich. —"
+pf-fake-27,politifact,False,False,False,0.459,0.459,THIS ARTICLE RETRACTED: Red Crescent Says No Evidence of Chemical Attack in Syri
+pf-fake-29,politifact,False,False,True,0.03,0.03,McCain Blamed For Sabotaging Trump Senator John McCain should be supporting Pres
+pf-fake-30,politifact,False,False,False,0.078,0.078,Mike Pence: “Allowing Rape Victims To Have Abortions Will Lead To Women Trying T
+pf-fake-33,politifact,False,False,False,0.035,0.035,Malia Obama Arrested With A Gang Of Thugs In Chicago Malia Obama may have done i
+pf-fake-36,politifact,False,True,True,0.622,0.622,Biden raises possibility of 2020 presidential bid Vice President Biden on Monday
+pf-fake-38,politifact,False,False,False,0.425,0.425,"The Legislative Process ""All Legislative Powers herein granted shall be vested i"
+pf-fake-39,politifact,False,False,False,0.039,0.039,Family's private investigator: There is evidence Seth Rich had contact with Wiki
+pf-fake-40,politifact,False,True,True,0.599,0.599,"Mental Images — Alison Jackson Mental Images
+“My pictures ask where does the tru"
+pf-fake-42,politifact,False,False,False,0.035,0.035,"Legendary Actor Kirk Douglas Dead, 4 Days Before His 101st Birthday News reports"
+pf-fake-43,politifact,False,False,False,0.004,0.004,UPDATE: Van Full Of Illegals Caught Voting At Multiple Alabama Polling Locations
+pf-fake-45,politifact,False,True,False,0.928,0.928,Donald Trump to issue an executive order to ban Facebook across US Year 2017 doe
+pf-fake-48,politifact,False,False,False,0.009,0.009,"Fact-Check: No, Fall River, Massachusetts, Was Not ‘Built by Immigrants’ Rep. Jo"
+pf-fake-50,politifact,False,False,False,0.017,0.017,DONALD TRUMP PRAISES COLONEL SANDERS FOR HIS SERVICE IN THE CIVIL WAR Manny Sche
+pf-fake-52,politifact,False,False,False,0.0,0.0,"Head Of NFL Fines Steeler Teammates $1 MILLION Each! 
+BREAKING: NFL Fines Pittsb"
+pf-fake-54,politifact,False,True,True,0.97,0.97,Rice told investigators why she unmasked Trump aides Washington (CNN) Former nat
+pf-fake-56,politifact,False,False,False,0.007,0.007,Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in
+pf-fake-60,politifact,False,True,True,0.48,0.48,Whoopi Goldberg: Navy SEAL Widow was “Looking for Attention” Whoopi Goldberg is 
+en-news-01,my_en_news,True,False,False,0.147,0.147,Woman gets 4 years’ jail for causing death of baby in 2015 accident
+en-news-02,my_en_news,True,True,True,0.898,0.898,"Malaysia seeks automotive investments to bring in technology, build local expert"
+en-news-03,my_en_news,True,True,True,1.0,1.0,Taiwan says Chinese app Xiaohongshu to remain blocked over fraud
+en-news-06,my_en_news,True,False,True,0.332,0.332,"MARKET PULSE PM NOV 30, 2026 [WATCH]"
+en-news-08,my_en_news,True,True,True,0.98,0.98,"Malaysia’s fuel supply secure into early next year, says deputy minister"
+en-news-11,my_en_news,True,False,False,0.376,0.376,Selangor Sultan proposes RM10 monthly donations from UPM alumni for needy studen
+en-news-12,my_en_news,True,True,True,0.885,0.885,"PM: Malaysia can engage China, US while drawing clear lines"
+en-news-15,my_en_news,True,False,False,0.158,0.158,Elderly man found dead with knife in chest: Son detained
+en-news-19,my_en_news,True,True,True,0.979,0.979,MMA wants PAC probe into non-delivery of 475 ambulances
+en-news-21,my_en_news,True,True,True,0.998,0.998,Singapore PM says will contest US findings on tariff hike
+en-news-22,my_en_news,True,True,True,0.998,0.998,Asean members urged to back ICJ’s Myanmar genocide ruling
+en-news-23,my_en_news,True,True,True,0.698,0.698,Lim Guan Eng wants Bank Negara governor to head anti-scam task force amid RM20b 
+en-news-24,my_en_news,True,True,False,0.846,0.846,"Heitech Padu posts RM26mil 9M loss on NIISe, JPJ project costs despite revenue s"
+en-news-28,my_en_news,True,True,True,0.997,0.997,"Amanah has not betrayed Fadzil Noor’s amanat, says son"
+en-news-29,my_en_news,True,False,False,0.121,0.121,Border agency AKPS gets 60 latest-generation Glock pistols for enforcement offic
+en-news-30,my_en_news,True,True,True,0.763,0.763,"High Court upholds 15-year jail term for ex-sports ministry official, raises fin"
+en-news-34,my_en_news,True,True,True,0.934,0.934,Nepal nabs 11 ex-officials over alleged RM45mil fund transfers to Malaysia
+en-news-36,my_en_news,True,False,True,0.105,0.105,"MAF, MAC call for greater HIV testing as 36pct remain unaware of infection statu"
+en-news-37,my_en_news,True,True,True,0.997,0.997,"Explain gap in subsidised oil sales data, ministry urged"
+en-news-39,my_en_news,True,True,True,0.687,0.687,UEM Sunrise exits South African subsidiary for RM15mil
+en-news-41,my_en_news,True,True,True,0.64,0.64,Court of Appeal reserves ruling on govt bid to overturn RM40m damages over Pasto
+en-news-43,my_en_news,True,True,True,0.598,0.598,"High Court upholds ex-ministry officer’s 15-year sentence, raises fine to RM377."
+en-news-44,my_en_news,True,True,True,0.846,0.846,"KTM Komuter, ETS services delayed over an hour after overhead line damaged betwe"
+en-news-45,my_en_news,True,True,True,0.911,0.911,"No govt spending on refugee welfare, enforcement, says Zahid"
+en-news-50,my_en_news,True,True,True,0.888,0.888,"CM: Melaka to table 2027 Budget on Dec 23, prioritise people’s needs"
+ms-news-02,my_ms_news,True,False,True,0.552,0.462,TNB akan bangun kapasiti tenaga boleh baharu untuk Google
+ms-news-03,my_ms_news,True,True,True,0.887,0.904,Keakraban hubungan keluarga terserlah apabila tiga anak tiri bantu bapa tiri ket
+ms-news-04,my_ms_news,True,True,False,0.744,0.729,Hodak diikat Harimau Malaya dua tahun
+ms-news-07,my_ms_news,True,True,True,0.652,0.597,BN cadang GST pada kadar tiga hingga empat peratus
+ms-news-09,my_ms_news,True,True,True,0.971,0.95,"'Kalau adik ada masalah, beritahu kakak' - Rayuan kakak cari penuntut UKM hilang"
+ms-news-12,my_ms_news,True,True,True,0.992,0.996,TVET Mara ambil 200 pelatih e-sukan tahun depan
+ms-news-15,my_ms_news,True,True,True,0.743,0.957,"Fadhlina bidas dakwaan Haim Hilman, nafi dua pelajar di Jitra dibuang sekolah ak"
+ms-news-16,my_ms_news,True,True,True,0.833,0.833,"‘Buat yang masih menanti khabar, semoga Allah beri kekuatan’"
+ms-news-18,my_ms_news,True,True,True,0.88,0.933,Jong Un ke China selepas tolak jumpa Trump
+ms-news-21,my_ms_news,True,True,True,0.977,0.97,"Gagal bayar denda RM60,000, suri rumah dipenjara 6 bulan"
+ms-news-22,my_ms_news,True,True,True,0.862,0.963,Pasangan tahanan kes dadah dinikahkan dalam lokap
+ms-news-24,my_ms_news,True,True,True,0.593,0.866,"BN utamakan kerusi boleh menang, bukan jumlah kerusi ditandingi"
+ms-news-25,my_ms_news,True,True,True,0.919,0.967,Saya suka tengok ayah gembira - Wafiyyatulhusna
+ms-news-27,my_ms_news,True,True,True,0.855,0.886,"Somporn rai ulang tahun kelahiran jamu 4,000 'roh' di tanah perkuburan"
+ms-news-28,my_ms_news,True,True,True,0.98,0.996,"Hafiz Suip, Ajai kembali bergabung menerusi ‘Kita’"
+ms-news-30,my_ms_news,True,False,True,0.66,0.335,Korea Utara guna penggodam biaya program nuklear
+ms-news-33,my_ms_news,True,True,True,0.866,0.97,"Lebih 30,000 pengunjung serbu Karnival Mahabbah 2026"
+ms-news-37,my_ms_news,True,True,True,0.894,0.922,PRN Sarawak: GPS gerak jentera bantu calon di 53 kawasan masih bertanding
+ms-news-38,my_ms_news,True,True,False,0.34,0.973,KKM digesa dedah penerima kontrak ambulans
+ms-news-39,my_ms_news,True,True,True,0.77,0.933,Malaysia tidak sekat jualan semula cip semikonduktor oleh pelabur AS dan China
+ms-news-42,my_ms_news,True,True,True,0.97,0.966,Kedai emas rugi RM14.1 juta dirompak lima lelaki bersenjata
+ms-news-44,my_ms_news,True,True,False,0.439,0.74,"SSR beras rendah, Malaysia terdedah risiko bekalan global"
+ms-news-47,my_ms_news,True,True,True,0.913,0.994,"Kes gaduh di Pasar Pudu: Aktivis, seorang lelaki direman empat hari"
+ms-news-49,my_ms_news,True,True,True,0.831,0.745,"Bursa Malaysia melonjak kukuh 20 mata untuk melepasi paras 1,600"
+ms-news-52,my_ms_news,True,True,True,0.799,0.715,"Mengaku hidup bahagia, tapi kantoi khalwat dengan duda"
+ms-news-53,my_ms_news,True,True,True,0.672,0.92,"Buli siber, penyebaran maklumat peribadi ancam perpaduan negara"
+ms-news-56,my_ms_news,True,True,True,0.875,0.945,Kelindan lori hilang lengan gagal tuntut pampasan daripada syarikat insurans
+ms-news-58,my_ms_news,True,True,True,0.838,0.995,Ketua hakim acara jalan kaki kontroversi digantung tugas
+ms-news-60,my_ms_news,True,True,True,0.902,0.987,"KPT nafi penyelewengan, lebihan RM225 juta diguna kembali untuk penyelidikan"
+ms-news-61,my_ms_news,True,True,True,0.861,0.86,'Tuntutan WAWASAN bertanding di semua kerusi BERSATU tidak berpijak di bumi nyat
+ms-news-66,my_ms_news,True,True,True,0.931,0.948,5 lelaki bersenjata api larikan barang kemas lebih RM14 juta
+ms-news-68,my_ms_news,True,True,True,0.932,0.985,Pesara tentera dibunuh anak ketika tidur - Polis
+ms-news-69,my_ms_news,True,True,True,0.572,0.496,HeiTech Padu catat kerugian bersih RM29.29 juta pada suku ketiga
+ms-news-71,my_ms_news,True,True,True,0.865,0.931,Sultan Selangor seru alumni UPM terus berbakti kepada universiti demi generasi a
+ms-news-72,my_ms_news,True,True,True,0.643,0.964,"PAC gesa kawalan ketat subsidi minyak masak, elak ketirisan peruntukan RM12.13 b"
+ms-news-73,my_ms_news,True,True,False,0.143,0.552,"Dakwaan kertas Sejarah SPM bocor, Pengarah Peperiksaan lapor polis"
+ms-news-74,my_ms_news,True,True,True,0.299,0.398,Lembaga Peperiksaan lapor polis dakwaan kertas SPM bocor
+pf-real-64,politifact,True,True,True,0.907,0.907,"David Plouffe, Sen. Joe Lieberman and Gen. Michael Hayden talk national security"
+pf-real-65,politifact,True,True,True,0.929,0.929,"Ad says Obama apologized, showed weakness on Iran A new ad from an independent g"
+pf-real-67,politifact,True,False,False,0.175,0.175,Debt Day: A Symbol of Washington’s Arrogant Culture of Borrowing and Spending (B
+pf-real-68,politifact,True,False,False,0.21,0.21,"Hannity says Obama won't even use the term ""war on terrorism"" On Sean Hannity's "
+pf-real-71,politifact,True,True,True,0.792,0.792,The Committee on Energy and Commerce Barton: Medicare Drug Program Drawing Parti
+pf-real-75,politifact,True,False,False,0.266,0.266,"Senator Biden’s Remarks in Springfield, Ill. In all my time in the United States"
+pf-real-76,politifact,True,True,True,0.992,0.992,"Earmark reform? 2009 spending bill contains 9,000 of them WASHINGTON — During th"
+pf-real-78,politifact,True,False,False,0.191,0.191,"Leonard Lance claims federal tax code contains 4 million words, is 7 times as lo"
+pf-real-79,politifact,True,True,False,0.582,0.582,"Letter to the Honorable John Boehner providing an estimate for H.R. 6079, the Re"
+pf-real-80,politifact,True,True,True,0.996,0.996,"U.S. considers 3,000 more troops for Afghanistan WASHINGTON (Reuters) - Defense "
+pf-real-81,politifact,True,False,False,0.025,0.025,"Planned Parenthood® Action Center John McCain In His Own Words
+McCain has voted "
+pf-real-82,politifact,True,False,False,0.242,0.242,Situation Syria Regional Refugee Response The second edition of “Heya” Campaign 
+pf-real-85,politifact,True,False,False,0.339,0.339,"More Czars Than the Romanovs Meet Obama's Czars
+With the Obama Administration's "
+pf-fake-64,politifact,False,False,False,0.009,0.009,82-Year-Old Who Killed A Muslim In Self-Defense Gets The Death Penalty 82-year-o
+pf-fake-65,politifact,False,False,False,0.0,0.0,"OBAMA CANCELED IT, TRUMP REINSTATED IT – A VERY SACRED DAY IS BACK President Tru"
+pf-fake-67,politifact,False,False,False,0.311,0.311,"Hurricane Irene: ‘Photo’ of shark swimming in street is fake 
+Holy moly! A (fake"
+pf-fake-68,politifact,False,False,False,0.001,0.001,WHITE SUPREMACIST WHO KILLED PROTESTER IS A DEMOCRAT AND VISITED OBAMA IN OVAL O
+pf-fake-71,politifact,False,False,False,0.101,0.101,Miley Cyrus: ‘Donald Trump Is a F–king Nightmare’ Donald Trump took a major step
+pf-fake-75,politifact,False,False,False,0.049,0.049,Denzel Washington hit by Facebook fake news story on Trump A fabricated news sto
+pf-fake-78,politifact,False,False,False,0.001,0.001,Pier 39 Terrorist Was an Anti-Trump Antifa Supporter Muslim convert and would-be
+pf-fake-79,politifact,False,False,False,0.004,0.004,"Police Discover Meth Lab In Back Room of Alabama Walmart 0
+DECATUR, Alabama –
+Po"
+pf-fake-80,politifact,False,False,False,0.126,0.126,"South African firm ordered to lay off 3,389 white employees A South African util"
+pf-fake-81,politifact,False,True,False,0.565,0.565,Thinking about writing in a candidate on Election Day? Read this before you do. 
+pf-fake-82,politifact,False,False,False,0.001,0.001,"Liberal Women Hate Me Because Of My “Striking Beauty And Intellect”, Says Kellya"
+pf-fake-83,politifact,False,False,False,0.0,0.0,International Arrest Warrant Issued for George Soros George Soros—the Billionair
+pf-fake-86,politifact,False,False,False,0.164,0.164,Spicer: “Trump Has The Legal Right To Cancel SCOTUS Because They Serve At His Pl
+ms-hoax-04,sebenarnya,False,False,True,0.8,0.163,Kadar Denda JPJ Dinaikkan 1 Mac 2017
+ms-hoax-05,sebenarnya,False,True,False,0.917,0.908,Kementerian Kesihatan Nasihat Nestle Malaysia Untuk Tarik Semula Produk Maggi
+ms-hoax-07,sebenarnya,False,False,True,0.759,0.11,"Bonus Rakyat 1Kedah, Wang RM750 Diagihkan"
+ms-hoax-08,sebenarnya,False,False,True,0.276,0.018,Empat Bandar Di Malaysia Tersenarai Antara Bandar Berbahaya Di Asia
+ms-hoax-11,sebenarnya,False,False,True,0.826,0.307,JAWI Keluarkan Kenyataan Untuk Membanteras Fitnah Terhadap Kerajaan Di Masjid Da
+ms-hoax-15,sebenarnya,False,False,False,0.139,0.012,"Kawasan Sungai Buaya Tidak Selamat, Anggota Tentera Berkawal Di Kawasan Sekitarn"
+ms-hoax-16,sebenarnya,False,False,True,0.815,0.263,"Pihak Berkuasa Rakam Dan Pantau Panggilan Telefon, Perbualan Media Sosial, Dan N"
+ms-hoax-18,sebenarnya,False,Uncertain,True,0.73,0.449,Produk Makanan Ringan Jenama Snek Ku Berstatus Tidak Halal
+ms-hoax-20,sebenarnya,False,True,True,0.878,0.669,Sos Spageti Jenama Prego  Mengandungi Babi
+ms-hoax-21,sebenarnya,False,False,True,0.577,0.037,Lelaki Berpakaian Seragam JPJ Tahan Kenderaan Orang Awam Di LPT
+ms-hoax-23,sebenarnya,False,False,False,0.756,0.524,KM P. Pinang Menghadkan Aktiviti Solat Di Semua Masjid Di P. Pinang
+ms-hoax-24,sebenarnya,False,False,True,0.729,0.035,2 Pesakit Cina Yang Dijangkiti Koronavirus 2019-nCoV Telah Dimasukkan Ke Hospita
+ms-fact-04,sebenarnya,True,False,True,0.735,0.337,Tesco Kulai Ditutup Pada 29 Mac Bagi Tujuan Disinfeksi Ekoran Terdapat Kes Posit
+ms-fact-05,sebenarnya,True,True,False,0.587,0.992,"Pemasangan Garisan Polis Di Kampung Sempalit, Raub Bukan Atas Faktor PKPD"
+ms-fact-07,sebenarnya,True,True,True,0.734,0.621,"Tiada Kompaun RM1000 Jika Tidak Pakai Topeng Muka, Kompaun RM1000 Dikenakan Kepa"
+ms-fact-08,sebenarnya,True,True,True,0.96,0.92,Individu Mabuk Pecahkan Cermin Dan Lari Keluar Dari Ambulans Di Satok
+ms-fact-11,sebenarnya,True,True,True,0.634,0.867,Individu Dari Zon Merah Dan Pulang Dari Luar Negara Ke Perlis Sahaja Diwajibkan 
+ms-fact-15,sebenarnya,True,True,True,0.647,0.99,Laporan Berkenaan Pendatang Asing Tanpa Izin Tidak Terima Suntikan Vaksin COVID-
+ms-fact-16,sebenarnya,True,True,True,0.204,0.973,Tiada Sebarang Grafik Dikeluarkan Oleh Pihak MITI Bagi Pelaksanaan PKP Fasa Pert
+ms-fact-18,sebenarnya,True,True,True,0.818,0.822,Kejadian Air Deras Berlaku Di Sungai Telemong Bukan Di Tasik Kenyir
+ms-fact-19,sebenarnya,True,False,False,0.146,0.094,LPM Tidak Melantik Ejen Atau Pihak Ketiga Untuk Menguruskan Jualan Rumah Di Mela
+ms-fact-20,sebenarnya,True,True,True,0.411,0.865,JKM Tidak Menawarkan Pinjaman Kepada Penerima Bantuan JKM
+ms-fact-21,sebenarnya,True,False,False,0.038,0.173,MBM Tidak Pernah Menghantar SMS Pukal Bersifat Provokatif Dan Menghasut
+ms-fact-22,sebenarnya,True,True,False,0.286,0.665,Tiada Perkhidmatan Melalui Orang Tengah Atau Ejen Bagi Sebarang Urusan Pendaftar
+ms-fact-25,sebenarnya,True,True,True,0.688,0.794,JPA Tidak Pernah Mengeluarkan Sebarang Arahan Mewajibkan Semua Pegawai Miliki BM

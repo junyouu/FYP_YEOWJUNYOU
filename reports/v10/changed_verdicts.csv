@@ -1,0 +1,9 @@
+id,lang,group,truth,P(real),current,clauses tuned,"plus, clauses' fusion",plus tuned,title
+pf-real-01,en,politifact,True,0.587,Uncertain,False,True,False,
+pf-real-16,en,politifact,True,0.524,Uncertain,False,Uncertain,False,
+pf-fake-49,en,politifact,False,0.557,True,False,True,True,
+en-news-16,en,my_en_news,True,0.538,True,False,Uncertain,False,"PAS the real winner, multiple parties depending on it, says "
+en-news-27,en,my_en_news,True,0.316,False,True,True,True,Neymar passes 500 goals with double for Santos
+en-news-33,en,my_en_news,True,0.469,Uncertain,Uncertain,True,True,"Hour-long downpour triggers flash floods in Jalan Langkawi, "
+pf-real-84,en,politifact,True,0.333,False,True,False,True,
+pf-fake-76,en,politifact,False,0.516,Uncertain,True,Uncertain,True,

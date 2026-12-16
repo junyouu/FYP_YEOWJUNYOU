@@ -1,0 +1,31 @@
+words,language,method,n,accuracy,as_other
+2,en,1. langdetect only,1000,0.445,0.516
+2,en,2. + function words,1000,0.55,0.413
+2,en,3. + vocabulary votes (original),1000,0.775,0.185
+2,ms,1. langdetect only,1000,0.547,0.405
+2,ms,2. + function words,1000,0.622,0.329
+2,ms,3. + vocabulary votes (original),1000,0.842,0.115
+3,en,1. langdetect only,1000,0.6,0.377
+3,en,2. + function words,1000,0.705,0.273
+3,en,3. + vocabulary votes (original),1000,0.899,0.083
+3,ms,1. langdetect only,1000,0.691,0.268
+3,ms,2. + function words,1000,0.811,0.149
+3,ms,3. + vocabulary votes (original),1000,0.943,0.03
+5,en,1. langdetect only,998,0.8086172344689379,0.1813627254509018
+5,en,2. + function words,998,0.9078156312625251,0.08517034068136273
+5,en,3. + vocabulary votes (original),998,0.9779559118236473,0.01603206412825651
+5,ms,1. langdetect only,1000,0.877,0.092
+5,ms,2. + function words,1000,0.926,0.043
+5,ms,3. + vocabulary votes (original),1000,0.979,0.008
+10,en,1. langdetect only,997,0.9538615847542627,0.044132397191574725
+10,en,2. + function words,997,0.9789368104312939,0.020060180541624874
+10,en,3. + vocabulary votes (original),997,0.9909729187562688,0.007021063189568706
+10,ms,1. langdetect only,996,0.9728915662650602,0.01706827309236948
+10,ms,2. + function words,996,0.9809236947791165,0.009036144578313253
+10,ms,3. + vocabulary votes (original),996,0.9939759036144579,0.002008032128514056
+20,en,1. langdetect only,987,0.9898682877406282,0.010131712259371834
+20,en,2. + function words,987,0.9908814589665653,0.00911854103343465
+20,en,3. + vocabulary votes (original),987,0.9908814589665653,0.00911854103343465
+20,ms,1. langdetect only,994,0.9839034205231388,0.008048289738430584
+20,ms,2. + function words,994,0.9828973843058351,0.007042253521126761
+20,ms,3. + vocabulary votes (original),994,0.993963782696177,0.001006036217303823

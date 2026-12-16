@@ -1,0 +1,7 @@
+lang,group,label,articles,with evidence,with cross-language evidence,ONLY cross-language evidence,passages per article,cross-language share of passages
+en,my_en_news,1,50.0,44.0,2.0,0.0,6.84,0.005847953216374269
+en,politifact,0,86.0,85.0,1.0,0.0,8.674418604651162,0.0013404825737265416
+en,politifact,1,85.0,84.0,0.0,0.0,9.564705882352941,0.0
+ms,my_ms_news,1,75.0,73.0,68.0,7.0,8.48,0.5172955974842768
+ms,sebenarnya,0,24.0,23.0,23.0,3.0,6.875,0.4909090909090909
+ms,sebenarnya,1,25.0,24.0,23.0,0.0,8.64,0.3194444444444444

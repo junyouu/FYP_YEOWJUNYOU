@@ -1,0 +1,4 @@
+A,B,only A right,only B right,exact McNemar p
+malay_hoax (current),"malay_hoax_clauses_plus, fusion tuned on dev",1,3,0.625
+"malay_hoax_clauses, fusion tuned on dev","malay_hoax_clauses_plus, fusion tuned on dev",1,1,1.0
+malay_hoax (current),"malay_hoax_clauses_plus, clauses' fusion",1,3,0.625

@@ -1,0 +1,2433 @@
+{
+ "split": "test",
+ "rules": "v1",
+ "params": {
+  "min_similarity": 0.75,
+  "min_credibility": 0.7,
+  "max_pages": 4,
+  "masked_similarity": 0.9,
+  "min_overlap": 0.6,
+  "tolerance": 0.05,
+  "precision": 0.8
+ },
+ "articles": [
+  {
+   "id": "pf-real-02",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-03",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-08",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-11",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-12",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-15",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-17",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7644,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-19",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.8045,
+     "credibility": 0.75
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7839,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-21",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.8176,
+     "credibility": 0.75
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.8001,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-22",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-23",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-24",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-25",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-27",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-29",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-30",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-33",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-36",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-38",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "pfluger.house.gov",
+     "title": "",
+     "similarity": 0.75,
+     "credibility": 0.9
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-39",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-40",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-42",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-43",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7555,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-45",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-48",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-50",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "Buku elektronik",
+     "similarity": 0.7637,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-52",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7898,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-54",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-56",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-60",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-02",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-03",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-08",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-11",
+   "lang": "en",
+   "label": 0,
+   "status": "match",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.8849,
+     "credibility": 1.0
+    },
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.8087,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "Eyewitnesses say the little boy was screaming for about 38 minutes straight and the parents were asked by the flight attendant several times to “quiet that annoying ass baby down.”",
+     "article_numbers": [
+      "38"
+     ],
+     "source_sentence": "Eyewitnesses say the little boy was screaming for about 38 minutes straight and the parents were asked by the flight attendant several times to “quiet that annoying ass baby down.",
+     "source_numbers": [
+      "38"
+     ],
+     "domain": "snopes.com",
+     "url": "https://www.snopes.com/fact-check/united-airlines-baby-slap/",
+     "credibility": 1.0,
+     "similarity": 0.9996
+    },
+    {
+     "kind": "match",
+     "article_sentence": "After the 4th attempt to get the parents to comply, the flight attendant erupted into a rage grabbing the baby from the mother’s arms and slapping him in the face.",
+     "article_numbers": [
+      "4"
+     ],
+     "source_sentence": "After the 4th attempt to get the parents to comply, the flight attendant erupted into a rage grabbing the baby from the mother’s arms and slapping him in the face.",
+     "source_numbers": [
+      "4"
+     ],
+     "domain": "snopes.com",
+     "url": "https://www.snopes.com/fact-check/united-airlines-baby-slap/",
+     "credibility": 1.0,
+     "similarity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "pf-fake-12",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-15",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-17",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-19",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-21",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-22",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-23",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-24",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.9356,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-25",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-27",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "politifact.com",
+     "title": "",
+     "similarity": 0.9021,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-29",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-30",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-33",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-36",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7801,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-38",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 4,
+   "pages_read": 4,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.8299,
+     "credibility": 0.75
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "Kongres Amerika Syarikat",
+     "similarity": 0.8202,
+     "credibility": 0.75
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7954,
+     "credibility": 0.75
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7766,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-39",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-40",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-42",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-43",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-45",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-48",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-50",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-52",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-54",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-56",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-60",
+   "lang": "en",
+   "label": 0,
+   "status": "match",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.8198,
+     "credibility": 1.0
+    },
+    {
+     "domain": "politifact.com",
+     "title": "",
+     "similarity": 0.7916,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "These military widows love their 15 minutes in the spotlight”, Goldberg said.",
+     "article_numbers": [
+      "15"
+     ],
+     "source_sentence": "These military widows love their 15 minutes in the spotlight”, Goldberg said.",
+     "source_numbers": [
+      "15"
+     ],
+     "domain": "snopes.com",
+     "url": "https://www.snopes.com/fact-check/whoopi-goldberg-military-widows/",
+     "credibility": 1.0,
+     "similarity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "en-news-01",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-02",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-03",
+   "lang": "en",
+   "label": 1,
+   "status": "match",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "theedgemalaysia.com",
+     "title": "",
+     "similarity": 0.9516,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "The Instagram-like platform, known as RedNote in English, was launched in Shanghai in 2013 and has hundreds of millions of monthly active users.",
+     "article_numbers": [
+      "2013"
+     ],
+     "source_sentence": "The Instagram-like platform, known as RedNote in English, was launched in Shanghai in 2013 and has hundreds of millions of monthly active users.",
+     "source_numbers": [
+      "2013"
+     ],
+     "domain": "theedgemalaysia.com",
+     "url": "https://theedgemalaysia.com/node/827923",
+     "credibility": 0.85,
+     "similarity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "en-news-06",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-08",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "straitstimes.com",
+     "title": "",
+     "similarity": 0.7595,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-11",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 4,
+   "pages_read": 4,
+   "sources": [
+    {
+     "domain": "astroawani.com",
+     "title": "Sultan Selangor saran alumni UPM sumbang RM10 sebulan bantu pelajar kurang berkemampuan",
+     "similarity": 0.9089,
+     "credibility": 0.85
+    },
+    {
+     "domain": "utusan.com.my",
+     "title": "Sultan Selangor cadang alumni sumbang RM10 sebulan kepada UiTM",
+     "similarity": 0.8488,
+     "credibility": 0.8
+    },
+    {
+     "domain": "berita.rtm.gov.my",
+     "title": "Sultan Selangor seru alumni UPM terus menyumbang kepada universiti",
+     "similarity": 0.8219,
+     "credibility": 0.9
+    },
+    {
+     "domain": "nst.com.my",
+     "title": "",
+     "similarity": 0.7893,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-12",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "malaymail.com",
+     "title": "",
+     "similarity": 0.8191,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-15",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-19",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-21",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "theedgemalaysia.com",
+     "title": "",
+     "similarity": 0.7923,
+     "credibility": 0.85
+    },
+    {
+     "domain": "astroawani.com",
+     "title": "Singapura akan bantah sekeras-kerasnya kenaikan tarif AS, kata PM Wong",
+     "similarity": 0.7733,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-22",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 3,
+   "pages_read": 3,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.866,
+     "credibility": 0.75
+    },
+    {
+     "domain": "theguardian.com",
+     "title": "",
+     "similarity": 0.8038,
+     "credibility": 0.85
+    },
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.7999,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-23",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-24",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-28",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-29",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "hmetro.com.my",
+     "title": "AKPS dapat aset senjata baharu, agensi keselamatan pertama di Malaysia guna pistol Glock 19 Gen6",
+     "similarity": 0.7777,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-30",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-34",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-36",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "astroawani.com",
+     "title": "Akses perkhidmatan HIV perlu diperluas menjelang 2030",
+     "similarity": 0.7735,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-37",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-39",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-41",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-43",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-44",
+   "lang": "en",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "thestar.com.my",
+     "title": "",
+     "similarity": 0.8603,
+     "credibility": 0.85
+    },
+    {
+     "domain": "thestar.com.my",
+     "title": "Signalling disruption causes up to five-hour delays for KTM Komuter, ETS",
+     "similarity": 0.7557,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-45",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "en-news-50",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-02",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-03",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-04",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-07",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-09",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-12",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "hmetro.com.my",
+     "title": "",
+     "similarity": 0.8066,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-15",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-16",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-18",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-21",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-22",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-24",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-25",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-27",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-28",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-30",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-33",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-37",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-38",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "thestar.com.my",
+     "title": "",
+     "similarity": 0.8133,
+     "credibility": 0.85
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-39",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-42",
+   "lang": "ms",
+   "label": 1,
+   "status": "match",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "astroawani.com",
+     "title": "",
+     "similarity": 0.8577,
+     "credibility": 0.85
+    },
+    {
+     "domain": "hmetro.com.my",
+     "title": "",
+     "similarity": 0.7936,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "“Jumlah kerugian akibat kehilangan barang kemas yang dilarikan dianggarkan bernilai RM14.1 juta.",
+     "article_numbers": [
+      "14.1 juta"
+     ],
+     "source_sentence": "“Jumlah kerugian akibat kehilangan barangan kemas dianggarkan RM14.1 juta.",
+     "source_numbers": [
+      "14.1 juta"
+     ],
+     "domain": "astroawani.com",
+     "url": "https://www.astroawani.com/berita-malaysia/kedai-emas-dirompak-kerugian-rm141-juta",
+     "credibility": 0.85,
+     "similarity": 0.9821
+    }
+   ]
+  },
+  {
+   "id": "ms-news-44",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-47",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "kosmo.com.my",
+     "title": "",
+     "similarity": 0.8023,
+     "credibility": 0.75
+    },
+    {
+     "domain": "hmetro.com.my",
+     "title": "",
+     "similarity": 0.7777,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-49",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-52",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-53",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-56",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-58",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-60",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-61",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-66",
+   "lang": "ms",
+   "label": 1,
+   "status": "match",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "sinarharian.com.my",
+     "title": "",
+     "similarity": 0.8375,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "(Gambar polis) SEREMBAN: Sejumlah barangan kemas dianggarkan bernilai RM14.1 juta dilarikan dari sebuah kedai emas di Jalan Yam Tuan petang tadi.",
+     "article_numbers": [
+      "14.1 juta"
+     ],
+     "source_sentence": "SEREMBAN - [DIKEMAS KINI] Sejumlah barangan kemas dianggar bernilai RM14.1 juta dilarikan dari sebuah kedai emas di Jalan Yam Tuan di sini, petang Isnin.",
+     "source_numbers": [
+      "14.1 juta"
+     ],
+     "domain": "sinarharian.com.my",
+     "url": "https://www.sinarharian.com.my/ampArticle/806819",
+     "credibility": 0.8,
+     "similarity": 0.962
+    },
+    {
+     "kind": "match",
+     "article_sentence": "Ketua Polis Negeri Sembilan Alzafny Ahmad berkata, kejadian kira-kira 2.40 petang itu dipercayai membabitkan kumpulan penjenayah terdiri daripada lima lelaki bersenjatakan dua senjata api menyerupai pistol dan sebilah kapak.",
+     "article_numbers": [
+      "2.40"
+     ],
+     "source_sentence": "Ketua Polis Negeri Sembilan, Datuk Alzafny Ahmad berkata kejadian kira-kira 2.40 petang itu dipercayai melibatkan kumpulan penjenayah terdiri daripada lima lelaki bersenjatakan dua senjata api menyerupai pistol dan sebilah kapak.",
+     "source_numbers": [
+      "2.40"
+     ],
+     "domain": "sinarharian.com.my",
+     "url": "https://www.sinarharian.com.my/ampArticle/806819",
+     "credibility": 0.8,
+     "similarity": 0.9949
+    },
+    {
+     "kind": "match",
+     "article_sentence": "Jelasnya, polis sedang menjalankan siasatan lanjut mengikut Seksyen 395/397 Kanun Keseksaan bagi mengesan semua suspek.",
+     "article_numbers": [
+      "395",
+      "397"
+     ],
+     "source_sentence": "Beliau berkata, polis sedang menjalankan siasatan lanjut mengikut Seksyen 395/397 Kanun Keseksaan bagi mengesan kesemua suspek terlibat.- Bernama",
+     "source_numbers": [
+      "395",
+      "397"
+     ],
+     "domain": "sinarharian.com.my",
+     "url": "https://www.sinarharian.com.my/ampArticle/806819",
+     "credibility": 0.8,
+     "similarity": 0.9257
+    }
+   ]
+  },
+  {
+   "id": "ms-news-68",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "freemalaysiatoday.com",
+     "title": "",
+     "similarity": 0.8735,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-69",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-71",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-72",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "thestar.com.my",
+     "title": "",
+     "similarity": 0.8003,
+     "credibility": 0.85
+    },
+    {
+     "domain": "utusan.com.my",
+     "title": "",
+     "similarity": 0.7748,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-news-73",
+   "lang": "ms",
+   "label": 1,
+   "status": "match",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "hmetro.com.my",
+     "title": "",
+     "similarity": 0.7761,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": [
+    {
+     "kind": "match",
+     "article_sentence": "KUALA LUMPUR: Pengarah Peperiksaan membuat laporan polis hari ini susulan dakwaan kebocoran kertas peperiksaan Sejarah Sijil Pelajaran Malaysia (SPM) 2026 yang tular di media sosial.",
+     "article_numbers": [
+      "2026"
+     ],
+     "source_sentence": "Kuala Lumpur: Pengarah Peperiksaan membuat laporan polis hari ini susulan dakwaan kebocoran kertas peperiksaan Sejarah Sijil Pelajaran Malaysia (SPM) 2026 yang tular di media sosial.",
+     "source_numbers": [
+      "2026"
+     ],
+     "domain": "hmetro.com.my",
+     "url": "https://www.hmetro.com.my/amp/mutakhir/2026/11/1442850/pengarah-peperiksaan-buat-laporan-polis-susulan-dakwaan-kertas-sejarah-spm",
+     "credibility": 0.75,
+     "similarity": 0.9914
+    }
+   ]
+  },
+  {
+   "id": "ms-news-74",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 2,
+   "pages_read": 2,
+   "sources": [
+    {
+     "domain": "astroawani.com",
+     "title": "",
+     "similarity": 0.8701,
+     "credibility": 0.85
+    },
+    {
+     "domain": "hmetro.com.my",
+     "title": "",
+     "similarity": 0.8099,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-64",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-65",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-67",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-68",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-71",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-75",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-76",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-78",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-79",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-80",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-81",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-82",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-real-85",
+   "lang": "en",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-64",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-65",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-67",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.775,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-68",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-71",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-75",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-78",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-79",
+   "lang": "en",
+   "label": 0,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "snopes.com",
+     "title": "",
+     "similarity": 0.8326,
+     "credibility": 1.0
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-80",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-81",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-82",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-83",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "pf-fake-86",
+   "lang": "en",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-04",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-05",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-07",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-08",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-11",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-15",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-16",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-18",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-20",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-21",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-23",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-hoax-24",
+   "lang": "ms",
+   "label": 0,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-04",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-05",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-07",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-08",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-11",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-15",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "bbc.com",
+     "title": "",
+     "similarity": 0.7581,
+     "credibility": 0.9
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-16",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 1,
+   "pages_read": 1,
+   "sources": [
+    {
+     "domain": "wikipedia.org",
+     "title": "",
+     "similarity": 0.783,
+     "credibility": 0.75
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-18",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-19",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-20",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-21",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-22",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_source",
+   "pages_tried": 0,
+   "pages_read": 0,
+   "sources": [],
+   "conflicts": [],
+   "matches": []
+  },
+  {
+   "id": "ms-fact-25",
+   "lang": "ms",
+   "label": 1,
+   "status": "no_comparable_sentence",
+   "pages_tried": 3,
+   "pages_read": 3,
+   "sources": [
+    {
+     "domain": "astroawani.com",
+     "title": "",
+     "similarity": 0.7988,
+     "credibility": 0.85
+    },
+    {
+     "domain": "malaysiakini.com",
+     "title": "",
+     "similarity": 0.7757,
+     "credibility": 0.85
+    },
+    {
+     "domain": "freemalaysiatoday.com",
+     "title": "",
+     "similarity": 0.7564,
+     "credibility": 0.8
+    }
+   ],
+   "conflicts": [],
+   "matches": []
+  }
+ ]
+}

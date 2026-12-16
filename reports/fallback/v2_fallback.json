@@ -1,0 +1,47 @@
+{
+  "purpose": "Fallback system. Version 2 with its earlier settings (notebook 12): the best test result so far. Do not change these settings or model files; new candidates get their own entries in src/config.py.",
+  "system_version": "v2",
+  "classifier_version": "improved",
+  "classifier_files": {
+    "en": {
+      "file": "models/welfake_lr_styleless_pipeline.joblib",
+      "preprocessing": "en_styleless",
+      "sha256": "6260d3a4f63d06ba95757a3839f9b6dac9b2d4cd415409765258ffacbe66a643"
+    },
+    "ms": {
+      "file": "models/malay_lr_clean_pipeline.joblib",
+      "preprocessing": "ms_clean",
+      "sha256": "3fad6d9048e1fd21f1a4c3f7620fcd27c1130fe3d618f2d186d28862ba3c82b2"
+    }
+  },
+  "retrieval": "v2",
+  "nli": {
+    "version": "v2",
+    "model": "joeddav/xlm-roberta-large-xnli",
+    "tokenizer": "FacebookAI/xlm-roberta-large",
+    "contradiction_weight": 0.5,
+    "rating_aware": false
+  },
+  "fusion": {
+    "w1": 0.1,
+    "w2": 0.9,
+    "true_threshold": 0.500001,
+    "false_threshold": 0.499999,
+    "no_evidence_margin": 0.51,
+    "aggregation": "pool",
+    "min_similarity": 0.55,
+    "similarity_power": 1.0
+  },
+  "results_on_evaluation_dataset": {
+    "source": "notebook 15, reports/v4/final_results.csv",
+    "dev_correct": 124,
+    "dev_articles": 172,
+    "dev_accuracy": 0.7209,
+    "test_accuracy": 0.7225,
+    "test_95_ci": "0.65-0.79",
+    "test_articles": 173,
+    "test_english": 0.7207,
+    "test_malay": 0.7258
+  },
+  "use": "MisinformationPipeline(version=\"v2\")  (also the default while config.SYSTEM_VERSION == \"v2\")"
+}

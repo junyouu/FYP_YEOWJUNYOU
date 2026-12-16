@@ -1,0 +1,9 @@
+system,articles,evidence,correct,accuracy,Malay fakes,Malay real,evidence-only accuracy,evidence-only coverage,with counted evidence
+Candidate malay_hoax,Malay dev (62),Malay evidence only,58,0.9354838709677419,11/12,47/50,0.4032258064516129,0.8548387096774194,53
+Candidate malay_hoax,Malay dev (62),with cross-language evidence (as run),59,0.9516129032258065,11/12,48/50,0.43548387096774194,0.967741935483871,60
+Candidate malay_hoax,all dev (172),Malay evidence only,138,0.8023255813953488,47/55,91/117,0.47093023255813954,0.9244186046511628,159
+Candidate malay_hoax,all dev (172),with cross-language evidence (as run),139,0.8081395348837209,47/55,92/117,0.48255813953488375,0.9651162790697675,166
+"Fallback (Version 2, earlier settings)",Malay dev (62),Malay evidence only,45,0.7258064516129032,3/12,42/50,0.3709677419354839,0.5967741935483871,37
+"Fallback (Version 2, earlier settings)",Malay dev (62),with cross-language evidence (as run),43,0.6935483870967742,3/12,40/50,0.4838709677419355,0.7903225806451613,49
+"Fallback (Version 2, earlier settings)",all dev (172),Malay evidence only,126,0.7325581395348837,37/55,89/117,0.4069767441860465,0.7441860465116279,128
+"Fallback (Version 2, earlier settings)",all dev (172),with cross-language evidence (as run),124,0.7209302325581395,37/55,87/117,0.4476744186046512,0.813953488372093,140

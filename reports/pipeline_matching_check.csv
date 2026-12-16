@@ -1,0 +1,11 @@
+claim,evidence,relevant,similarity,passes threshold
+The government raised fuel prices,Kerajaan menaikkan harga minyak,True,0.8811187148094177,True
+The government raised fuel prices,Kucing itu tidur di atas sofa,False,-0.004443474113941193,False
+Vaccines cause autism,Large studies found no link between vaccines and autism.,True,0.6343978643417358,True
+Vaccines cause autism,The football match ended in a draw.,False,-0.08305935561656952,False
+Banjir kilat di Kuala Lumpur,Flash floods hit parts of Kuala Lumpur yesterday,True,0.7910951375961304,True
+Banjir kilat di Kuala Lumpur,Harga emas naik minggu ini,False,0.01624779775738716,False
+Bill Gates is putting microchips in vaccines,Hoax about Bill Gates' plan to microchip the vaccine,True,0.8505143523216248,True
+Bill Gates is putting microchips in vaccines,Microsoft releases a new Windows update,False,0.1365998387336731,False
+Harga RON95 akan dinaikkan esok,RON95 petrol price stays at RM2.05 per litre,True,0.48324668407440186,True
+Harga RON95 akan dinaikkan esok,Pasukan bola sepak negara menang 2-0,False,0.006859946064651012,False

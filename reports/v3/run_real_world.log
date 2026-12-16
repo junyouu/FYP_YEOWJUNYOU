@@ -1,0 +1,320 @@
+retrieval v3; sources: ['wikipedia', 'google_news', 'sebenarnya', 'google_factcheck']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6688.52it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 6305.25it/s]
+[transformers] [1mXLMRobertaForSequenceClassification LOAD REPORT[0m from: joeddav/xlm-roberta-large-xnli
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[  1/245] pf-real-01   en P=0.5865 claims=3 evidence=11 -> True (43.7s)
+[  2/245] pf-real-02   en P=0.9902 claims=3 evidence=21 -> True (26.0s)
+[  3/245] pf-real-03   en P=0.7314 claims=3 evidence=21 -> True (28.3s)
+[  4/245] pf-real-04   en P=0.5734 claims=3 evidence=9 -> True (13.0s)
+[  5/245] pf-real-05   en P=0.2869 claims=3 evidence=15 -> True (17.0s)
+[  6/245] pf-real-06   en P=0.0134 claims=3 evidence=9 -> True (8.6s)
+[  7/245] pf-real-07   en P=0.9303 claims=3 evidence=9 -> True (6.6s)
+[  8/245] pf-real-08   en P=0.5638 claims=3 evidence=2 -> True (10.2s)
+[  9/245] pf-real-09   en P=0.6272 claims=3 evidence=12 -> True (18.4s)
+[ 10/245] pf-real-10   en P=0.0921 claims=3 evidence=18 -> False (21.7s)
+[ 11/245] pf-real-11   en P=0.0165 claims=3 evidence=20 -> True (32.8s)
+[ 12/245] pf-real-12   en P=0.49 claims=3 evidence=18 -> False (28.1s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 13/245] pf-real-13   en P=0.6322 claims=3 evidence=13 -> True (30.9s)
+[ 14/245] pf-real-14   en P=0.6966 claims=3 evidence=17 -> False (37.9s)
+[ 15/245] pf-real-15   en P=0.0018 claims=3 evidence=19 -> True (35.7s)
+[ 16/245] pf-real-16   en P=0.5235 claims=3 evidence=15 -> True (36.7s)
+[ 17/245] pf-real-17   en P=0.3175 claims=3 evidence=17 -> False (33.5s)
+[ 18/245] pf-real-18   en P=0.3408 claims=3 evidence=16 -> True (29.0s)
+[ 19/245] pf-real-19   en P=0.0772 claims=3 evidence=15 -> False (27.1s)
+[ 20/245] pf-real-20   en P=0.1322 claims=3 evidence=8 -> False (27.8s)
+[ 21/245] pf-real-21   en P=0.1105 claims=3 evidence=12 -> True (27.7s)
+[ 22/245] pf-real-22   en P=0.91 claims=3 evidence=9 -> True (26.3s)
+[ 23/245] pf-real-23   en P=0.5644 claims=3 evidence=11 -> True (29.3s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 24/245] pf-real-24   en P=0.9922 claims=3 evidence=10 -> True (31.5s)
+[ 25/245] pf-real-25   en P=0.627 claims=3 evidence=11 -> True (31.8s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 26/245] pf-real-26   en P=0.0679 claims=3 evidence=13 -> False (31.4s)
+[ 27/245] pf-real-27   en P=0.0443 claims=3 evidence=3 -> False (19.7s)
+[ 28/245] pf-real-28   en P=0.08 claims=3 evidence=20 -> False (35.4s)
+[ 29/245] pf-real-29   en P=0.9906 claims=3 evidence=17 -> True (30.9s)
+[ 30/245] pf-real-30   en P=0.0453 claims=3 evidence=7 -> False (20.9s)
+[ 31/245] pf-real-31   en P=0.5652 claims=2 evidence=13 -> False (20.9s)
+[ 32/245] pf-real-32   en P=0.5584 claims=2 evidence=9 -> True (19.5s)
+[ 33/245] pf-real-33   en P=0.9574 claims=3 evidence=19 -> True (31.1s)
+[ 34/245] pf-real-34   en P=0.9293 claims=3 evidence=21 -> True (44.9s)
+[ 35/245] pf-real-35   en P=0.5849 claims=3 evidence=5 -> True (23.1s)
+[ 36/245] pf-real-36   en P=0.0975 claims=3 evidence=8 -> False (27.1s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 37/245] pf-real-37   en P=0.6111 claims=3 evidence=6 -> True (15.9s)
+[ 38/245] pf-real-38   en P=0.0586 claims=3 evidence=13 -> True (30.2s)
+[ 39/245] pf-real-39   en P=0.3403 claims=3 evidence=18 -> False (34.1s)
+[ 40/245] pf-real-40   en P=0.89 claims=3 evidence=14 -> True (33.2s)
+[ 41/245] pf-real-41   en P=0.0249 claims=3 evidence=18 -> False (35.6s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 42/245] pf-real-42   en P=0.7194 claims=3 evidence=12 -> True (26.4s)
+source google_news (debunk) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 43/245] pf-real-43   en P=0.2961 claims=3 evidence=12 -> False (26.3s)
+source google_news (debunk) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 44/245] pf-real-44   en P=0.5821 claims=3 evidence=15 -> True (32.5s)
+[ 45/245] pf-real-45   en P=0.951 claims=3 evidence=12 -> True (31.4s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 46/245] pf-real-46   en P=0.0529 claims=3 evidence=17 -> False (29.4s)
+[ 47/245] pf-real-47   en P=0.2621 claims=3 evidence=14 -> True (29.5s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[ 48/245] pf-real-48   en P=0.6088 claims=3 evidence=6 -> True (24.3s)
+[ 49/245] pf-real-49   en P=0.0818 claims=2 evidence=9 -> False (19.1s)
+[ 50/245] pf-real-50   en P=0.1385 claims=2 evidence=8 -> True (21.7s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[ 51/245] pf-real-51   en P=0.9992 claims=3 evidence=16 -> True (29.6s)
+[ 52/245] pf-real-52   en P=0.057 claims=3 evidence=18 -> False (32.2s)
+[ 53/245] pf-real-53   en P=0.2321 claims=3 evidence=11 -> False (29.1s)
+[ 54/245] pf-real-54   en P=0.473 claims=3 evidence=23 -> False (38.2s)
+[ 55/245] pf-real-55   en P=0.9472 claims=3 evidence=12 -> True (30.4s)
+[ 56/245] pf-real-56   en P=0.8599 claims=3 evidence=8 -> False (25.7s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 57/245] pf-real-57   en P=0.1129 claims=3 evidence=14 -> False (29.2s)
+[ 58/245] pf-real-58   en P=0.056 claims=3 evidence=15 -> False (28.3s)
+[ 59/245] pf-real-59   en P=0.3239 claims=3 evidence=15 -> False (33.6s)
+[ 60/245] pf-real-60   en P=0.8031 claims=3 evidence=7 -> True (23.6s)
+[ 61/245] pf-fake-01   en P=0.9166 claims=3 evidence=22 -> True (25.9s)
+[ 62/245] pf-fake-02   en P=0.0386 claims=3 evidence=12 -> False (25.1s)
+[ 63/245] pf-fake-03   en P=0.0011 claims=3 evidence=15 -> False (42.6s)
+[ 64/245] pf-fake-04   en P=0.1783 claims=3 evidence=10 -> True (28.2s)
+source google_news (debunk) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 65/245] pf-fake-05   en P=0.0006 claims=3 evidence=5 -> False (23.4s)
+[ 66/245] pf-fake-06   en P=0.0011 claims=3 evidence=10 -> False (27.1s)
+[ 67/245] pf-fake-07   en P=0.1308 claims=3 evidence=13 -> True (29.0s)
+[ 68/245] pf-fake-08   en P=0.2089 claims=3 evidence=13 -> False (32.5s)
+[ 69/245] pf-fake-09   en P=0.0001 claims=3 evidence=17 -> False (30.0s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 70/245] pf-fake-10   en P=0.0487 claims=3 evidence=15 -> False (29.4s)
+[ 71/245] pf-fake-11   en P=0.025 claims=3 evidence=16 -> False (28.3s)
+[ 72/245] pf-fake-12   en P=0.0203 claims=2 evidence=9 -> False (19.7s)
+[ 73/245] pf-fake-13   en P=0.005 claims=3 evidence=15 -> False (31.8s)
+[ 74/245] pf-fake-14   en P=0.0544 claims=3 evidence=10 -> True (18.1s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 75/245] pf-fake-15   en P=0.3853 claims=3 evidence=11 -> False (23.7s)
+[ 76/245] pf-fake-16   en P=0.0534 claims=3 evidence=1 -> False (22.1s)
+[ 77/245] pf-fake-17   en P=0.6317 claims=3 evidence=10 -> True (23.8s)
+[ 78/245] pf-fake-18   en P=0.0048 claims=3 evidence=14 -> False (29.9s)
+[ 79/245] pf-fake-19   en P=0.9241 claims=3 evidence=7 -> True (28.3s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[ 80/245] pf-fake-20   en P=0.1052 claims=3 evidence=14 -> False (24.5s)
+[ 81/245] pf-fake-21   en P=0.0023 claims=3 evidence=12 -> False (29.4s)
+[ 82/245] pf-fake-22   en P=0.0039 claims=2 evidence=10 -> False (25.0s)
+[ 83/245] pf-fake-23   en P=0.0041 claims=3 evidence=13 -> False (31.6s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[ 84/245] pf-fake-24   en P=0.0002 claims=3 evidence=12 -> True (23.7s)
+[ 85/245] pf-fake-25   en P=0.2576 claims=3 evidence=7 -> False (19.3s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[ 86/245] pf-fake-26   en P=0.184 claims=3 evidence=12 -> False (26.3s)
+[ 87/245] pf-fake-27   en P=0.4592 claims=3 evidence=11 -> False (28.2s)
+[ 88/245] pf-fake-28   en P=0.1274 claims=2 evidence=11 -> False (23.1s)
+[ 89/245] pf-fake-29   en P=0.0302 claims=3 evidence=13 -> False (31.3s)
+[ 90/245] pf-fake-30   en P=0.0785 claims=2 evidence=16 -> False (22.1s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[ 91/245] pf-fake-31   en P=0.0531 claims=3 evidence=7 -> False (19.2s)
+[ 92/245] pf-fake-32   en P=0.914 claims=3 evidence=3 -> True (19.7s)
+[ 93/245] pf-fake-33   en P=0.0354 claims=3 evidence=3 -> False (35.0s)
+[ 94/245] pf-fake-34   en P=0.0015 claims=3 evidence=12 -> False (28.3s)
+[ 95/245] pf-fake-35   en P=0.0073 claims=3 evidence=3 -> False (21.5s)
+[ 96/245] pf-fake-36   en P=0.6221 claims=3 evidence=16 -> False (32.2s)
+[ 97/245] pf-fake-37   en P=0.9211 claims=3 evidence=10 -> True (28.9s)
+[ 98/245] pf-fake-38   en P=0.4246 claims=3 evidence=23 -> False (36.7s)
+[ 99/245] pf-fake-39   en P=0.0392 claims=3 evidence=13 -> False (28.7s)
+[100/245] pf-fake-40   en P=0.5988 claims=3 evidence=8 -> True (22.6s)
+[101/245] pf-fake-41   en P=0.2656 claims=3 evidence=10 -> False (26.3s)
+[102/245] pf-fake-42   en P=0.0347 claims=3 evidence=21 -> False (37.8s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[103/245] pf-fake-43   en P=0.0035 claims=3 evidence=12 -> False (27.7s)
+[104/245] pf-fake-44   en P=0.0106 claims=3 evidence=19 -> False (26.9s)
+[105/245] pf-fake-45   en P=0.9283 claims=3 evidence=19 -> False (32.4s)
+[106/245] pf-fake-46   en P=0.5924 claims=3 evidence=16 -> True (38.7s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[107/245] pf-fake-47   en P=0.0298 claims=3 evidence=9 -> False (28.0s)
+[108/245] pf-fake-48   en P=0.0092 claims=3 evidence=12 -> False (31.8s)
+[109/245] pf-fake-49   en P=0.5569 claims=3 evidence=18 -> False (35.2s)
+[110/245] pf-fake-50   en P=0.0172 claims=3 evidence=9 -> False (23.8s)
+[111/245] pf-fake-51   en P=0.0031 claims=3 evidence=19 -> False (36.0s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[112/245] pf-fake-52   en P=0.0001 claims=3 evidence=11 -> False (26.2s)
+[113/245] pf-fake-53   en P=0.0298 claims=3 evidence=15 -> False (28.6s)
+[114/245] pf-fake-54   en P=0.9698 claims=3 evidence=13 -> False (30.9s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[115/245] pf-fake-55   en P=0.4149 claims=3 evidence=13 -> False (27.2s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[116/245] pf-fake-56   en P=0.0073 claims=3 evidence=14 -> False (28.4s)
+[117/245] pf-fake-57   en P=0.0247 claims=3 evidence=6 -> False (27.7s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[118/245] pf-fake-58   en P=0.1615 claims=3 evidence=10 -> False (32.9s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[119/245] pf-fake-59   en P=0.0088 claims=3 evidence=16 -> False (36.2s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[120/245] pf-fake-60   en P=0.4801 claims=2 evidence=6 -> True (17.9s)
+[121/245] en-news-01   en P=0.1468 claims=3 evidence=0 -> False (6.3s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[122/245] en-news-02   en P=0.8977 claims=3 evidence=4 -> True (18.4s)
+[123/245] en-news-03   en P=0.9997 claims=3 evidence=13 -> True (28.7s)
+[124/245] en-news-04   en P=0.7769 claims=3 evidence=17 -> False (29.4s)
+[125/245] en-news-05   en P=0.6665 claims=3 evidence=11 -> True (22.6s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[126/245] en-news-06   en P=0.3321 claims=3 evidence=4 -> False (18.0s)
+[127/245] en-news-07   en P=0.6548 claims=3 evidence=5 -> False (34.6s)
+[128/245] en-news-08   en P=0.9802 claims=3 evidence=15 -> False (38.3s)
+[129/245] en-news-09   en P=0.813 claims=3 evidence=0 -> True (17.2s)
+[130/245] en-news-10   en P=0.8829 claims=3 evidence=7 -> False (28.4s)
+[131/245] en-news-11   en P=0.3765 claims=3 evidence=9 -> False (23.7s)
+[132/245] en-news-12   en P=0.8853 claims=3 evidence=19 -> True (31.5s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[133/245] en-news-13   en P=0.9978 claims=3 evidence=9 -> True (21.5s)
+[134/245] en-news-14   en P=0.9688 claims=3 evidence=2 -> True (15.0s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[135/245] en-news-15   en P=0.158 claims=3 evidence=2 -> False (12.9s)
+[136/245] en-news-16   en P=0.5376 claims=3 evidence=6 -> False (53.2s)
+[137/245] en-news-17   en P=0.9832 claims=3 evidence=8 -> True (23.6s)
+source google_news (debunk) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[138/245] en-news-18   en P=0.934 claims=3 evidence=13 -> True (22.7s)
+[139/245] en-news-19   en P=0.9787 claims=3 evidence=3 -> True (19.6s)
+[140/245] en-news-20   en P=0.7924 claims=3 evidence=3 -> True (20.7s)
+[141/245] en-news-21   en P=0.998 claims=3 evidence=17 -> True (41.3s)
+[142/245] en-news-22   en P=0.9979 claims=3 evidence=24 -> True (32.6s)
+[143/245] en-news-23   en P=0.6983 claims=3 evidence=10 -> True (22.7s)
+[144/245] en-news-24   en P=0.8464 claims=3 evidence=4 -> False (13.3s)
+[145/245] en-news-25   en P=0.8834 claims=3 evidence=18 -> True (49.9s)
+[146/245] en-news-26   en P=0.967 claims=3 evidence=9 -> True (20.0s)
+[147/245] en-news-27   en P=0.3156 claims=3 evidence=14 -> True (34.5s)
+[148/245] en-news-28   en P=0.9973 claims=3 evidence=7 -> True (20.5s)
+source google_news (debunk) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[149/245] en-news-29   en P=0.1208 claims=3 evidence=7 -> False (17.3s)
+[150/245] en-news-30   en P=0.7629 claims=3 evidence=6 -> True (21.8s)
+[151/245] en-news-31   en P=0.9581 claims=3 evidence=10 -> False (22.3s)
+[152/245] en-news-32   en P=0.9524 claims=3 evidence=3 -> True (37.1s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[153/245] en-news-33   en P=0.4693 claims=3 evidence=0 -> False (12.5s)
+[154/245] en-news-34   en P=0.9335 claims=3 evidence=0 -> True (47.1s)
+[155/245] en-news-35   en P=0.4308 claims=3 evidence=11 -> True (25.9s)
+[156/245] en-news-36   en P=0.1045 claims=3 evidence=16 -> True (44.5s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[157/245] en-news-37   en P=0.9968 claims=3 evidence=1 -> True (17.4s)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+source wikipedia failed: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Read timed out. (read timeout=8)
+[158/245] en-news-38   en P=0.955 claims=3 evidence=14 -> True (20.2s)
+[159/245] en-news-39   en P=0.6868 claims=3 evidence=4 -> True (15.8s)
+[160/245] en-news-40   en P=0.9337 claims=3 evidence=7 -> True (19.9s)
+[161/245] en-news-41   en P=0.6398 claims=3 evidence=10 -> True (36.0s)
+[162/245] en-news-42   en P=0.9631 claims=3 evidence=21 -> False (32.6s)
+[163/245] en-news-43   en P=0.5979 claims=3 evidence=5 -> True (5.4s)
+[164/245] en-news-44   en P=0.8458 claims=3 evidence=16 -> True (26.7s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[165/245] en-news-45   en P=0.9107 claims=3 evidence=9 -> True (24.5s)
+[166/245] en-news-46   en P=0.993 claims=3 evidence=20 -> False (27.8s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[167/245] en-news-47   en P=0.8537 claims=3 evidence=0 -> True (13.7s)
+source google_news failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[168/245] en-news-48   en P=0.9994 claims=3 evidence=11 -> True (24.5s)
+[169/245] en-news-49   en P=0.874 claims=3 evidence=1 -> True (24.8s)
+[170/245] en-news-50   en P=0.8884 claims=3 evidence=5 -> True (18.1s)
+[171/245] ms-news-01   ms P=0.7857 claims=1 evidence=8 -> True (9.7s)
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 17746.33it/s]
+[172/245] ms-news-02   ms P=0.5523 claims=3 evidence=19 -> True (58.4s)
+[173/245] ms-news-03   ms P=0.8868 claims=3 evidence=2 -> True (38.4s)
+[174/245] ms-news-04   ms P=0.7443 claims=3 evidence=13 -> False (65.0s)
+[175/245] ms-news-05   ms P=0.6642 claims=1 evidence=0 -> True (38.2s)
+[176/245] ms-news-06   ms P=0.112 claims=3 evidence=23 -> False (50.6s)
+[177/245] ms-news-07   ms P=0.6518 claims=3 evidence=20 -> True (59.2s)
+[178/245] ms-news-08   ms P=0.5332 claims=3 evidence=18 -> False (45.2s)
+[179/245] ms-news-09   ms P=0.9706 claims=3 evidence=11 -> True (44.9s)
+source wikipedia (en) failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=fins+RM14+1&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+[180/245] ms-news-10   ms P=0.9322 claims=3 evidence=6 -> True (91.9s)
+[181/245] ms-news-11   ms P=0.5718 claims=1 evidence=1 -> True (11.3s)
+[182/245] ms-news-12   ms P=0.9923 claims=3 evidence=12 -> True (71.7s)
+[183/245] ms-news-13   ms P=0.553 claims=3 evidence=7 -> True (55.8s)
+[184/245] ms-news-14   ms P=0.8379 claims=3 evidence=21 -> True (55.6s)
+source google_news (en) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[185/245] ms-news-15   ms P=0.7427 claims=3 evidence=17 -> True (75.3s)
+[186/245] ms-news-16   ms P=0.8332 claims=3 evidence=17 -> True (55.9s)
+[187/245] ms-news-17   ms P=0.6731 claims=1 evidence=6 -> True (16.3s)
+[188/245] ms-news-18   ms P=0.8797 claims=3 evidence=24 -> True (53.9s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[189/245] ms-news-19   ms P=0.6493 claims=3 evidence=15 -> True (45.7s)
+[190/245] ms-news-20   ms P=0.9218 claims=3 evidence=11 -> True (64.9s)
+[191/245] ms-news-21   ms P=0.9773 claims=3 evidence=9 -> True (52.5s)
+[192/245] ms-news-22   ms P=0.8618 claims=3 evidence=2 -> True (57.0s)
+[193/245] ms-news-23   ms P=0.7783 claims=1 evidence=8 -> True (14.5s)
+source wikipedia failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[194/245] ms-news-24   ms P=0.5926 claims=3 evidence=20 -> True (61.4s)
+[195/245] ms-news-25   ms P=0.9193 claims=3 evidence=11 -> True (46.7s)
+source wikipedia (en) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[196/245] ms-news-26   ms P=0.7441 claims=3 evidence=15 -> True (63.7s)
+[197/245] ms-news-27   ms P=0.8552 claims=3 evidence=2 -> True (51.5s)
+[198/245] ms-news-28   ms P=0.9798 claims=3 evidence=11 -> True (63.2s)
+[199/245] ms-news-29   ms P=0.9507 claims=1 evidence=2 -> True (11.8s)
+source sebenarnya failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[200/245] ms-news-30   ms P=0.6602 claims=3 evidence=15 -> True (60.2s)
+[201/245] ms-news-31   ms P=0.7374 claims=3 evidence=18 -> True (57.6s)
+[202/245] ms-news-32   ms P=0.7035 claims=3 evidence=17 -> True (56.9s)
+source google_factcheck (en) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+source google_news (en, debunk) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[203/245] ms-news-33   ms P=0.8658 claims=3 evidence=5 -> True (56.7s)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[204/245] ms-news-34   ms P=0.9401 claims=3 evidence=18 -> True (51.4s)
+[205/245] ms-news-35   ms P=0.8502 claims=1 evidence=8 -> True (16.4s)
+[206/245] ms-news-36   ms P=0.766 claims=3 evidence=14 -> True (55.2s)
+[207/245] ms-news-37   ms P=0.8942 claims=3 evidence=22 -> True (49.2s)
+[208/245] ms-news-38   ms P=0.3403 claims=3 evidence=12 -> False (44.0s)
+source wikipedia failed: HTTPSConnectionPool(host='ms.wikipedia.org', port=443): Read timed out. (read timeout=8)
+source google_factcheck failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[209/245] ms-news-39   ms P=0.7704 claims=3 evidence=22 -> True (47.9s)
+[210/245] ms-news-40   ms P=0.8844 claims=3 evidence=9 -> True (43.1s)
+[211/245] ms-news-41   ms P=0.9639 claims=1 evidence=5 -> True (15.1s)
+source wikipedia (en) failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=RM14+1+robbed&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+[212/245] ms-news-42   ms P=0.9695 claims=3 evidence=16 -> True (84.5s)
+[213/245] ms-news-43   ms P=0.6987 claims=3 evidence=15 -> True (51.8s)
+source wikipedia (en) failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=KPKM+RM350+country%27s&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+[214/245] ms-news-44   ms P=0.4388 claims=3 evidence=6 -> False (72.1s)
+[215/245] ms-news-45   ms P=0.6778 claims=3 evidence=13 -> True (16.2s)
+source wikipedia (en) failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[216/245] ms-news-46   ms P=0.6307 claims=3 evidence=7 -> False (45.8s)
+[217/245] ms-news-47   ms P=0.9132 claims=1 evidence=7 -> True (13.3s)
+[218/245] ms-news-48   ms P=0.6985 claims=3 evidence=12 -> True (62.3s)
+[219/245] ms-news-49   ms P=0.8312 claims=3 evidence=10 -> True (49.9s)
+[220/245] ms-news-50   ms P=0.7435 claims=3 evidence=10 -> True (36.9s)
+source wikipedia failed: 429 Client Error: Too Many Requests for url: https://ms.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=Superfly+Soccerkid+Hidayat&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+source wikipedia (en) failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=Superfly+Soccerkid+Wahyu&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+[221/245] ms-news-51   ms P=0.9641 claims=3 evidence=0 -> True (70.8s)
+[222/245] ms-news-52   ms P=0.7993 claims=3 evidence=12 -> True (77.2s)
+[223/245] ms-news-53   ms P=0.6718 claims=1 evidence=8 -> True (17.0s)
+[224/245] ms-news-54   ms P=0.8987 claims=3 evidence=8 -> True (39.8s)
+[225/245] ms-news-55   ms P=0.5384 claims=3 evidence=9 -> True (64.7s)
+[226/245] ms-news-56   ms P=0.8753 claims=3 evidence=1 -> True (54.9s)
+source sebenarnya failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[227/245] ms-news-57   ms P=0.6906 claims=3 evidence=17 -> True (51.5s)
+[228/245] ms-news-58   ms P=0.8376 claims=3 evidence=14 -> True (63.7s)
+[229/245] ms-news-59   ms P=0.9803 claims=2 evidence=5 -> True (29.9s)
+[230/245] ms-news-60   ms P=0.9024 claims=3 evidence=12 -> True (43.4s)
+[231/245] ms-news-61   ms P=0.8614 claims=3 evidence=16 -> True (66.1s)
+[232/245] ms-news-62   ms P=0.8101 claims=3 evidence=22 -> False (63.5s)
+[233/245] ms-news-63   ms P=0.9761 claims=3 evidence=10 -> True (43.8s)
+[234/245] ms-news-64   ms P=0.2676 claims=1 evidence=7 -> True (15.9s)
+source wikipedia (en) failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=Komathi+30+2019&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+[235/245] ms-news-65   ms P=0.829 claims=3 evidence=11 -> False (86.4s)
+[236/245] ms-news-66   ms P=0.9309 claims=3 evidence=11 -> True (40.8s)
+[237/245] ms-news-67   ms P=0.9424 claims=3 evidence=6 -> True (39.2s)
+[238/245] ms-news-68   ms P=0.9323 claims=1 evidence=6 -> True (15.1s)
+source wikipedia failed: 429 Client Error: Too Many Requests for url: https://ms.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=HeiTech+Bhd+39&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+source wikipedia (en) failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&generator=search&gsrsearch=HeiTech+Padu+Bhd&gsrlimit=5&prop=extracts%7Cinfo&exintro=1&explaintext=1&exchars=1200&inprop=url
+[239/245] ms-news-69   ms P=0.5715 claims=3 evidence=10 -> False (82.3s)
+[240/245] ms-news-70   ms P=0.8114 claims=3 evidence=21 -> True (58.5s)
+[241/245] ms-news-71   ms P=0.8655 claims=3 evidence=11 -> True (39.9s)
+source sebenarnya failed: [WinError 5] Access is denied: 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.tmp' -> 'C:\\Users\\junyo\\OneDrive\\Desktop\\FYP Code\\data\\cache\\evidence_cache.json'
+[242/245] ms-news-72   ms P=0.6428 claims=1 evidence=3 -> True (13.1s)
+[243/245] ms-news-73   ms P=0.1428 claims=3 evidence=13 -> False (47.3s)
+[244/245] ms-news-74   ms P=0.2993 claims=3 evidence=23 -> True (51.6s)
+[245/245] ms-news-75   ms P=0.6496 claims=3 evidence=10 -> True (48.1s)
+saved reports\v3\raw_real_world_v3.json in 137.2 min

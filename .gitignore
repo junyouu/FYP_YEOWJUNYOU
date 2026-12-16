@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large datasets (over GitHub's limits) - see README "Data"
+data/raw/
+data/processed/
+
+# Secrets and local deployment state
+.env
+.env.*
+.vercel/
+deploy/vercel_demo/.env.local
+
+# Runtime logs (dashboard request log, run logs)
+logs/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

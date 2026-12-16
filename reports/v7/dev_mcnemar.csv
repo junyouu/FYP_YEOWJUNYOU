@@ -1,0 +1,7 @@
+variant,fusion,only A right,only the variant right,exact McNemar p
+B. Two-way,frozen fusion,0,2,0.5
+B. Two-way,re-tuned fusion,0,4,0.125
+C. Both directions,frozen fusion,1,0,1.0
+C. Both directions,re-tuned fusion,2,4,0.6875
+D. Both directions + two-way,frozen fusion,1,2,1.0
+D. Both directions + two-way,re-tuned fusion,2,4,0.6875

@@ -1,0 +1,70 @@
+article,truth,rating,v1 template sign,v2 rating sign,XLM-R label on template,template support,rating-aware support
+en-real-13,real,False,-1,-1,neutral,-0.0009,-0.00141
+en-real-13,real,Misleading,-1,-1,neutral,-0.0017,-0.00419
+en-fake-02,fake,False,-1,-1,contradiction,-0.8961,-0.99928
+en-fake-02,fake,False,-1,-1,neutral,-0.1191,-0.05769
+en-fake-02,fake,False,-1,-1,neutral,-0.1902,-0.00593
+en-fake-02,fake,False,-1,-1,neutral,-0.0156,-0.00339
+en-fake-02,fake,False,-1,-1,neutral,-0.1459,-0.00595
+en-fake-02,fake,False,-1,-1,neutral,-0.3312,-0.07631
+en-fake-03,fake,False,-1,-1,contradiction,-0.9996,-0.99528
+en-fake-03,fake,True,1,1,contradiction,-0.9956,0.00026
+en-fake-04,fake,PARTLY TRUE,1,0,neutral,-0.0001,
+en-fake-04,fake,Misleading,-1,-1,contradiction,-0.8358,-0.00986
+en-fake-04,fake,False - there's no evidence for this,-1,-1,contradiction,-0.6838,-0.01018
+en-fake-05,fake,False,-1,-1,neutral,0.0011,-0.00214
+en-fake-05,fake,False,-1,-1,neutral,-0.0001,-0.09712
+en-fake-06,fake,False,-1,-1,neutral,-0.0006,-0.28728
+en-fake-08,fake,Disputed by Experts,0,0,neutral,-0.0018,
+en-fake-08,fake,No Evidence It Works,0,-1,neutral,-0.2585,-0.00024
+en-fake-08,fake,FALSE,-1,-1,contradiction,-0.5018,-0.99276
+en-fake-08,fake,No Evidence It Works,0,-1,neutral,-0.0022,-0.00038
+en-fake-09,fake,Partly false,-1,0,contradiction,-0.9452,
+en-fake-09,fake,Unsupported,0,-1,neutral,-0.0041,-0.00088
+en-fake-10,fake,False,-1,-1,neutral,0.0012,-0.99905
+en-fake-11,fake,False,-1,-1,neutral,-0.0684,-0.00063
+en-fake-11,fake,False,-1,-1,neutral,-0.2406,-0.00091
+en-fake-11,fake,Inaccurate,1,1,neutral,0.0013,0.00594
+en-fake-11,fake,"</h2><p></p><p><span content-editable="""">False",-1,-1,neutral,0.0001,-0.32843
+en-fake-11,fake,,0,0,neutral,0.0013,
+en-fake-11,fake,,0,0,neutral,-0.0021,
+en-fake-11,fake,"Experts say these claims are unfounded. There is no ""plausible biological mechanism"" by which the vaccine could affect your fertility, says Prof Lucy Chappell, a professor in obstetrics at King's College London.",0,-1,neutral,-0.0003,-0.28799
+en-fake-12,fake,There is no evidence for this,0,-1,neutral,-0.318,-0.0038
+en-fake-13,fake,False,-1,-1,neutral,0.0005,-0.01131
+en-fake-13,fake,,0,0,neutral,0.0055,
+en-fake-13,fake,FALSE,-1,-1,neutral,-0.1675,-0.00133
+en-fake-14,fake,False,-1,-1,contradiction,-0.8335,-0.99877
+en-fake-15,fake,False,-1,-1,neutral,-0.0003,-0.02128
+en-fake-16,fake,False,-1,-1,contradiction,-0.9983,-0.99955
+en-fake-19,fake,No Wax,0,0,contradiction,-0.8431,
+en-fake-19,fake,False,-1,-1,neutral,-0.001,-0.99606
+en-fake-20,fake,False,-1,-1,contradiction,-0.9243,-0.00744
+en-fake-20,fake,FALSE,-1,-1,contradiction,-0.4303,-0.89925
+en-fake-20,fake,False,-1,-1,neutral,-0.169,-0.00144
+en-fake-20,fake,False,-1,-1,contradiction,-0.8837,-0.97715
+en-fake-21,fake,This is not true. It is an old rumour that has been spread many times before.,1,-1,neutral,0.0002,-0.98151
+en-fake-21,fake,False,-1,-1,entailment,0.9935,-0.99825
+en-fake-21,fake,False,-1,-1,contradiction,-0.9996,-0.00062
+en-fake-21,fake,False,-1,-1,contradiction,-0.9465,-0.7746
+en-fake-21,fake,False,-1,-1,neutral,-0.0004,-0.00184
+en-fake-21,fake,False,-1,-1,neutral,0.0,-0.00158
+en-fake-25,fake,False,-1,-1,contradiction,-0.9908,-0.99738
+en-fake-25,fake,Real Photos,0,0,neutral,-0.0001,
+en-fake-25,fake,Misleading,-1,-1,neutral,-0.0002,-0.00597
+en-fake-25,fake,False,-1,-1,neutral,-0.0001,-0.00334
+ms-fake-01,fake,False,-1,-1,contradiction,-0.9692,-0.99672
+ms-fake-03,fake,Misleading,-1,-1,contradiction,-0.9479,-0.10158
+ms-fake-03,fake,We don't have good enough evidence for this yet - but it's unlikely that applying heat to your body will stop you from catching coronavirus,0,0,contradiction,-0.8162,
+ms-fake-03,fake,PARTLY TRUE,1,0,neutral,-0.0001,
+ms-fake-04,fake,False,-1,-1,contradiction,-0.8601,-0.04277
+ms-fake-13,fake,False,-1,-1,contradiction,-0.9994,-0.99774
+ms-fake-13,fake,False,-1,-1,neutral,0.0172,-0.92004
+ms-fake-13,fake,True,1,1,contradiction,-0.9874,0.00164
+ms-fake-16,fake,False,-1,-1,neutral,0.0199,-0.00557
+ms-fake-16,fake,False,-1,-1,neutral,0.0035,-0.84268
+ms-fake-18,fake,FALSE,-1,-1,contradiction,-0.8084,-0.83192
+ms-fake-18,fake,False,-1,-1,neutral,-0.0031,-0.00544
+ms-fake-21,fake,This claim has no basis. Experts say that the risk of the Covid vaccine affecting a woman’s fertility is “vanishingly small.”,0,0,contradiction,-0.9758,
+ms-fake-22,fake,Real Photos,0,0,neutral,0.0001,
+ms-fake-23,fake,False,-1,-1,neutral,-0.0001,-0.12701
+ms-fake-24,fake,False,-1,-1,neutral,0.0003,-0.00419

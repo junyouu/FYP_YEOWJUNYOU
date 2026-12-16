@@ -1,0 +1,346 @@
+id,"Fallback: Version 2, earlier settings","Version 2, fusion tuned on this dev set","New system, its current settings (notebook 16)","New system, fusion tuned on this dev set",truth,split,group
+en-real-01,True,True,True,True,True,test,authored (en)
+en-real-02,True,False,False,False,True,dev,authored (en)
+en-real-03,False,False,False,False,True,dev,authored (en)
+en-real-04,True,True,True,True,True,test,authored (en)
+en-real-05,False,False,False,False,True,dev,authored (en)
+en-real-06,False,True,True,True,True,test,authored (en)
+en-real-07,True,False,False,False,True,dev,authored (en)
+en-real-08,True,False,False,False,True,test,authored (en)
+en-real-09,True,True,True,True,True,dev,authored (en)
+en-real-10,False,True,True,True,True,test,authored (en)
+en-real-11,False,True,True,True,True,dev,authored (en)
+en-real-12,True,True,True,True,True,test,authored (en)
+en-real-13,True,True,True,True,True,test,authored (en)
+en-real-14,False,False,False,False,True,dev,authored (en)
+en-real-15,True,True,True,True,True,test,authored (en)
+en-real-16,True,True,True,True,True,dev,authored (en)
+en-real-17,False,True,True,True,True,dev,authored (en)
+en-real-18,True,True,True,True,True,test,authored (en)
+en-real-19,False,False,False,False,True,dev,authored (en)
+en-real-20,False,False,False,False,True,dev,authored (en)
+en-real-21,True,True,True,True,True,test,authored (en)
+en-real-22,True,True,True,True,True,test,authored (en)
+en-real-23,True,True,False,True,True,dev,authored (en)
+en-real-24,True,True,True,True,True,test,authored (en)
+en-real-25,True,False,False,False,True,dev,authored (en)
+en-fake-01,False,False,False,False,False,test,authored (en)
+en-fake-02,False,False,False,False,False,dev,authored (en)
+en-fake-03,False,False,False,False,False,test,authored (en)
+en-fake-04,False,False,False,False,False,dev,authored (en)
+en-fake-05,False,False,False,False,False,test,authored (en)
+en-fake-06,False,False,False,False,False,dev,authored (en)
+en-fake-07,False,False,False,False,False,dev,authored (en)
+en-fake-08,False,False,False,False,False,dev,authored (en)
+en-fake-09,False,False,False,False,False,test,authored (en)
+en-fake-10,False,False,False,False,False,dev,authored (en)
+en-fake-11,False,False,False,False,False,dev,authored (en)
+en-fake-12,False,False,False,False,False,test,authored (en)
+en-fake-13,True,True,True,True,False,test,authored (en)
+en-fake-14,False,False,False,False,False,test,authored (en)
+en-fake-15,False,False,False,False,False,dev,authored (en)
+en-fake-16,False,False,False,False,False,test,authored (en)
+en-fake-17,False,False,False,False,False,dev,authored (en)
+en-fake-18,False,False,False,False,False,test,authored (en)
+en-fake-19,False,False,False,False,False,dev,authored (en)
+en-fake-20,False,False,False,False,False,dev,authored (en)
+en-fake-21,False,False,False,False,False,test,authored (en)
+en-fake-22,False,False,False,False,False,test,authored (en)
+en-fake-23,False,False,False,False,False,dev,authored (en)
+en-fake-24,False,False,False,False,False,dev,authored (en)
+en-fake-25,False,False,False,False,False,test,authored (en)
+ms-real-01,True,True,True,True,True,test,authored (ms)
+ms-real-02,False,False,False,False,True,dev,authored (ms)
+ms-real-03,True,True,False,False,True,dev,authored (ms)
+ms-real-04,True,True,True,True,True,dev,authored (ms)
+ms-real-05,False,False,True,False,True,test,authored (ms)
+ms-real-06,True,True,True,True,True,dev,authored (ms)
+ms-real-07,True,True,True,True,True,dev,authored (ms)
+ms-real-08,True,True,True,True,True,dev,authored (ms)
+ms-real-09,True,True,True,True,True,test,authored (ms)
+ms-real-10,True,True,False,False,True,test,authored (ms)
+ms-real-11,True,False,False,False,True,dev,authored (ms)
+ms-real-12,True,True,True,True,True,dev,authored (ms)
+ms-real-13,True,True,True,True,True,test,authored (ms)
+ms-real-14,True,True,False,False,True,dev,authored (ms)
+ms-real-15,True,True,True,True,True,test,authored (ms)
+ms-real-16,True,True,True,True,True,dev,authored (ms)
+ms-real-17,True,True,True,True,True,test,authored (ms)
+ms-real-18,True,True,True,True,True,test,authored (ms)
+ms-real-19,False,True,False,False,True,test,authored (ms)
+ms-real-20,True,True,False,False,True,dev,authored (ms)
+ms-real-21,True,False,False,False,True,test,authored (ms)
+ms-real-22,True,False,False,False,True,test,authored (ms)
+ms-real-23,True,True,True,True,True,dev,authored (ms)
+ms-real-24,True,True,True,True,True,dev,authored (ms)
+ms-real-25,True,True,True,True,True,test,authored (ms)
+ms-fake-01,False,False,False,False,False,dev,authored (ms)
+ms-fake-02,False,False,False,False,False,test,authored (ms)
+ms-fake-03,False,False,False,False,False,test,authored (ms)
+ms-fake-04,False,False,False,False,False,dev,authored (ms)
+ms-fake-05,False,False,False,False,False,dev,authored (ms)
+ms-fake-06,True,True,False,False,False,test,authored (ms)
+ms-fake-07,False,False,False,False,False,dev,authored (ms)
+ms-fake-08,False,True,False,False,False,test,authored (ms)
+ms-fake-09,False,False,False,False,False,test,authored (ms)
+ms-fake-10,False,False,False,False,False,dev,authored (ms)
+ms-fake-11,True,True,False,False,False,dev,authored (ms)
+ms-fake-12,False,False,False,False,False,test,authored (ms)
+ms-fake-13,False,False,False,False,False,test,authored (ms)
+ms-fake-14,False,True,False,False,False,dev,authored (ms)
+ms-fake-15,True,True,False,False,False,dev,authored (ms)
+ms-fake-16,False,False,False,False,False,test,authored (ms)
+ms-fake-17,True,True,True,True,False,dev,authored (ms)
+ms-fake-18,False,True,Uncertain,True,False,dev,authored (ms)
+ms-fake-19,False,False,False,False,False,dev,authored (ms)
+ms-fake-20,False,False,False,False,False,test,authored (ms)
+ms-fake-21,False,False,False,False,False,test,authored (ms)
+ms-fake-22,False,False,False,False,False,dev,authored (ms)
+ms-fake-23,True,True,False,False,False,test,authored (ms)
+ms-fake-24,True,False,False,False,False,test,authored (ms)
+ms-fake-25,False,False,False,False,False,dev,authored (ms)
+pf-real-01,True,True,Uncertain,True,True,dev,politifact
+pf-real-02,True,True,True,True,True,test,politifact
+pf-real-03,True,True,True,True,True,test,politifact
+pf-real-04,True,True,True,True,True,dev,politifact
+pf-real-05,True,False,False,False,True,dev,politifact
+pf-real-06,True,False,False,False,True,dev,politifact
+pf-real-07,True,True,True,True,True,dev,politifact
+pf-real-08,True,True,Uncertain,True,True,test,politifact
+pf-real-09,True,True,True,True,True,dev,politifact
+pf-real-10,True,False,False,False,True,dev,politifact
+pf-real-11,True,False,False,False,True,test,politifact
+pf-real-12,False,False,False,False,True,test,politifact
+pf-real-13,True,True,True,True,True,dev,politifact
+pf-real-14,False,True,True,True,True,dev,politifact
+pf-real-15,True,False,False,False,True,test,politifact
+pf-real-16,True,True,Uncertain,True,True,dev,politifact
+pf-real-17,False,False,False,False,True,test,politifact
+pf-real-18,True,True,True,True,True,dev,politifact
+pf-real-19,False,False,False,False,True,test,politifact
+pf-real-20,False,False,False,False,True,dev,politifact
+pf-real-21,True,False,False,False,True,test,politifact
+pf-real-22,True,True,True,True,True,test,politifact
+pf-real-23,True,True,True,True,True,test,politifact
+pf-real-24,True,True,True,True,True,test,politifact
+pf-real-25,True,True,True,True,True,test,politifact
+pf-real-26,False,False,False,False,True,dev,politifact
+pf-real-27,True,False,False,False,True,test,politifact
+pf-real-28,False,False,False,False,True,dev,politifact
+pf-real-29,True,True,True,True,True,test,politifact
+pf-real-30,False,False,False,False,True,test,politifact
+pf-real-31,False,True,True,True,True,dev,politifact
+pf-real-32,True,True,True,True,True,dev,politifact
+pf-real-33,True,True,True,True,True,test,politifact
+pf-real-34,True,True,True,True,True,dev,politifact
+pf-real-35,True,True,True,True,True,dev,politifact
+pf-real-36,False,False,False,False,True,test,politifact
+pf-real-37,True,True,True,True,True,dev,politifact
+pf-real-38,True,False,False,False,True,test,politifact
+pf-real-39,False,False,False,False,True,test,politifact
+pf-real-40,True,True,True,True,True,test,politifact
+pf-real-41,False,False,False,False,True,dev,politifact
+pf-real-42,True,True,True,True,True,test,politifact
+pf-real-43,False,False,False,False,True,test,politifact
+pf-real-44,True,True,True,True,True,dev,politifact
+pf-real-45,True,True,True,True,True,test,politifact
+pf-real-46,False,False,False,False,True,dev,politifact
+pf-real-47,True,False,False,False,True,dev,politifact
+pf-real-48,True,True,True,True,True,test,politifact
+pf-real-49,False,False,False,False,True,dev,politifact
+pf-real-50,True,False,False,False,True,test,politifact
+pf-real-51,True,True,True,True,True,dev,politifact
+pf-real-52,False,False,False,False,True,test,politifact
+pf-real-53,False,False,False,False,True,dev,politifact
+pf-real-54,False,False,False,False,True,test,politifact
+pf-real-55,True,True,True,True,True,dev,politifact
+pf-real-56,False,True,True,True,True,test,politifact
+pf-real-57,False,False,False,False,True,dev,politifact
+pf-real-58,False,False,False,False,True,dev,politifact
+pf-real-59,False,False,False,False,True,dev,politifact
+pf-real-60,True,True,True,True,True,test,politifact
+pf-fake-01,True,True,True,True,False,dev,politifact
+pf-fake-02,False,False,False,False,False,test,politifact
+pf-fake-03,False,False,False,False,False,test,politifact
+pf-fake-04,True,False,False,False,False,dev,politifact
+pf-fake-05,False,False,False,False,False,dev,politifact
+pf-fake-06,False,False,False,False,False,dev,politifact
+pf-fake-07,True,False,False,False,False,dev,politifact
+pf-fake-08,False,False,False,False,False,test,politifact
+pf-fake-09,False,False,False,False,False,dev,politifact
+pf-fake-10,False,False,False,False,False,dev,politifact
+pf-fake-11,False,False,False,False,False,test,politifact
+pf-fake-12,False,False,False,False,False,test,politifact
+pf-fake-13,False,False,False,False,False,dev,politifact
+pf-fake-14,True,False,False,False,False,dev,politifact
+pf-fake-15,False,False,False,False,False,test,politifact
+pf-fake-16,False,False,False,False,False,dev,politifact
+pf-fake-17,True,True,True,True,False,test,politifact
+pf-fake-18,False,False,False,False,False,dev,politifact
+pf-fake-19,True,True,True,True,False,test,politifact
+pf-fake-20,False,False,False,False,False,dev,politifact
+pf-fake-21,False,False,False,False,False,test,politifact
+pf-fake-22,False,False,False,False,False,test,politifact
+pf-fake-23,False,False,False,False,False,test,politifact
+pf-fake-24,True,False,False,False,False,test,politifact
+pf-fake-25,False,False,False,False,False,test,politifact
+pf-fake-26,False,False,False,False,False,dev,politifact
+pf-fake-27,False,False,False,False,False,test,politifact
+pf-fake-28,False,False,False,False,False,dev,politifact
+pf-fake-29,True,False,False,False,False,test,politifact
+pf-fake-30,False,False,False,False,False,test,politifact
+pf-fake-31,False,False,False,False,False,dev,politifact
+pf-fake-32,True,True,True,True,False,dev,politifact
+pf-fake-33,False,False,False,False,False,test,politifact
+pf-fake-34,False,False,False,False,False,dev,politifact
+pf-fake-35,False,False,False,False,False,dev,politifact
+pf-fake-36,True,True,True,True,False,test,politifact
+pf-fake-37,True,True,True,True,False,dev,politifact
+pf-fake-38,False,False,False,False,False,test,politifact
+pf-fake-39,False,False,False,False,False,test,politifact
+pf-fake-40,True,True,True,True,False,test,politifact
+pf-fake-41,False,False,False,False,False,dev,politifact
+pf-fake-42,False,False,False,False,False,test,politifact
+pf-fake-43,False,False,False,False,False,test,politifact
+pf-fake-44,False,False,False,False,False,dev,politifact
+pf-fake-45,False,True,True,True,False,test,politifact
+pf-fake-46,True,True,True,True,False,dev,politifact
+pf-fake-47,False,False,False,False,False,dev,politifact
+pf-fake-48,False,False,False,False,False,test,politifact
+pf-fake-49,False,True,True,True,False,dev,politifact
+pf-fake-50,False,False,False,False,False,test,politifact
+pf-fake-51,False,False,False,False,False,dev,politifact
+pf-fake-52,False,False,False,False,False,test,politifact
+pf-fake-53,False,False,False,False,False,dev,politifact
+pf-fake-54,True,True,True,True,False,test,politifact
+pf-fake-55,False,False,False,False,False,dev,politifact
+pf-fake-56,False,False,False,False,False,test,politifact
+pf-fake-57,False,False,False,False,False,dev,politifact
+pf-fake-58,False,False,False,False,False,dev,politifact
+pf-fake-59,False,False,False,False,False,dev,politifact
+pf-fake-60,True,True,True,True,False,test,politifact
+en-news-01,False,False,False,False,True,test,my_en_news
+en-news-02,True,True,True,True,True,test,my_en_news
+en-news-03,True,True,True,True,True,test,my_en_news
+en-news-04,False,True,True,True,True,dev,my_en_news
+en-news-05,True,True,True,True,True,dev,my_en_news
+en-news-06,True,False,False,False,True,test,my_en_news
+en-news-07,False,True,True,True,True,dev,my_en_news
+en-news-08,True,True,True,True,True,test,my_en_news
+en-news-09,True,True,True,True,True,dev,my_en_news
+en-news-10,True,True,True,True,True,dev,my_en_news
+en-news-11,False,False,False,False,True,test,my_en_news
+en-news-12,True,True,True,True,True,test,my_en_news
+en-news-13,True,True,True,True,True,dev,my_en_news
+en-news-14,True,True,True,True,True,dev,my_en_news
+en-news-15,False,False,False,False,True,test,my_en_news
+en-news-16,False,False,True,False,True,dev,my_en_news
+en-news-17,True,True,True,True,True,dev,my_en_news
+en-news-18,True,True,True,True,True,dev,my_en_news
+en-news-19,True,True,True,True,True,test,my_en_news
+en-news-20,True,True,True,True,True,dev,my_en_news
+en-news-21,True,True,True,True,True,test,my_en_news
+en-news-22,True,True,True,True,True,test,my_en_news
+en-news-23,True,True,True,True,True,test,my_en_news
+en-news-24,False,True,True,True,True,test,my_en_news
+en-news-25,True,True,True,True,True,dev,my_en_news
+en-news-26,True,True,True,True,True,dev,my_en_news
+en-news-27,True,True,False,True,True,dev,my_en_news
+en-news-28,True,True,True,True,True,test,my_en_news
+en-news-29,False,False,False,False,True,test,my_en_news
+en-news-30,True,True,True,True,True,test,my_en_news
+en-news-31,True,True,True,True,True,dev,my_en_news
+en-news-32,True,True,True,True,True,dev,my_en_news
+en-news-33,False,False,Uncertain,False,True,dev,my_en_news
+en-news-34,True,True,True,True,True,test,my_en_news
+en-news-35,True,True,True,True,True,dev,my_en_news
+en-news-36,True,False,False,False,True,test,my_en_news
+en-news-37,True,True,True,True,True,test,my_en_news
+en-news-38,True,True,True,True,True,dev,my_en_news
+en-news-39,True,True,True,True,True,test,my_en_news
+en-news-40,True,True,True,True,True,dev,my_en_news
+en-news-41,True,True,True,True,True,test,my_en_news
+en-news-42,False,True,True,True,True,dev,my_en_news
+en-news-43,True,True,True,True,True,test,my_en_news
+en-news-44,True,True,True,True,True,test,my_en_news
+en-news-45,True,True,True,True,True,test,my_en_news
+en-news-46,True,True,True,True,True,dev,my_en_news
+en-news-47,True,True,True,True,True,dev,my_en_news
+en-news-48,True,True,True,True,True,dev,my_en_news
+en-news-49,True,True,True,True,True,dev,my_en_news
+en-news-50,True,True,True,True,True,test,my_en_news
+ms-news-01,True,True,True,True,True,dev,my_ms_news
+ms-news-02,True,True,False,False,True,test,my_ms_news
+ms-news-03,True,True,True,True,True,test,my_ms_news
+ms-news-04,False,True,True,True,True,test,my_ms_news
+ms-news-05,True,True,Uncertain,True,True,dev,my_ms_news
+ms-news-06,False,False,True,True,True,dev,my_ms_news
+ms-news-07,True,True,True,True,True,test,my_ms_news
+ms-news-08,False,True,True,True,True,dev,my_ms_news
+ms-news-09,True,True,True,True,True,test,my_ms_news
+ms-news-10,True,True,True,True,True,dev,my_ms_news
+ms-news-11,True,True,True,True,True,dev,my_ms_news
+ms-news-12,True,True,True,True,True,test,my_ms_news
+ms-news-13,True,True,True,True,True,dev,my_ms_news
+ms-news-14,True,True,True,True,True,dev,my_ms_news
+ms-news-15,True,True,True,True,True,test,my_ms_news
+ms-news-16,True,True,True,True,True,test,my_ms_news
+ms-news-17,True,True,True,True,True,dev,my_ms_news
+ms-news-18,True,True,True,True,True,test,my_ms_news
+ms-news-19,True,True,True,True,True,dev,my_ms_news
+ms-news-20,True,True,True,True,True,dev,my_ms_news
+ms-news-21,True,True,True,True,True,test,my_ms_news
+ms-news-22,True,True,True,True,True,test,my_ms_news
+ms-news-23,True,True,True,True,True,dev,my_ms_news
+ms-news-24,True,True,True,True,True,test,my_ms_news
+ms-news-25,True,True,True,True,True,test,my_ms_news
+ms-news-26,True,True,True,True,True,dev,my_ms_news
+ms-news-27,True,True,True,True,True,test,my_ms_news
+ms-news-28,True,True,True,True,True,test,my_ms_news
+ms-news-29,True,True,True,True,True,dev,my_ms_news
+ms-news-30,True,True,False,False,True,test,my_ms_news
+ms-news-31,True,True,True,True,True,dev,my_ms_news
+ms-news-32,True,True,True,True,True,dev,my_ms_news
+ms-news-33,True,True,True,True,True,test,my_ms_news
+ms-news-34,True,True,True,True,True,dev,my_ms_news
+ms-news-35,True,True,True,True,True,dev,my_ms_news
+ms-news-36,True,True,True,True,True,dev,my_ms_news
+ms-news-37,True,True,True,True,True,test,my_ms_news
+ms-news-38,False,False,True,True,True,test,my_ms_news
+ms-news-39,True,True,True,True,True,test,my_ms_news
+ms-news-40,True,True,True,True,True,dev,my_ms_news
+ms-news-41,True,True,True,True,True,dev,my_ms_news
+ms-news-42,True,True,True,True,True,test,my_ms_news
+ms-news-43,True,True,True,True,True,dev,my_ms_news
+ms-news-44,False,False,True,True,True,test,my_ms_news
+ms-news-45,True,True,True,True,True,dev,my_ms_news
+ms-news-46,False,False,True,True,True,dev,my_ms_news
+ms-news-47,True,True,True,True,True,test,my_ms_news
+ms-news-48,True,True,True,True,True,dev,my_ms_news
+ms-news-49,True,True,True,True,True,test,my_ms_news
+ms-news-50,False,True,True,True,True,dev,my_ms_news
+ms-news-51,True,True,True,True,True,dev,my_ms_news
+ms-news-52,True,True,True,True,True,test,my_ms_news
+ms-news-53,True,True,True,True,True,test,my_ms_news
+ms-news-54,True,True,True,True,True,dev,my_ms_news
+ms-news-55,True,True,True,True,True,dev,my_ms_news
+ms-news-56,True,True,True,True,True,test,my_ms_news
+ms-news-57,True,True,True,True,True,dev,my_ms_news
+ms-news-58,True,True,True,True,True,test,my_ms_news
+ms-news-59,True,True,True,True,True,dev,my_ms_news
+ms-news-60,True,True,True,True,True,test,my_ms_news
+ms-news-61,True,True,True,True,True,test,my_ms_news
+ms-news-62,True,True,True,True,True,dev,my_ms_news
+ms-news-63,True,True,True,True,True,dev,my_ms_news
+ms-news-64,True,True,True,True,True,dev,my_ms_news
+ms-news-65,False,True,True,True,True,dev,my_ms_news
+ms-news-66,True,True,True,True,True,test,my_ms_news
+ms-news-67,True,True,True,True,True,dev,my_ms_news
+ms-news-68,True,True,True,True,True,test,my_ms_news
+ms-news-69,True,True,True,True,True,test,my_ms_news
+ms-news-70,True,True,True,True,True,dev,my_ms_news
+ms-news-71,True,True,True,True,True,test,my_ms_news
+ms-news-72,True,True,True,True,True,test,my_ms_news
+ms-news-73,False,False,True,True,True,test,my_ms_news
+ms-news-74,True,False,Uncertain,True,True,test,my_ms_news
+ms-news-75,True,True,Uncertain,True,True,dev,my_ms_news

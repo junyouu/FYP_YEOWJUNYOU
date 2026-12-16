@@ -1,0 +1,54 @@
+truth,rating,v1 template sign,v2 rating sign,XLM-R label on template
+real,False,-1,-1,neutral
+real,Misleading,-1,-1,neutral
+fake,False,-1,-1,contradiction
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,contradiction
+fake,True,1,1,contradiction
+fake,PARTLY TRUE,1,0,neutral
+fake,Misleading,-1,-1,contradiction
+fake,False - there's no evidence for this,-1,-1,contradiction
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,Disputed by Experts,0,0,neutral
+fake,No Evidence It Works,0,-1,neutral
+fake,FALSE,-1,-1,contradiction
+fake,No Evidence It Works,0,-1,neutral
+fake,Partly false,-1,0,contradiction
+fake,Unsupported,0,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,Inaccurate,1,1,neutral
+fake,"</h2><p></p><p><span content-editable="""">False",-1,-1,neutral
+fake,,0,0,neutral
+fake,,0,0,neutral
+fake,"Experts say these claims are unfounded. There is no ""plausible biological mechanism"" by which the vaccine could affect your fertility, says Prof Lucy Chappell, a professor in obstetrics at King's College London.",0,-1,neutral
+fake,There is no evidence for this,0,-1,neutral
+fake,False,-1,-1,neutral
+fake,,0,0,neutral
+fake,FALSE,-1,-1,neutral
+fake,False,-1,-1,contradiction
+fake,False,-1,-1,neutral
+fake,False,-1,-1,contradiction
+fake,No Wax,0,0,contradiction
+fake,False,-1,-1,neutral
+fake,False,-1,-1,contradiction
+fake,FALSE,-1,-1,contradiction
+fake,False,-1,-1,neutral
+fake,False,-1,-1,contradiction
+fake,This is not true. It is an old rumour that has been spread many times before.,1,-1,neutral
+fake,False,-1,-1,entailment
+fake,False,-1,-1,contradiction
+fake,False,-1,-1,contradiction
+fake,False,-1,-1,neutral
+fake,False,-1,-1,neutral
+fake,False,-1,-1,contradiction
+fake,Real Photos,0,0,neutral
+fake,Misleading,-1,-1,neutral
+fake,False,-1,-1,neutral

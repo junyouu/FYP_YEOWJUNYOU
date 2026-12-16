@@ -1,0 +1,7 @@
+subset,label,passages (main),passages (debunk),any contradiction,fact-checker passage
+my_en_news,1,6.84,1.76,0.36,0.04
+my_ms_news,1,8.48,2.96,0.39,0.16
+politifact,0,8.67,2.94,0.57,0.41
+politifact,1,9.56,3.01,0.48,0.09
+sebenarnya,0,6.88,2.21,0.58,0.0
+sebenarnya,1,8.64,3.48,0.68,0.04

@@ -1,0 +1,124 @@
+{
+ "total_checks": 4,
+ "rejected": 0,
+ "errors": 0,
+ "avg_seconds": 22.0,
+ "avg_evidence": 10.8,
+ "verdicts": {
+  "True": 2,
+  "False": 2,
+  "Uncertain": 0
+ },
+ "by_language": {
+  "en": {
+   "True": 1,
+   "False": 1,
+   "Uncertain": 0
+  },
+  "ms": {
+   "True": 1,
+   "False": 1,
+   "Uncertain": 0
+  }
+ },
+ "per_day": [
+  {
+   "date": "2026-12-01",
+   "count": 0
+  },
+  {
+   "date": "2026-12-02",
+   "count": 0
+  },
+  {
+   "date": "2026-12-03",
+   "count": 0
+  },
+  {
+   "date": "2026-12-04",
+   "count": 0
+  },
+  {
+   "date": "2026-12-05",
+   "count": 0
+  },
+  {
+   "date": "2026-12-06",
+   "count": 0
+  },
+  {
+   "date": "2026-12-07",
+   "count": 0
+  },
+  {
+   "date": "2026-12-08",
+   "count": 0
+  },
+  {
+   "date": "2026-12-09",
+   "count": 0
+  },
+  {
+   "date": "2026-12-10",
+   "count": 0
+  },
+  {
+   "date": "2026-12-11",
+   "count": 0
+  },
+  {
+   "date": "2026-12-12",
+   "count": 0
+  },
+  {
+   "date": "2026-12-13",
+   "count": 0
+  },
+  {
+   "date": "2026-12-14",
+   "count": 4
+  }
+ ],
+ "recent": [
+  {
+   "created_at": "2026-12-14T01:45:09+00:00",
+   "status": "ok",
+   "language": "ms",
+   "verdict": "False",
+   "final_score": 0.4493,
+   "total_s": 9.697,
+   "preview": "Kadar Denda JPJ Dinaikkan 1 Mac 2017\nJabatan Pengangkutan Jalan (JPJ) akan menaikkan kadar denda terhadap beberapa kesalahan, bermula 1 Mac 2017.\nDi antara kesa",
+   "message": null
+  },
+  {
+   "created_at": "2026-12-14T01:44:59+00:00",
+   "status": "ok",
+   "language": "ms",
+   "verdict": "True",
+   "final_score": 0.7418,
+   "total_s": 23.644,
+   "preview": "Lawatan Anwar ke Bangladesh ditunda susulan kemelut politik\nBangladesh kini berdepan risiko keganasan politik berpanjangan termasuk membabitkan pertempuran peny",
+   "message": null
+  },
+  {
+   "created_at": "2026-12-14T01:44:36+00:00",
+   "status": "ok",
+   "language": "en",
+   "verdict": "False",
+   "final_score": 0.1842,
+   "total_s": 24.47,
+   "preview": "Obama Orders Life-Sized Bronze Statute of Himself To Be Permanently Installed in White House 0\nWASHINGTON, D.C. –\nPresident Obama has ordered a $200,000, life-s",
+   "message": null
+  },
+  {
+   "created_at": "2026-12-14T01:44:11+00:00",
+   "status": "ok",
+   "language": "en",
+   "verdict": "True",
+   "final_score": 0.8519,
+   "total_s": 30.172,
+   "preview": "PAC flags weaknesses in RM12.13b cooking oil subsidy scheme, seeks tighter controls\nKUALA LUMPUR, Nov 30 — The Public Accounts Committee (PAC) has called on the",
+   "message": null
+  }
+ ]
+}

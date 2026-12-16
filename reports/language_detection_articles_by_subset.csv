@@ -1,0 +1,26 @@
+group,subset,langdetect only,original detector,lingua,+ script check,+ window voting,+ Malay-relatives check (system)
+Dataset articles,"English, 50 words",1.0,1.0,1.0,1.0,1.0,1.0
+Dataset articles,"Malay, 50 words",0.9933333333333333,1.0,0.8166666666666667,1.0,1.0,0.9966666666666667
+Dataset articles,"English, 80 words",1.0,1.0,1.0,1.0,1.0,1.0
+Dataset articles,"Malay, 80 words",0.9966666666666667,1.0,0.8633333333333333,1.0,1.0,0.9966666666666667
+Dataset articles,"English, 150 words",1.0,1.0,1.0,1.0,1.0,1.0
+Dataset articles,"Malay, 150 words",0.9966666666666667,1.0,0.9033333333333333,1.0,1.0,0.9966666666666667
+Wikipedia,en,1.0,1.0,0.95,1.0,1.0,1.0
+Wikipedia,ms,1.0,1.0,0.9,1.0,1.0,1.0
+Wikipedia,id,0.0,0.0,0.825,0.0,0.0,0.55
+Wikipedia,jv,0.05,0.0,0.875,0.0,0.0,0.975
+Wikipedia,su,0.0,0.0,0.8,0.0,0.0,0.975
+Wikipedia,tl,1.0,1.0,1.0,1.0,1.0,1.0
+Wikipedia,vi,1.0,1.0,1.0,1.0,1.0,1.0
+Wikipedia,zh,1.0,0.825,1.0,1.0,1.0,1.0
+Wikipedia,ta,1.0,0.7,1.0,1.0,1.0,1.0
+Wikipedia,es,1.0,1.0,1.0,1.0,1.0,1.0
+Wikipedia,fr,1.0,1.0,1.0,1.0,1.0,1.0
+Wikipedia,de,1.0,1.0,1.0,1.0,1.0,1.0
+Wikipedia,it,1.0,1.0,1.0,1.0,1.0,1.0
+Wikipedia,pt,1.0,1.0,1.0,1.0,1.0,1.0
+Wikipedia,nl,1.0,1.0,1.0,1.0,1.0,1.0
+Mixed,Malay + 30% English,0.9933333333333333,1.0,0.5533333333333333,1.0,1.0,1.0
+Mixed,English + 30% Malay,0.9466666666666667,0.96,0.76,0.96,1.0,1.0
+End-to-end set,en,1.0,1.0,1.0,1.0,1.0,1.0
+End-to-end set,ms,1.0,1.0,1.0,1.0,1.0,1.0

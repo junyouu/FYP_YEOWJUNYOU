@@ -1,0 +1,7 @@
+comparison,articles,only component right,only full right,exact McNemar p
+Full final system vs Classifier only,all,3,6,0.5078
+Full final system vs Classifier only,English,3,3,1.0
+Full final system vs Classifier only,Malay,0,3,0.25
+Full final system vs Evidence only,all,22,54,0.0003
+Full final system vs Evidence only,English,19,32,0.0919
+Full final system vs Evidence only,Malay,3,22,0.0002
